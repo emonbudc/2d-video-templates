@@ -1,0 +1,73 @@
+# 2D Video Templates
+
+বাংলা 2D কার্টুন/গল্পের ভিডিওর জন্য রিইউজেবল টেমপ্লেট লাইব্রেরি — YouTube **16:9 (1920×1080)** ফরম্যাটে। সবই flat SVG কোডে আঁকা, তাই Remotion-এ সরাসরি বসে এবং প্রতিটা সিনে চেহারা হুবহু একই থাকে।
+
+## কী আছে
+
+- **characters/** — ৩০টা ক্যারেক্টার, transparent SVG (640×1140)। `characters/expressions/`-এ রফিকের ৬টা এক্সপ্রেশন (happy, sad, angry, surprised, think, love)।
+- **backgrounds/** — ১২টা ব্যাকগ্রাউন্ড, 1920×1080। নিচের মাঝখানটা ক্যারেক্টার দাঁড়ানোর জন্য ফাঁকা রাখা।
+- **catalog.json** — সব ফাইলের নাম/ভূমিকার তালিকা (প্রোগ্রাম থেকে পড়ার জন্য)।
+- **tools/** — জেনারেটর স্ক্রিপ্ট; নতুন ক্যারেক্টার/ব্যাকগ্রাউন্ড যোগ বা রঙ বদলাতে এগুলো চালালেই সব ফাইল আবার তৈরি হয়:
+  - `python3 tools/generate-characters.py`
+  - `python3 tools/generate-backgrounds.py`
+- প্রিভিউ: `characters/preview.html` ও `backgrounds/preview.html` ব্রাউজারে খুললেই সব একসঙ্গে দেখা যাবে।
+
+## 16:9 সিনে বসানোর মাপ
+
+1920×1080 সিনে প্রাপ্তবয়স্ক ক্যারেক্টার ~৫২০–৬২০px উঁচু, শিশু ~৪৩০px, বাবু ~৩৪০px; পা ফ্লোর লাইনে রাখতে হবে।
+
+## ক্যারেক্টার (৩০)
+
+| নাম | ভূমিকা | ফাইল |
+|---|---|---|
+| রফিক | প্রধান ক্যারেক্টার | `characters/01-rafik.svg` |
+| নুসরাত | স্ত্রী | `characters/02-nusrat.svg` |
+| মা | মা | `characters/03-ma.svg` |
+| বাবা | বাবা | `characters/04-baba.svg` |
+| আরিফ | ছেলে | `characters/05-arif.svg` |
+| সাকিব | বন্ধু | `characters/06-sakib.svg` |
+| কামাল | দোকানদার | `characters/07-kamal-dokandar.svg` |
+| সচিব সাহেব | ইউপি সচিব | `characters/08-secretary.svg` |
+| স্যার | শিক্ষক | `characters/09-teacher.svg` |
+| ডাক্তার আপা | ডাক্তার | `characters/10-doctor.svg` |
+| কৃষক চাচা | কৃষক | `characters/11-farmer.svg` |
+| মিম | স্কুলছাত্রী | `characters/12-mim.svg` |
+| চেয়ারম্যান সাহেব | চেয়ারম্যান | `characters/13-chairman.svg` |
+| হুজুর | ইমাম | `characters/14-hujur.svg` |
+| গ্রাম পুলিশ | গ্রাম পুলিশ | `characters/15-gram-police.svg` |
+| রিকশাচালক | রিকশাচালক | `characters/16-rickshaw.svg` |
+| খালা | প্রতিবেশী | `characters/17-khala.svg` |
+| দাদি | দাদি | `characters/18-dadi.svg` |
+| তানিয়া | কলেজ ছাত্রী | `characters/19-tania.svg` |
+| রিয়াদ | উদ্যোক্তা | `characters/20-riyad.svg` |
+| ব্যাংক অফিসার | ব্যাংক কর্মকর্তা | `characters/21-bank-officer.svg` |
+| সাংবাদিক | রিপোর্টার | `characters/22-journalist.svg` |
+| মেকানিক | মেকানিক | `characters/23-mechanic.svg` |
+| মাঝি চাচা | মাঝি | `characters/24-boatman.svg` |
+| নার্স আপা | নার্স | `characters/25-nurse.svg` |
+| রাইডার | ডেলিভারি রাইডার | `characters/26-rider.svg` |
+| বাস চালক | চালক | `characters/27-driver.svg` |
+| দর্জি খালা | দর্জি | `characters/28-tailor.svg` |
+| প্রবাসী ভাই | প্রবাসী | `characters/29-expat.svg` |
+| বাবু | শিশু | `characters/30-babu.svg` |
+
+## ব্যাকগ্রাউন্ড (১২)
+
+| নাম | ফাইল |
+|---|---|
+| গ্রামের উঠান | `backgrounds/01-gramer-uthan.svg` |
+| বসার ঘর | `backgrounds/02-bosar-ghor.svg` |
+| কম্পিউটার দোকান | `backgrounds/03-computer-dokan.svg` |
+| ইউনিয়ন পরিষদ অফিস | `backgrounds/04-union-office.svg` |
+| স্কুলের ক্লাসরুম | `backgrounds/05-classroom.svg` |
+| বাজারের রাস্তা | `backgrounds/06-bazar-rasta.svg` |
+| হাসপাতাল | `backgrounds/07-hospital.svg` |
+| মসজিদ প্রাঙ্গণ | `backgrounds/08-mosque.svg` |
+| নদীর ঘাট | `backgrounds/09-river-ghat.svg` |
+| ধানক্ষেত | `backgrounds/10-paddy-field.svg` |
+| বাসস্ট্যান্ড | `backgrounds/11-bus-stand.svg` |
+| রাতের শোবার ঘর | `backgrounds/12-bedroom-night.svg` |
+
+## স্টাইল
+
+Flat 2D vector, গোল মাথা, `#222` আউটলাইন, নেভি `#16365E` + অ্যাকসেন্ট `#F2A93B` + ক্রিম `#FFF7EA` প্যালেট। নতুন টেমপ্লেট যোগ করলে এই স্টাইলই ধরে রাখতে হবে।

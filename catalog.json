@@ -1,0 +1,251 @@
+{
+  "name": "2d-video-templates",
+  "format": "YouTube 16:9 (1920x1080)",
+  "style": "Flat 2D SVG, #222 outline, round-head characters, cream palette",
+  "characters": [
+    {
+      "file": "characters/01-rafik.svg",
+      "name": "রফিক",
+      "role": "প্রধান ক্যারেক্টার"
+    },
+    {
+      "file": "characters/02-nusrat.svg",
+      "name": "নুসরাত",
+      "role": "স্ত্রী"
+    },
+    {
+      "file": "characters/03-ma.svg",
+      "name": "মা",
+      "role": "মা"
+    },
+    {
+      "file": "characters/04-baba.svg",
+      "name": "বাবা",
+      "role": "বাবা"
+    },
+    {
+      "file": "characters/05-arif.svg",
+      "name": "আরিফ",
+      "role": "ছেলে"
+    },
+    {
+      "file": "characters/06-sakib.svg",
+      "name": "সাকিব",
+      "role": "বন্ধু"
+    },
+    {
+      "file": "characters/07-kamal-dokandar.svg",
+      "name": "কামাল",
+      "role": "দোকানদার"
+    },
+    {
+      "file": "characters/08-secretary.svg",
+      "name": "সচিব সাহেব",
+      "role": "ইউপি সচিব"
+    },
+    {
+      "file": "characters/09-teacher.svg",
+      "name": "স্যার",
+      "role": "শিক্ষক"
+    },
+    {
+      "file": "characters/10-doctor.svg",
+      "name": "ডাক্তার আপা",
+      "role": "ডাক্তার"
+    },
+    {
+      "file": "characters/11-farmer.svg",
+      "name": "কৃষক চাচা",
+      "role": "কৃষক"
+    },
+    {
+      "file": "characters/12-mim.svg",
+      "name": "মিম",
+      "role": "স্কুলছাত্রী"
+    },
+    {
+      "file": "characters/13-chairman.svg",
+      "name": "চেয়ারম্যান সাহেব",
+      "role": "চেয়ারম্যান"
+    },
+    {
+      "file": "characters/14-hujur.svg",
+      "name": "হুজুর",
+      "role": "ইমাম"
+    },
+    {
+      "file": "characters/15-gram-police.svg",
+      "name": "গ্রাম পুলিশ",
+      "role": "গ্রাম পুলিশ"
+    },
+    {
+      "file": "characters/16-rickshaw.svg",
+      "name": "রিকশাচালক",
+      "role": "রিকশাচালক"
+    },
+    {
+      "file": "characters/17-khala.svg",
+      "name": "খালা",
+      "role": "প্রতিবেশী"
+    },
+    {
+      "file": "characters/18-dadi.svg",
+      "name": "দাদি",
+      "role": "দাদি"
+    },
+    {
+      "file": "characters/19-tania.svg",
+      "name": "তানিয়া",
+      "role": "কলেজ ছাত্রী"
+    },
+    {
+      "file": "characters/20-riyad.svg",
+      "name": "রিয়াদ",
+      "role": "উদ্যোক্তা"
+    },
+    {
+      "file": "characters/21-bank-officer.svg",
+      "name": "ব্যাংক অফিসার",
+      "role": "ব্যাংক কর্মকর্তা"
+    },
+    {
+      "file": "characters/22-journalist.svg",
+      "name": "সাংবাদিক",
+      "role": "রিপোর্টার"
+    },
+    {
+      "file": "characters/23-mechanic.svg",
+      "name": "মেকানিক",
+      "role": "মেকানিক"
+    },
+    {
+      "file": "characters/24-boatman.svg",
+      "name": "মাঝি চাচা",
+      "role": "মাঝি"
+    },
+    {
+      "file": "characters/25-nurse.svg",
+      "name": "নার্স আপা",
+      "role": "নার্স"
+    },
+    {
+      "file": "characters/26-rider.svg",
+      "name": "রাইডার",
+      "role": "ডেলিভারি রাইডার"
+    },
+    {
+      "file": "characters/27-driver.svg",
+      "name": "বাস চালক",
+      "role": "চালক"
+    },
+    {
+      "file": "characters/28-tailor.svg",
+      "name": "দর্জি খালা",
+      "role": "দর্জি"
+    },
+    {
+      "file": "characters/29-expat.svg",
+      "name": "প্রবাসী ভাই",
+      "role": "প্রবাসী"
+    },
+    {
+      "file": "characters/30-babu.svg",
+      "name": "বাবু",
+      "role": "শিশু"
+    }
+  ],
+  "expressions": [
+    {
+      "file": "characters/expressions/rafik-happy.svg",
+      "character": "রফিক",
+      "expression": "happy"
+    },
+    {
+      "file": "characters/expressions/rafik-sad.svg",
+      "character": "রফিক",
+      "expression": "sad"
+    },
+    {
+      "file": "characters/expressions/rafik-angry.svg",
+      "character": "রফিক",
+      "expression": "angry"
+    },
+    {
+      "file": "characters/expressions/rafik-surprised.svg",
+      "character": "রফিক",
+      "expression": "surprised"
+    },
+    {
+      "file": "characters/expressions/rafik-think.svg",
+      "character": "রফিক",
+      "expression": "think"
+    },
+    {
+      "file": "characters/expressions/rafik-love.svg",
+      "character": "রফিক",
+      "expression": "love"
+    }
+  ],
+  "backgrounds": [
+    {
+      "file": "backgrounds/01-gramer-uthan.svg",
+      "name": "গ্রামের উঠান",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/02-bosar-ghor.svg",
+      "name": "বসার ঘর",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/03-computer-dokan.svg",
+      "name": "কম্পিউটার দোকান",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/04-union-office.svg",
+      "name": "ইউনিয়ন পরিষদ অফিস",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/05-classroom.svg",
+      "name": "স্কুলের ক্লাসরুম",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/06-bazar-rasta.svg",
+      "name": "বাজারের রাস্তা",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/07-hospital.svg",
+      "name": "হাসপাতাল",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/08-mosque.svg",
+      "name": "মসজিদ প্রাঙ্গণ",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/09-river-ghat.svg",
+      "name": "নদীর ঘাট",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/10-paddy-field.svg",
+      "name": "ধানক্ষেত",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/11-bus-stand.svg",
+      "name": "বাসস্ট্যান্ড",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/12-bedroom-night.svg",
+      "name": "রাতের শোবার ঘর",
+      "size": "1920x1080"
+    }
+  ]
+}

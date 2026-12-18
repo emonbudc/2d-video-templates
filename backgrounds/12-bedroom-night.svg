@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#2B3A5E"/>
+<path d="M0 560 h1280 v160 H0Z" fill="#4A3A5E"/>
+<ellipse cx="640" cy="660" rx="320" ry="42" fill="#34495E" stroke="#222" stroke-width="4"/>
+<g><rect x="880" y="70" width="300" height="330" fill="#16233F" stroke="#222" stroke-width="4"/>
+<path d="M1030 70 v330 M880 235 h300" stroke="#222" stroke-width="4"/>
+<path d="M1086 128 a52 52 0 1 0 34 92 a42 42 0 1 1-34-92Z" fill="#F6E3B4"/>
+<g fill="#fff"><circle cx="936" cy="140" r="5"/><circle cx="990" cy="300" r="5"/><circle cx="1120" cy="310" r="5"/><circle cx="950" cy="340" r="4"/><circle cx="1150" cy="170" r="4"/></g>
+<path d="M880 70 h54 v330 q-36-48-54-104Z M1180 70 h-54 v330 q36-48 54-104Z" fill="#5B4A8C" stroke="#222" stroke-width="4"/></g>
+<g><rect x="110" y="120" width="200" height="150" rx="8" fill="#F6E3B4" stroke="#222" stroke-width="4"/>
+<circle cx="176" cy="176" r="30" fill="#F2A93B"/><path d="M126 252 Q210 196 294 252 L294 262 L126 262Z" fill="#2E8B6E"/></g>
+<g><circle cx="470" cy="160" r="50" fill="#F7F3E8" stroke="#222" stroke-width="4"/>
+<path d="M470 160 L470 128 M470 160 L494 174" stroke="#222" stroke-width="6" stroke-linecap="round"/></g>
+<g><rect x="90" y="420" width="640" height="56" rx="16" fill="#7A4A2B" stroke="#222" stroke-width="4"/>
+<rect x="90" y="476" width="640" height="86" fill="#5E3A20" stroke="#222" stroke-width="4"/>
+<rect x="90" y="330" width="56" height="180" rx="14" fill="#8A5A2B" stroke="#222" stroke-width="4"/>
+<rect x="170" y="386" width="150" height="52" rx="20" fill="#fff" stroke="#222" stroke-width="4"/>
+<path d="M330 420 h400 v56 H330Z" fill="#C65D7B"/>
+<path d="M330 448 h400" stroke="#A84A66" stroke-width="8"/>
+<circle cx="470" cy="448" r="10" fill="#F6C6D4"/><circle cx="590" cy="448" r="10" fill="#F6C6D4"/></g>
+<g><rect x="790" y="470" width="120" height="92" fill="#7A4A2B" stroke="#222" stroke-width="4"/>
+<path d="M850 470 v-72 M850 398 h-40" stroke="#F2A93B" stroke-width="9" fill="none"/>
+<path d="M778 398 h64 l-12 44 h-40Z" fill="#F6C945" stroke="#222" stroke-width="3"/>
+<circle cx="810" cy="430" r="66" fill="#F6C945" opacity=".22"/></g>
+<text x="560" y="250" font-family="Anek Bangla, sans-serif" font-size="54" font-weight="bold" fill="#BFE3F5" opacity=".85">Z z z</text>
+</svg>

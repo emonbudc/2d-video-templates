@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#DCEFEA"/>
+<path d="M0 560 h1280 v160 H0Z" fill="#B9C6D2"/><path d="M0 616 h1280 M0 672 h1280" stroke="#9FB2C2" stroke-width="5"/>
+<rect x="290" y="36" width="700" height="76" rx="14" fill="#16365E" stroke="#222" stroke-width="4"/><text x="640.0" y="88" text-anchor="middle" font-family="Anek Bangla, sans-serif" font-size="44" font-weight="bold" fill="#fff">কম্পিউটার দোকান</text>
+<g><rect x="60" y="216" width="330" height="16" fill="#8A5A2B"/>
+<rect x="84" y="150" width="42" height="66" fill="#F2A93B" stroke="#222" stroke-width="3"/><rect x="140" y="162" width="42" height="54" fill="#E5484D" stroke="#222" stroke-width="3"/>
+<rect x="196" y="142" width="42" height="74" fill="#2E8B6E" stroke="#222" stroke-width="3"/><rect x="252" y="156" width="60" height="60" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="60" y="344" width="330" height="16" fill="#8A5A2B"/>
+<rect x="84" y="278" width="66" height="66" fill="#fff" stroke="#222" stroke-width="3"/><path d="M96 300 h42 M96 318 h42" stroke="#9AB6D2" stroke-width="6"/>
+<rect x="168" y="290" width="56" height="54" fill="#7FB3D5" stroke="#222" stroke-width="3"/><rect x="242" y="278" width="58" height="66" fill="#F6C6D4" stroke="#222" stroke-width="3"/></g>
+<g><rect x="890" y="150" width="320" height="216" rx="10" fill="#fff" stroke="#222" stroke-width="4"/>
+<rect x="890" y="150" width="320" height="52" fill="#F2A93B"/>
+<text x="1050" y="188" text-anchor="middle" font-family="Anek Bangla, sans-serif" font-size="34" font-weight="bold" fill="#1E2A3A">সেবা সমূহ</text>
+<path d="M946 240 h210 M946 282 h160 M946 324 h190" stroke="#9AB6D2" stroke-width="10" stroke-linecap="round"/>
+<circle cx="928" cy="240" r="7" fill="#2E8B6E"/><circle cx="928" cy="282" r="7" fill="#2E8B6E"/><circle cx="928" cy="324" r="7" fill="#2E8B6E"/></g>
+<g><circle cx="640" cy="196" r="16" fill="#5D6D7E"/>
+<path d="M640 196 L500 158 Q488 196 514 216Z M640 196 L780 158 Q792 196 766 216Z M640 196 L610 316 Q650 326 668 300Z" fill="#9FB2C2" stroke="#222" stroke-width="3"/></g>
+<g><rect x="90" y="466" width="1100" height="36" rx="10" fill="#8A5A2B" stroke="#222" stroke-width="4"/>
+<rect x="126" y="502" width="1028" height="110" fill="#A9713F" stroke="#222" stroke-width="4"/>
+<path d="M468 502 v110 M812 502 v110" stroke="#8A5A2B" stroke-width="7"/>
+<g><rect x="190" y="352" width="220" height="114" rx="8" fill="#222"/><rect x="204" y="364" width="192" height="90" fill="#BFE3F5"/>
+<path d="M222 434 L268 392 L304 410 L368 372" fill="none" stroke="#2E8B6E" stroke-width="7"/>
+<path d="M176 466 h248 l14 16 H162Z" fill="#444" stroke="#222" stroke-width="3"/></g>
+<g><rect x="850" y="398" width="240" height="68" rx="10" fill="#E8EDF2" stroke="#222" stroke-width="4"/>
+<rect x="892" y="340" width="156" height="66" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M914 364 h112 M914 384 h84" stroke="#9AB6D2" stroke-width="7"/>
+<rect x="900" y="430" width="140" height="16" fill="#C0CBD6"/><circle cx="1064" cy="416" r="7" fill="#2E8B6E"/></g></g>
+</svg>
