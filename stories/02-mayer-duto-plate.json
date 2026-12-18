@@ -1,0 +1,253 @@
+{
+ "title": "মায়ের দুটো প্লেট",
+ "episode": "রেপডক 2D গল্প — পর্ব ২",
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "6833e294717f47b5b57a3373c8df5248",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "gentle elderly mother, warm and emotional",
+   "fish_voice": "a76d242cc76442cf825311ed33bdf2be",
+   "fish_speed": 0.92
+  },
+  "ছেলে": {
+   "style": "young man, emotional and tearful",
+   "fish_voice": "0a8f45e56e5946b0b2363d175b97867b",
+   "fish_speed": 1.0
+  },
+  "খালা": {
+   "style": "curious neighbour woman, conversational",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.05
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/18-dadi.svg",
+     640,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "text": "গ্রামের এক বৃদ্ধা মা। তাঁর একমাত্র ছেলে ঢাকায় চাকরি করে। মাসে একবার বাড়ি আসে, কখনো কখনো সেটাও হয় না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/18-dadi.svg",
+     560,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "text": "প্রতিদিন রাতে মা খাবার টেবিলে দুটো প্লেট সাজিয়ে রাখেন। একটা নিজের জন্য, আরেকটা ছেলের জন্য।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/17-khala.svg",
+     500,
+     330
+    ],
+    [
+     "characters/18-dadi.svg",
+     780,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "খালা",
+     "text": "চাচি, আপনার ছেলে তো ঢাকায় থাকে। তাহলে প্রতিদিন দুটো প্লেট সাজিয়ে রাখেন কেন?"
+    },
+    {
+     "speaker": "মা",
+     "style": "smiling softly, nostalgic",
+     "text": "ও তো ছোটবেলায় বলেছিল, মা, তুমি একা একা খাবে না। আমি বড় হয়ে প্রতিদিন তোমার সঙ্গে খাব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/17-khala.svg",
+     500,
+     330
+    ],
+    [
+     "characters/18-dadi.svg",
+     780,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "খালা",
+     "text": "কিন্তু এখন তো সে বড় হয়েছে। কথা কি আর মনে আছে?"
+    },
+    {
+     "speaker": "মা",
+     "style": "quiet, emotional, holding back tears",
+     "text": "ওর মনে না থাকলেও আমার তো মনে আছে মা!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     560,
+     345
+    ],
+    [
+     "characters/18-dadi.svg",
+     800,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "text": "কয়েক দিন পর ছেলেটি হঠাৎ বাড়ি ফিরল। এসে দেখল, মা বিছানায় শুয়ে আছেন। শরীর খুব খারাপ।"
+    },
+    {
+     "speaker": "ছেলে",
+     "style": "worried and guilty",
+     "text": "মা, তুমি আমাকে আগে জানাওনি কেন?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     560,
+     345
+    ],
+    [
+     "characters/18-dadi.svg",
+     800,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "style": "weak, loving, gentle",
+     "text": "তুই ব্যস্ত থাকিস বাবা, বিরক্ত করতে ইচ্ছে করেনি।"
+    },
+    {
+     "speaker": "ছেলে",
+     "style": "crying, emotional",
+     "text": "মা, আজ থেকে তোমার সঙ্গে প্রতিদিন খাব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     560,
+     345
+    ],
+    [
+     "characters/18-dadi.svg",
+     800,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "text": "সেদিন রাতে ছেলে খাবার টেবিলে গিয়ে দেখল, মা দুটো প্লেট সাজিয়ে রেখেছেন।"
+    },
+    {
+     "speaker": "ছেলে",
+     "style": "soft, loving",
+     "text": "মা, আজ থেকে আর তোমাকে একা খেতে হবে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     560,
+     345
+    ],
+    [
+     "characters/18-dadi.svg",
+     800,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "style": "very emotional, weak and loving",
+     "text": "বাবা, আজ তো আমার খাওয়ার ইচ্ছা নেই। শুধু তোর সঙ্গে বসে থাকার ইচ্ছা করছে..."
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     560,
+     345
+    ],
+    [
+     "characters/18-dadi.svg",
+     800,
+     330
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "style": "deep emotional storytelling",
+     "text": "আর সেদিন প্রথমবার সে বুঝল, পৃথিবীতে এমন একজন মানুষ আছেন, যিনি তার ফেরার অপেক্ষায় নিজের প্রতিটি দিন পার করে দেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "end_card": true,
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "style": "warm, heartfelt appeal",
+     "text": "যাদের মা এখনো বেঁচে আছেন, আজ অন্তত একবার ফোন করে জিজ্ঞেস করুন — মা, খেয়েছো?"
+    }
+   ]
+  }
+ ]
+}

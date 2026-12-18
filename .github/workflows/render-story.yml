@@ -9,6 +9,7 @@ on:
         default: 01-arifer-school-bhorti
         options:
           - 01-arifer-school-bhorti
+          - 02-mayer-duto-plate
       voice_engine:
         description: "ভয়েস ইঞ্জিন"
         type: choice

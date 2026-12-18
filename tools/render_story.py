@@ -99,7 +99,7 @@ def make_voices(story):
             async def one(line, v, mp3):
                 async with sem:
                     await asyncio.to_thread(
-                        fish_tts, line["text"], v.get("style", "warmly"),
+                        fish_tts, line["text"], line.get("style", v.get("style", "warmly")),
                         mp3, v.get("fish_voice"), v.get("fish_speed", 1.05))
             await asyncio.gather(*[one(line, v, mp3)
                                    for _, _, line, v, mp3 in jobs])
