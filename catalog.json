@@ -183,6 +183,36 @@
       "file": "characters/36-woman-entrepreneur.svg",
       "name": "মহিলা উদ্যোক্তা",
       "role": "উদ্যোক্তা"
+    },
+    {
+      "file": "characters/37-butcher.svg",
+      "name": "কসাই",
+      "role": "কসাই"
+    },
+    {
+      "file": "characters/38-fisherman.svg",
+      "name": "জেলে",
+      "role": "জেলে"
+    },
+    {
+      "file": "characters/39-electrician.svg",
+      "name": "ইলেকট্রিশিয়ান",
+      "role": "ইলেকট্রিশিয়ান"
+    },
+    {
+      "file": "characters/40-barber.svg",
+      "name": "নাপিত",
+      "role": "নাপিত"
+    },
+    {
+      "file": "characters/41-housewife.svg",
+      "name": "গৃহিণী",
+      "role": "গৃহিণী"
+    },
+    {
+      "file": "characters/42-schoolboy.svg",
+      "name": "স্কুলছাত্র",
+      "role": "স্কুলছাত্র"
     }
   ],
   "expressions": [
@@ -307,6 +337,36 @@
       "file": "backgrounds/18-fair.svg",
       "name": "মেলার মাঠ",
       "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/19-office-room.svg",
+      "name": "অফিস রুম",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/20-bank.svg",
+      "name": "ব্যাংকের ভেতর",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/21-pharmacy.svg",
+      "name": "ফার্মেসি",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/22-tea-stall.svg",
+      "name": "চায়ের দোকানের ভেতর",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/23-playground.svg",
+      "name": "খেলার মাঠ",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/24-rainy-road.svg",
+      "name": "বর্ষার রাস্তা",
+      "size": "1920x1080"
     }
   ],
   "props": [
@@ -357,6 +417,54 @@
     {
       "file": "props/umbrella.svg",
       "name": "ছাতা"
+    },
+    {
+      "file": "props/cng.svg",
+      "name": "সিএনজি"
+    },
+    {
+      "file": "props/motorbike.svg",
+      "name": "মোটরসাইকেল"
+    },
+    {
+      "file": "props/train.svg",
+      "name": "ট্রেন"
+    },
+    {
+      "file": "props/cow.svg",
+      "name": "গরু"
+    },
+    {
+      "file": "props/goat.svg",
+      "name": "ছাগল"
+    },
+    {
+      "file": "props/hen.svg",
+      "name": "মুরগি"
+    },
+    {
+      "file": "props/cat.svg",
+      "name": "বিড়াল"
+    },
+    {
+      "file": "props/dog.svg",
+      "name": "কুকুর"
+    },
+    {
+      "file": "props/fish.svg",
+      "name": "মাছ"
+    },
+    {
+      "file": "props/school-bag.svg",
+      "name": "স্কুল ব্যাগ"
+    },
+    {
+      "file": "props/chair.svg",
+      "name": "চেয়ার"
+    },
+    {
+      "file": "props/table-fan.svg",
+      "name": "টেবিল ফ্যান"
     }
   ]
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""2D story-video cast: 36 characters as transparent SVG files.
+"""2D story-video cast: 42 characters as transparent SVG files.
 Sized for YouTube 16:9 (1920x1080) scenes: place at ~480-540px tall
 (adults), ~360px children, ~280px toddler; feet on the scene floor line.
 Regenerate: python3 generate-characters.py
@@ -51,6 +51,12 @@ CAST = [
  ("34-bon","বোন","বোন",dict(body="dress",c="#2E8B6E",hijab="#F6C6D4",female=1,prop="book")),
  ("35-traffic-police","ট্রাফিক পুলিশ","ট্রাফিক পুলিশ",dict(body="shirt",c="#FFFFFF",pant="#16365E",hair="capblue",mustache=1,prop="stick",skin="#D99E6E")),
  ("36-woman-entrepreneur","মহিলা উদ্যোক্তা","উদ্যোক্তা",dict(body="dress",c="#16365E",hijab="#8E2F3C",female=1,prop="laptop")),
+ ("37-butcher","কসাই","কসাই",dict(body="shirt",c="#E8EDF2",pant="#4A4A4A",hair="capred",mustache=1,apron="#8E2F3C",skin="#D99E6E")),
+ ("38-fisherman","জেলে","জেলে",dict(body="lungi",c="#7FB3D5",lungi="#8E44AD",hair="gamcha",beard="small",prop="basket",skin="#A96B3F")),
+ ("39-electrician","ইলেকট্রিশিয়ান","ইলেকট্রিশিয়ান",dict(body="shirt",c="#2F6FBE",pant="#2B3A4A",hair="capgreen",prop="wrench")),
+ ("40-barber","নাপিত","নাপিত",dict(body="shirt",c="#FFFFFF",pant="#33506E",hair="side",mustache=1,prop="scissors",skin="#D99E6E")),
+ ("41-housewife","গৃহিণী","গৃহিণী",dict(body="sari",c="#0F766E",hair="bun",female=1,prop="bowl")),
+ ("42-schoolboy","স্কুলছাত্র","স্কুলছাত্র",dict(body="child",c="#FFFFFF",hair="side")),
 ]
 
 def arm(x, r, c, skin):

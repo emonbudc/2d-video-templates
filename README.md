@@ -4,21 +4,22 @@
 
 ## কী আছে
 
-- **characters/** — 36টা ক্যারেক্টার, transparent SVG (640×1140)। `characters/expressions/`-এ রফিকের ৬টা এক্সপ্রেশন (happy, sad, angry, surprised, think, love)।
-- **backgrounds/** — 18টা ব্যাকগ্রাউন্ড, 1920×1080। নিচের মাঝখানটা ক্যারেক্টার দাঁড়ানোর জন্য ফাঁকা রাখা।
-- **props/** — 12টা প্রপ/অবজেক্ট, transparent SVG (রিকশা, বাস, নৌকা, মোবাইল ইত্যাদি)।
+- **characters/** — 42টা ক্যারেক্টার, transparent SVG (640×1140)। `characters/expressions/`-এ রফিকের ৬টা এক্সপ্রেশন (happy, sad, angry, surprised, think, love)।
+- **backgrounds/** — 24টা ব্যাকগ্রাউন্ড, 1920×1080। নিচের মাঝখানটা ক্যারেক্টার দাঁড়ানোর জন্য ফাঁকা রাখা।
+- **props/** — 24টা প্রপ/অবজেক্ট, transparent SVG (রিকশা, বাস, নৌকা, মোবাইল ইত্যাদি)।
 - **catalog.json** — সব ফাইলের নাম/ভূমিকার তালিকা (প্রোগ্রাম থেকে পড়ার জন্য)।
 - **tools/** — জেনারেটর স্ক্রিপ্ট; নতুন টেমপ্লেট যোগ বা রঙ বদলাতে এগুলো চালালেই সব ফাইল আবার তৈরি হয়:
   - `python3 tools/generate-characters.py`
   - `python3 tools/generate-backgrounds.py`
   - `python3 tools/generate-props.py`
+  - `python3 tools/update-catalog.py`
 - প্রিভিউ: প্রতিটা ফোল্ডারের `preview.html` ব্রাউজারে খুললেই সব একসঙ্গে দেখা যাবে।
 
 ## 16:9 সিনে বসানোর মাপ
 
 1920×1080 সিনে প্রাপ্তবয়স্ক ক্যারেক্টার ~৪৮০–৫৪০px উঁচু, শিশু ~৩৬০px, বাবু ~২৮০px; পা ফ্লোর লাইনে রাখতে হবে।
 
-## ক্যারেক্টার (36)
+## ক্যারেক্টার (42)
 
 | নাম | ভূমিকা | ফাইল |
 |---|---|---|
@@ -58,8 +59,14 @@
 | বোন | বোন | `characters/34-bon.svg` |
 | ট্রাফিক পুলিশ | ট্রাফিক পুলিশ | `characters/35-traffic-police.svg` |
 | মহিলা উদ্যোক্তা | উদ্যোক্তা | `characters/36-woman-entrepreneur.svg` |
+| কসাই | কসাই | `characters/37-butcher.svg` |
+| জেলে | জেলে | `characters/38-fisherman.svg` |
+| ইলেকট্রিশিয়ান | ইলেকট্রিশিয়ান | `characters/39-electrician.svg` |
+| নাপিত | নাপিত | `characters/40-barber.svg` |
+| গৃহিণী | গৃহিণী | `characters/41-housewife.svg` |
+| স্কুলছাত্র | স্কুলছাত্র | `characters/42-schoolboy.svg` |
 
-## ব্যাকগ্রাউন্ড (18)
+## ব্যাকগ্রাউন্ড (24)
 
 | নাম | ফাইল |
 |---|---|
@@ -81,8 +88,14 @@
 | শহরের রাস্তা | `backgrounds/16-city-road.svg` |
 | পুকুরপাড় | `backgrounds/17-pond.svg` |
 | মেলার মাঠ | `backgrounds/18-fair.svg` |
+| অফিস রুম | `backgrounds/19-office-room.svg` |
+| ব্যাংকের ভেতর | `backgrounds/20-bank.svg` |
+| ফার্মেসি | `backgrounds/21-pharmacy.svg` |
+| চায়ের দোকানের ভেতর | `backgrounds/22-tea-stall.svg` |
+| খেলার মাঠ | `backgrounds/23-playground.svg` |
+| বর্ষার রাস্তা | `backgrounds/24-rainy-road.svg` |
 
-## প্রপস (12)
+## প্রপস (24)
 
 | নাম | ফাইল |
 |---|---|
@@ -98,6 +111,18 @@
 | চায়ের কাপ | `props/tea-cup.svg` |
 | বই | `props/book.svg` |
 | ছাতা | `props/umbrella.svg` |
+| সিএনজি | `props/cng.svg` |
+| মোটরসাইকেল | `props/motorbike.svg` |
+| ট্রেন | `props/train.svg` |
+| গরু | `props/cow.svg` |
+| ছাগল | `props/goat.svg` |
+| মুরগি | `props/hen.svg` |
+| বিড়াল | `props/cat.svg` |
+| কুকুর | `props/dog.svg` |
+| মাছ | `props/fish.svg` |
+| স্কুল ব্যাগ | `props/school-bag.svg` |
+| চেয়ার | `props/chair.svg` |
+| টেবিল ফ্যান | `props/table-fan.svg` |
 
 ## স্টাইল
 

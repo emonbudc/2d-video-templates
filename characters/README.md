@@ -36,5 +36,11 @@
 - `34-bon.svg` — বোন (বোন)
 - `35-traffic-police.svg` — ট্রাফিক পুলিশ (ট্রাফিক পুলিশ)
 - `36-woman-entrepreneur.svg` — মহিলা উদ্যোক্তা (উদ্যোক্তা)
+- `37-butcher.svg` — কসাই (কসাই)
+- `38-fisherman.svg` — জেলে (জেলে)
+- `39-electrician.svg` — ইলেকট্রিশিয়ান (ইলেকট্রিশিয়ান)
+- `40-barber.svg` — নাপিত (নাপিত)
+- `41-housewife.svg` — গৃহিণী (গৃহিণী)
+- `42-schoolboy.svg` — স্কুলছাত্র (স্কুলছাত্র)
 
 Transparent SVG, viewBox 160×285, exported 640×1140. For a 1920×1080 scene place adults ~480–540px tall, children ~360px, toddler ~280px, feet on the floor line. Rafik expressions in `expressions/`. Backgrounds: `../backgrounds/`. Regenerate: `../generate-characters.py`.

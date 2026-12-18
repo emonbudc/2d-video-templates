@@ -92,6 +92,118 @@ PROPS = {
 <path d="M160 34 Q110 70 92 140 M160 34 Q210 70 228 140" fill="none" stroke="#C0392B" stroke-width="7"/>
 <path d="M160 34 v-14" stroke="#333" stroke-width="8" stroke-linecap="round"/>
 <path d="M160 140 v66 q0 26-26 26 q-24 0-24-24" fill="none" stroke="#7A4A2B" stroke-width="11" stroke-linecap="round"/>"""),
+"cng": ("সিএনজি", f"""
+<path d="M52 196 L62 96 Q66 62 116 56 L214 56 Q258 62 272 116 L282 196Z" fill="#2E8B6E" stroke="{O}" stroke-width="4"/>
+<path d="M84 120 L92 78 Q96 68 116 66 L150 66 L150 120Z M162 66 L210 66 Q236 70 246 120 L162 120Z" fill="#BFE3F5" stroke="{O}" stroke-width="4"/>
+<rect x="52" y="150" width="230" height="18" fill="#F2A93B"/>
+<circle cx="102" cy="200" r="28" fill="#222"/><circle cx="102" cy="200" r="12" fill="#C0CBD6"/>
+<circle cx="236" cy="200" r="28" fill="#222"/><circle cx="236" cy="200" r="12" fill="#C0CBD6"/>
+<circle cx="272" cy="140" r="11" fill="#F6C945" stroke="{O}" stroke-width="3"/>"""),
+"motorbike": ("মোটরসাইকেল", f"""
+<circle cx="74" cy="182" r="46" fill="none" stroke="{O}" stroke-width="10"/>
+<circle cx="250" cy="182" r="46" fill="none" stroke="{O}" stroke-width="10"/>
+<path d="M74 182 L140 118 L206 118 L250 182 M140 118 L160 182" stroke="#C0392B" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 104 h76 l-10 24 h-56Z" fill="#222" stroke="{O}" stroke-width="4"/>
+<path d="M206 118 L228 76 M228 76 q24-6 32 12" fill="none" stroke="#333" stroke-width="9" stroke-linecap="round"/>
+<circle cx="238" cy="108" r="14" fill="#F6C945" stroke="{O}" stroke-width="3"/>
+<rect x="130" y="146" width="62" height="34" rx="10" fill="#5D6D7E" stroke="{O}" stroke-width="4"/>"""),
+"train": ("ট্রেন", f"""
+<rect x="28" y="62" width="238" height="112" rx="20" fill="#0F766E" stroke="{O}" stroke-width="5"/>
+<rect x="28" y="62" width="238" height="38" rx="20" fill="#F2A93B"/>
+<g fill="#BFE3F5" stroke="{O}" stroke-width="4"><rect x="48" y="114" width="44" height="40" rx="8"/><rect x="108" y="114" width="44" height="40" rx="8"/><rect x="168" y="114" width="44" height="40" rx="8"/></g>
+<path d="M266 84 L306 174 h-40Z" fill="#0F766E" stroke="{O}" stroke-width="5"/>
+<circle cx="292" cy="130" r="13" fill="#F6C945" stroke="{O}" stroke-width="3"/>
+<circle cx="82" cy="188" r="24" fill="#222"/><circle cx="82" cy="188" r="10" fill="#C0CBD6"/>
+<circle cx="200" cy="188" r="24" fill="#222"/><circle cx="200" cy="188" r="10" fill="#C0CBD6"/>
+<path d="M16 216 h288" stroke="#5D6D7E" stroke-width="9" stroke-linecap="round"/>"""),
+"cow": ("গরু", f"""
+<ellipse cx="150" cy="128" rx="96" ry="56" fill="#fff" stroke="{O}" stroke-width="4"/>
+<ellipse cx="116" cy="112" rx="34" ry="24" fill="#8A5A2B"/><ellipse cx="188" cy="146" rx="28" ry="20" fill="#8A5A2B"/>
+<g fill="#fff" stroke="{O}" stroke-width="4"><rect x="84" y="164" width="20" height="58" rx="8"/><rect x="196" y="164" width="20" height="58" rx="8"/></g>
+<path d="M56 104 Q30 76 52 52 Q84 34 108 58 Q120 92 96 116 Q72 126 56 104Z" fill="#fff" stroke="{O}" stroke-width="4"/>
+<ellipse cx="66" cy="104" rx="24" ry="18" fill="#F6C6D4" stroke="{O}" stroke-width="3"/>
+<circle cx="58" cy="102" r="3.5" fill="{O}"/><circle cx="76" cy="102" r="3.5" fill="{O}"/>
+<circle cx="84" cy="72" r="5" fill="{O}"/>
+<path d="M52 52 Q34 34 22 44 M104 54 Q118 34 132 42" fill="none" stroke="#C99A5B" stroke-width="9" stroke-linecap="round"/>
+<path d="M244 96 q26 44 8 92" fill="none" stroke="{O}" stroke-width="7" stroke-linecap="round"/>
+<circle cx="250" cy="196" r="12" fill="#8A5A2B"/>"""),
+"goat": ("ছাগল", f"""
+<ellipse cx="156" cy="134" rx="82" ry="48" fill="#E8EDF2" stroke="{O}" stroke-width="4"/>
+<ellipse cx="128" cy="120" rx="28" ry="20" fill="#9FB2C2"/>
+<g fill="#E8EDF2" stroke="{O}" stroke-width="4"><rect x="96" y="164" width="16" height="56" rx="7"/><rect x="200" y="164" width="16" height="56" rx="7"/></g>
+<path d="M78 108 Q56 78 78 54 Q108 40 126 66 Q132 100 108 118 Q90 126 78 108Z" fill="#E8EDF2" stroke="{O}" stroke-width="4"/>
+<ellipse cx="84" cy="108" rx="18" ry="14" fill="#F6C6D4" stroke="{O}" stroke-width="3"/>
+<circle cx="102" cy="76" r="5" fill="{O}"/>
+<path d="M84 54 Q72 28 52 30 M118 56 Q124 28 144 30" fill="none" stroke="#C99A5B" stroke-width="9" stroke-linecap="round"/>
+<path d="M88 122 l-6 26 h18Z" fill="#C0CBD6" stroke="{O}" stroke-width="3"/>
+<path d="M236 104 q22-26 34-16 q-6 30-28 38Z" fill="#E8EDF2" stroke="{O}" stroke-width="4"/>"""),
+"hen": ("মুরগি", f"""
+<ellipse cx="156" cy="148" rx="82" ry="58" fill="#fff" stroke="{O}" stroke-width="4"/>
+<path d="M96 132 Q60 84 30 92 Q52 132 78 158Z" fill="#E07B39" stroke="{O}" stroke-width="4"/>
+<path d="M104 116 Q76 64 44 66 Q70 108 90 136Z" fill="#C0392B" stroke="{O}" stroke-width="4"/>
+<circle cx="226" cy="92" r="36" fill="#fff" stroke="{O}" stroke-width="4"/>
+<path d="M204 62 q-4-24 14-26 q4 12 12 6 q14-8 18 8 q12 2 6 16 q-24 12-50-4Z" fill="#E5484D" stroke="{O}" stroke-width="3"/>
+<path d="M258 92 l34 12-34 14Z" fill="#F2A93B" stroke="{O}" stroke-width="3"/>
+<circle cx="234" cy="88" r="5" fill="{O}"/>
+<ellipse cx="156" cy="152" rx="42" ry="30" fill="#F6E3B4" stroke="{O}" stroke-width="3"/>
+<path d="M136 204 v24 M180 204 v24 M122 228 h28 M166 228 h28" stroke="#F2A93B" stroke-width="7" stroke-linecap="round"/>"""),
+"cat": ("বিড়াল", f"""
+<ellipse cx="160" cy="164" rx="76" ry="52" fill="#F2A93B" stroke="{O}" stroke-width="4"/>
+<circle cx="160" cy="92" r="52" fill="#F2A93B" stroke="{O}" stroke-width="4"/>
+<path d="M122 60 L112 16 L150 40Z M198 60 L208 16 L170 40Z" fill="#F2A93B" stroke="{O}" stroke-width="4"/>
+<path d="M124 52 L120 30 L140 42Z M196 52 L200 30 L180 42Z" fill="#F6C6D4"/>
+<path d="M128 92 Q138 84 148 92 M172 92 Q182 84 192 92" fill="none" stroke="{O}" stroke-width="4" stroke-linecap="round"/>
+<path d="M154 104 h12 l-6 8Z" fill="#C65D7B"/>
+<path d="M160 112 Q160 122 148 122 M160 112 Q160 122 172 122" fill="none" stroke="{O}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M104 104 h-34 M108 118 l-32 8 M216 104 h34 M212 118 l32 8" stroke="{O}" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M232 178 q52-6 46-56" fill="none" stroke="#F2A93B" stroke-width="16" stroke-linecap="round"/>
+<path d="M120 140 v30 M160 146 v30 M200 140 v30" stroke="#D98E22" stroke-width="8" stroke-linecap="round"/>"""),
+"dog": ("কুকুর", f"""
+<ellipse cx="156" cy="150" rx="86" ry="52" fill="#C98A5A" stroke="{O}" stroke-width="4"/>
+<ellipse cx="190" cy="132" rx="34" ry="24" fill="#A9713F"/>
+<g fill="#C98A5A" stroke="{O}" stroke-width="4"><rect x="92" y="182" width="20" height="44" rx="8"/><rect x="202" y="182" width="20" height="44" rx="8"/></g>
+<circle cx="84" cy="104" r="46" fill="#C98A5A" stroke="{O}" stroke-width="4"/>
+<path d="M52 76 Q30 118 52 142 Q78 128 74 84Z" fill="#8A5A2B" stroke="{O}" stroke-width="4"/>
+<ellipse cx="58" cy="122" rx="26" ry="20" fill="#E9C9A8" stroke="{O}" stroke-width="3"/>
+<circle cx="44" cy="114" r="8" fill="#222"/>
+<circle cx="88" cy="96" r="6" fill="{O}"/>
+<path d="M58 138 q4 18 20 16" fill="none" stroke="#C65D7B" stroke-width="9" stroke-linecap="round"/>
+<path d="M240 122 q44-30 58-6 q-20 34-52 34Z" fill="#C98A5A" stroke="{O}" stroke-width="4"/>
+<rect x="96" y="132" width="34" height="16" rx="8" fill="#E5484D" transform="rotate(24 113 140)"/>"""),
+"fish": ("মাছ", f"""
+<path d="M36 120 Q120 40 220 84 Q268 104 284 120 Q268 136 220 156 Q120 200 36 120Z" fill="#5DB9E8" stroke="{O}" stroke-width="4"/>
+<path d="M52 120 L6 72 Q18 120 6 168Z" fill="#2F6FBE" stroke="{O}" stroke-width="4"/>
+<path d="M120 66 Q150 30 196 44 Q176 76 140 84Z" fill="#2F6FBE" stroke="{O}" stroke-width="4"/>
+<path d="M150 156 Q176 192 214 184 Q196 152 166 144Z" fill="#2F6FBE" stroke="{O}" stroke-width="4"/>
+<circle cx="238" cy="108" r="9" fill="#fff" stroke="{O}" stroke-width="3"/><circle cx="240" cy="109" r="4.5" fill="{O}"/>
+<path d="M262 132 Q248 140 236 134" fill="none" stroke="{O}" stroke-width="4" stroke-linecap="round"/>
+<path d="M196 76 Q176 120 196 164" fill="none" stroke="#2F6FBE" stroke-width="7"/>
+<path d="M110 92 q18 14 0 28 M140 84 q18 14 0 28 M110 128 q18 14 0 28" fill="none" stroke="#BFE3F5" stroke-width="6" stroke-linecap="round"/>
+<circle cx="282" cy="60" r="10" fill="none" stroke="#8FC3E8" stroke-width="4"/><circle cx="300" cy="36" r="7" fill="none" stroke="#8FC3E8" stroke-width="4"/>"""),
+"school-bag": ("স্কুল ব্যাগ", f"""
+<path d="M112 52 Q160 18 208 52" fill="none" stroke="#8E2F3C" stroke-width="12"/>
+<rect x="76" y="48" width="168" height="178" rx="34" fill="#E5484D" stroke="{O}" stroke-width="4"/>
+<rect x="76" y="48" width="168" height="52" rx="26" fill="#C0392B"/>
+<rect x="112" y="138" width="96" height="66" rx="18" fill="#F2A93B" stroke="{O}" stroke-width="4"/>
+<path d="M112 162 h96" stroke="#D98E22" stroke-width="7"/>
+<circle cx="160" cy="96" r="20" fill="#fff" stroke="{O}" stroke-width="3"/>
+<path d="M160 82 l4 10 11 1-8 7 2 11-9-6-9 6 2-11-8-7 11-1Z" fill="#F2A93B"/>
+<rect x="52" y="110" width="28" height="76" rx="13" fill="#C0392B" stroke="{O}" stroke-width="4"/>
+<rect x="240" y="110" width="28" height="76" rx="13" fill="#C0392B" stroke="{O}" stroke-width="4"/>"""),
+"chair": ("চেয়ার", f"""
+<rect x="96" y="26" width="128" height="118" rx="20" fill="#8A5A2B" stroke="{O}" stroke-width="4"/>
+<rect x="118" y="48" width="84" height="74" rx="14" fill="#A9713F"/>
+<rect x="76" y="144" width="168" height="30" rx="12" fill="#7A4A2B" stroke="{O}" stroke-width="4"/>
+<path d="M96 174 L84 228 M224 174 L236 228" stroke="#6E452B" stroke-width="14" stroke-linecap="round"/>
+<path d="M90 204 h140" stroke="#6E452B" stroke-width="9" stroke-linecap="round"/>"""),
+"table-fan": ("টেবিল ফ্যান", f"""
+<circle cx="160" cy="104" r="86" fill="#DFF3FA" stroke="{O}" stroke-width="4"/>
+<g fill="#7FB3D5" stroke="{O}" stroke-width="3">
+<path d="M160 104 L160 34 Q204 52 196 96Z"/><path d="M160 104 L224 140 Q192 176 160 150Z"/><path d="M160 104 L96 140 Q128 176 160 150Z"/></g>
+<circle cx="160" cy="104" r="20" fill="#5D6D7E" stroke="{O}" stroke-width="4"/>
+<circle cx="160" cy="104" r="86" fill="none" stroke="#9FB2C2" stroke-width="5" stroke-dasharray="4 14"/>
+<path d="M160 190 v22" stroke="#5D6D7E" stroke-width="12"/>
+<path d="M96 228 h128 l-14-18 h-100Z" fill="#34495E" stroke="{O}" stroke-width="4"/>"""),
 }
 
 def main():

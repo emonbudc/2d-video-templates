@@ -18,5 +18,11 @@
 - `16-city-road.svg` — শহরের রাস্তা (1920×1080, viewBox 1280×720)
 - `17-pond.svg` — পুকুরপাড় (1920×1080, viewBox 1280×720)
 - `18-fair.svg` — মেলার মাঠ (1920×1080, viewBox 1280×720)
+- `19-office-room.svg` — অফিস রুম (1920×1080, viewBox 1280×720)
+- `20-bank.svg` — ব্যাংকের ভেতর (1920×1080, viewBox 1280×720)
+- `21-pharmacy.svg` — ফার্মেসি (1920×1080, viewBox 1280×720)
+- `22-tea-stall.svg` — চায়ের দোকানের ভেতর (1920×1080, viewBox 1280×720)
+- `23-playground.svg` — খেলার মাঠ (1920×1080, viewBox 1280×720)
+- `24-rainy-road.svg` — বর্ষার রাস্তা (1920×1080, viewBox 1280×720)
 
 Flat SVG, #222 outline, same style as the 30-character cast. Lower centre kept clear for characters. Regenerate with `../generate-backgrounds.py`. Preview: `preview.html`.

@@ -501,6 +501,140 @@ SCENES["18-fair"] = ("মেলার মাঠ", f"""
 """)
 
 
+# 19. Office room
+SCENES["19-office-room"] = ("অফিস রুম", f"""
+<rect width="1280" height="720" fill="#EAF2F8"/>
+<path d="M0 560 h1280 v160 H0Z" fill="#B9C6D2"/><path d="M0 616 h1280 M0 672 h1280" stroke="#9FB2C2" stroke-width="5"/>
+<g><rect x="70" y="80" width="300" height="330" fill="#BFE3F5" stroke="{O}" stroke-width="4"/>
+<path d="M220 80 v330 M70 245 h300" stroke="{O}" stroke-width="4"/><circle cx="310" cy="150" r="30" fill="#F6C945"/>
+<g fill="#9FB2C2"><rect x="96" y="300" width="60" height="110"/><rect x="180" y="268" width="60" height="142"/><rect x="264" y="316" width="60" height="94"/></g></g>
+<g><rect x="480" y="90" width="320" height="200" rx="10" fill="#fff" stroke="{O}" stroke-width="4"/>
+<path d="M516 150 h180 M516 196 h240 M516 242 h140" stroke="#9AB6D2" stroke-width="11" stroke-linecap="round"/>
+<circle cx="736" cy="140" r="26" fill="#F2A93B"/><path d="M520 262 L600 216 L664 238 L756 186" fill="none" stroke="#2E8B6E" stroke-width="8"/></g>
+<g><circle cx="1120" cy="160" r="56" fill="#fff" stroke="{O}" stroke-width="4"/>
+<path d="M1120 160 L1120 124 M1120 160 L1146 176" stroke="{O}" stroke-width="6" stroke-linecap="round"/></g>
+<g><rect x="880" y="300" width="330" height="26" fill="#8A5A2B"/>
+<g stroke="{O}" stroke-width="3"><rect x="904" y="228" width="34" height="72" fill="#E5484D"/><rect x="946" y="228" width="34" height="72" fill="#F2A93B"/>
+<rect x="988" y="228" width="34" height="72" fill="#2E8B6E"/><rect x="1030" y="228" width="34" height="72" fill="#2F6FBE"/>
+<rect x="1072" y="228" width="34" height="72" fill="#8E44AD"/><rect x="1114" y="228" width="34" height="72" fill="#16A085"/></g></g>
+<g><rect x="330" y="470" width="760" height="34" rx="10" fill="#8A5A2B" stroke="{O}" stroke-width="4"/>
+<rect x="366" y="504" width="688" height="112" fill="#A9713F" stroke="{O}" stroke-width="4"/>
+<g><rect x="470" y="330" width="250" height="140" rx="10" fill="#222"/><rect x="486" y="344" width="218" height="112" fill="#BFE3F5"/>
+<path d="M508 430 L562 382 L606 402 L678 356" fill="none" stroke="#2E8B6E" stroke-width="8"/>
+<rect x="566" y="470" width="58" height="12" fill="#444"/></g>
+<rect x="800" y="424" width="150" height="46" fill="#fff" stroke="{O}" stroke-width="3"/>
+<path d="M822 442 h106 M822 458 h76" stroke="#9AB6D2" stroke-width="7"/></g>
+<g><rect x="120" y="420" width="120" height="130" rx="18" fill="#34495E" stroke="{O}" stroke-width="4"/>
+<rect x="142" y="442" width="76" height="84" rx="12" fill="#2B3A4A"/></g>
+""")
+
+# 20. Bank interior
+SCENES["20-bank"] = ("ব্যাংকের ভেতর", f"""
+<rect width="1280" height="720" fill="#EAF4F8"/>
+<path d="M0 560 h1280 v160 H0Z" fill="#C7D8E2"/><path d="M0 616 h1280 M0 672 h1280" stroke="#AEC6D4" stroke-width="5"/>
+{sign(440,30,400,"ব্যাংক",bg="#16365E")}
+<g><rect x="90" y="170" width="1100" height="200" fill="#DFF3FA" stroke="{O}" stroke-width="4"/>
+<path d="M365 170 v200 M640 170 v200 M915 170 v200" stroke="{O}" stroke-width="4"/>
+<g fill="#BFE3F5"><circle cx="228" cy="270" r="52"/><circle cx="502" cy="270" r="52"/><circle cx="778" cy="270" r="52"/><circle cx="1052" cy="270" r="52"/></g>
+<g fill="#16365E"><rect x="170" y="140" width="116" height="44" rx="8"/><rect x="444" y="140" width="116" height="44" rx="8"/>
+<rect x="720" y="140" width="116" height="44" rx="8"/><rect x="994" y="140" width="116" height="44" rx="8"/></g>
+<g font-family="Anek Bangla, sans-serif" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">
+<text x="228" y="172">১</text><text x="502" y="172">২</text><text x="778" y="172">৩</text><text x="1052" y="172">৪</text></g></g>
+<g><rect x="70" y="440" width="1140" height="36" rx="10" fill="#16365E" stroke="{O}" stroke-width="4"/>
+<rect x="106" y="476" width="1068" height="128" fill="#1B4F8A" stroke="{O}" stroke-width="4"/>
+<path d="M373 476 v128 M640 476 v128 M907 476 v128" stroke="#16365E" stroke-width="7"/>
+<g><rect x="180" y="392" width="96" height="48" rx="6" fill="#2E8B6E" stroke="{O}" stroke-width="3"/><circle cx="228" cy="416" r="14" fill="#F6E3B4"/></g>
+<g><rect x="730" y="392" width="96" height="48" rx="6" fill="#2E8B6E" stroke="{O}" stroke-width="3"/><circle cx="778" cy="416" r="14" fill="#F6E3B4"/></g></g>
+""")
+
+# 21. Pharmacy
+SCENES["21-pharmacy"] = ("ফার্মেসি", f"""
+<rect width="1280" height="720" fill="#EAF7F0"/>
+<path d="M0 560 h1280 v160 H0Z" fill="#BFE3D2"/><path d="M0 616 h1280 M0 672 h1280" stroke="#9FD2BC" stroke-width="5"/>
+{sign(390,30,500,"ফার্মেসি",bg="#0F766E")}
+<path d="M622 44 h36 v12 h12 v12 h-12 v12 h-36 v-12 h-12 v-12 h12Z" fill="#fff" transform="translate(-300 6)"/>
+<g><rect x="60" y="210" width="1160" height="18" fill="#5D6D7E"/><rect x="60" y="360" width="1160" height="18" fill="#5D6D7E"/>
+<g stroke="{O}" stroke-width="3">
+<rect x="92" y="134" width="52" height="76" fill="#fff"/><rect x="162" y="146" width="52" height="64" fill="#F6C6D4"/><rect x="232" y="128" width="52" height="82" fill="#BFE3F5"/>
+<rect x="302" y="140" width="52" height="70" fill="#F2D492"/><rect x="372" y="134" width="52" height="76" fill="#C8E6C9"/><rect x="442" y="146" width="52" height="64" fill="#fff"/>
+<rect x="786" y="134" width="52" height="76" fill="#BFE3F5"/><rect x="856" y="128" width="52" height="82" fill="#fff"/><rect x="926" y="140" width="52" height="70" fill="#F6C6D4"/>
+<rect x="996" y="134" width="52" height="76" fill="#F2D492"/><rect x="1066" y="146" width="52" height="64" fill="#C8E6C9"/>
+<rect x="92" y="284" width="52" height="76" fill="#C8E6C9"/><rect x="162" y="296" width="52" height="64" fill="#fff"/><rect x="232" y="278" width="52" height="82" fill="#F6C6D4"/>
+<rect x="786" y="284" width="52" height="76" fill="#fff"/><rect x="856" y="278" width="52" height="82" fill="#F2D492"/><rect x="926" y="290" width="52" height="70" fill="#BFE3F5"/>
+<rect x="996" y="284" width="52" height="76" fill="#C8E6C9"/><rect x="1066" y="296" width="52" height="64" fill="#fff"/></g>
+<g fill="#E5484D"><path d="M110 156 h16 v10 h10 v16 h-10 v10 h-16 v-10 h-10 v-16 h10Z"/><path d="M874 150 h16 v10 h10 v16 h-10 v10 h-16 v-10 h-10 v-16 h10Z"/></g>
+<circle cx="640" cy="290" r="66" fill="#fff" stroke="{O}" stroke-width="4"/>
+<path d="M624 246 h32 v28 h28 v32 h-28 v28 h-32 v-28 h-28 v-32 h28Z" fill="#E5484D"/></g>
+<g><rect x="90" y="466" width="1100" height="34" rx="10" fill="#0F766E" stroke="{O}" stroke-width="4"/>
+<rect x="126" y="500" width="1028" height="112" fill="#12836F" stroke="{O}" stroke-width="4"/>
+<rect x="300" y="410" width="120" height="56" rx="8" fill="#fff" stroke="{O}" stroke-width="3"/>
+<path d="M322 432 h76 M322 450 h52" stroke="#9AB6D2" stroke-width="7"/>
+<rect x="860" y="398" width="140" height="68" rx="10" fill="#34495E" stroke="{O}" stroke-width="4"/>
+<rect x="884" y="366" width="92" height="40" rx="6" fill="#BFE3F5" stroke="{O}" stroke-width="3"/></g>
+""")
+
+# 22. Tea stall interior
+SCENES["22-tea-stall"] = ("চায়ের দোকানের ভেতর", f"""
+<rect width="1280" height="720" fill="#FDF0DC"/>
+<path d="M0 560 h1280 v160 H0Z" fill="#C98A5A"/><path d="M0 616 h1280 M0 672 h1280" stroke="#B97A4E" stroke-width="5"/>
+{sign(415,30,450,"চায়ের দোকান",bg="#F2A93B",fg="#1E2A3A")}
+<g><rect x="70" y="180" width="340" height="16" fill="#8A5A2B"/><rect x="870" y="180" width="340" height="16" fill="#8A5A2B"/>
+<g stroke="{O}" stroke-width="3"><rect x="96" y="116" width="56" height="64" fill="#F2D492"/><rect x="170" y="104" width="56" height="76" fill="#E5484D"/>
+<rect x="244" y="116" width="56" height="64" fill="#2E8B6E"/><rect x="896" y="116" width="56" height="64" fill="#7FB3D5"/>
+<rect x="970" y="104" width="56" height="76" fill="#C65D7B"/><rect x="1044" y="116" width="56" height="64" fill="#F2A93B"/></g>
+<circle cx="640" cy="210" r="54" fill="#fff" stroke="{O}" stroke-width="4"/>
+<path d="M640 210 L640 176 M640 210 L664 224" stroke="{O}" stroke-width="6" stroke-linecap="round"/></g>
+<g><rect x="90" y="450" width="1100" height="34" rx="10" fill="#8A5A2B" stroke="{O}" stroke-width="4"/>
+<rect x="126" y="484" width="1028" height="120" fill="#A9713F" stroke="{O}" stroke-width="4"/>
+<g><path d="M240 450 q-6-84 56-96 l44 0 q62 12 56 96Z" fill="#C0CBD6" stroke="{O}" stroke-width="4"/>
+<path d="M396 386 q64-16 74 30 l-62 12Z" fill="#9FB2C2" stroke="{O}" stroke-width="4"/>
+<path d="M300 354 q10-24 0-44 M340 354 q10-24 0-44" fill="none" stroke="#B9C6D2" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="318" cy="452" rx="96" ry="14" fill="#34495E"/></g>
+<g fill="#fff" stroke="{O}" stroke-width="3"><path d="M620 404 h52 l-6 46 h-40Z"/><path d="M706 404 h52 l-6 46 h-40Z"/><path d="M792 404 h52 l-6 46 h-40Z"/></g>
+<path d="M640 390 q6-14 0-26 M726 390 q6-14 0-26 M812 390 q6-14 0-26" fill="none" stroke="#B9C6D2" stroke-width="6" stroke-linecap="round"/>
+<g><ellipse cx="1020" cy="424" rx="76" ry="26" fill="#C0CBD6" stroke="{O}" stroke-width="4"/>
+<circle cx="984" cy="414" r="18" fill="#E9C46A"/><circle cx="1024" cy="406" r="18" fill="#E9C46A"/><circle cx="1060" cy="416" r="18" fill="#E9C46A"/></g></g>
+""")
+
+# 23. Playground
+SCENES["23-playground"] = ("খেলার মাঠ", f"""
+<rect width="1280" height="720" fill="#BFE3F5"/>{sun()}{cloud(260,100)}{cloud(720,76,.8)}
+<path d="M0 400 Q420 364 1280 404 L1280 720 L0 720Z" fill="#7FBF5A"/>
+<path d="M0 500 Q640 462 1280 504 L1280 720 L0 720Z" fill="#93CE6B"/>
+<ellipse cx="640" cy="600" rx="150" ry="44" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M640 470 V720" stroke="#fff" stroke-width="9"/>
+<g><path d="M120 560 V380 M420 560 V380 M120 380 h300" fill="none" stroke="#fff" stroke-width="14"/>
+<path d="M150 560 V410 M210 560 V410 M270 560 V410 M330 560 V410 M390 560 V410 M120 440 h300 M120 500 h300" stroke="#DCE9F5" stroke-width="5"/></g>
+<g><path d="M860 560 V380 M1160 560 V380 M860 380 h300" fill="none" stroke="#fff" stroke-width="14"/>
+<path d="M890 560 V410 M950 560 V410 M1010 560 V410 M1070 560 V410 M1130 560 V410 M860 440 h300 M860 500 h300" stroke="#DCE9F5" stroke-width="5"/></g>
+{tree(90,470,.8)}{tree(1190,470,.8)}
+<g><circle cx="640" cy="664" r="34" fill="#fff" stroke="{O}" stroke-width="4"/>
+<path d="M640 638 l16 18-8 22 h-16 l-8-22Z" fill="#222"/>
+<path d="M612 646 l12 10 M668 646 l-12 10 M624 690 l8-12 M656 690 l-8-12" stroke="{O}" stroke-width="4"/></g>
+""")
+
+# 24. Rainy road
+SCENES["24-rainy-road"] = ("বর্ষার রাস্তা", f"""
+<rect width="1280" height="720" fill="#A9BFD2"/>
+<g fill="#7E93A8"><ellipse cx="260" cy="120" rx="190" ry="62"/><ellipse cx="640" cy="92" rx="220" ry="68"/><ellipse cx="1020" cy="122" rx="190" ry="62"/></g>
+<g fill="#93A9BE"><ellipse cx="420" cy="150" rx="150" ry="48"/><ellipse cx="860" cy="152" rx="150" ry="48"/></g>
+<path d="M0 510 h1280 v210 H0Z" fill="#6E7B89"/>
+<path d="M380 720 L560 510 h160 L900 720Z" fill="#5D6D7E"/>
+<ellipse cx="300" cy="640" rx="150" ry="30" fill="#8FC3E8"/><ellipse cx="980" cy="620" rx="170" ry="32" fill="#8FC3E8"/>
+<ellipse cx="640" cy="684" rx="120" ry="24" fill="#8FC3E8"/>
+<g stroke="#DFF3FA" stroke-width="6" stroke-linecap="round">
+<path d="M140 220 l-22 54 M300 240 l-22 54 M460 220 l-22 54 M620 240 l-22 54 M780 220 l-22 54 M940 240 l-22 54 M1100 220 l-22 54"/>
+<path d="M220 330 l-22 54 M380 350 l-22 54 M540 330 l-22 54 M700 350 l-22 54 M860 330 l-22 54 M1020 350 l-22 54 M1180 330 l-22 54"/></g>
+<g><rect x="60" y="330" width="300" height="190" fill="#F6E3B4" stroke="{O}" stroke-width="4"/>
+<path d="M40 330 L210 258 L380 330Z" fill="#8E5A3B" stroke="{O}" stroke-width="4"/>
+<rect x="176" y="410" width="68" height="110" fill="#7A4A2B" stroke="{O}" stroke-width="4"/>
+<rect x="96" y="386" width="52" height="60" fill="#F6C945" stroke="{O}" stroke-width="4"/></g>
+{tree(1120,540,.9)}
+<g><path d="M520 470 Q640 380 760 470 Q700 438 640 470 Q580 438 520 470Z" fill="#E5484D" stroke="{O}" stroke-width="4"/>
+<path d="M640 470 v90" stroke="#7A4A2B" stroke-width="9" stroke-linecap="round"/></g>
+""")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     cards = []
