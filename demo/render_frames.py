@@ -61,7 +61,9 @@ def pop(t):
 
 def char(cid, x, h, floor, dx, lt, phase=0):
     slide = (1 - ease(lt / 0.9)) * dx
-    bob = abs(math.sin((lt * 2.2 + phase) * math.pi)) * (10 if lt < 0.9 else 3)
+    # gentle walk bob only while sliding in; then a barely-there idle sway
+    bob = (abs(math.sin((lt * 2.2 + phase) * math.pi)) * 5 * (1 - ease(lt / 0.9))
+           + math.sin((lt * 0.5 + phase) * math.pi) * 1.2)
     w = h * 160 / 285
     return (f'<g transform="translate({x+slide-w/2:.1f} {floor-h-bob:.1f}) scale({h/285:.4f})">'
             f'<use href="#{cid}"/></g>')
