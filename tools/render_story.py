@@ -112,6 +112,33 @@ def gemini_tts(text, voice_name, style, out):
     raise SystemExit(f"Gemini TTS failed on all models: {last}")
 
 
+def fish_tts(text, style, out, reference_id=None):
+    """Free Fish Audio TTS (s3-pro-free) with [emotion] tags."""
+    key = os.environ.get("FISH_AUDIO_API_KEY", "")
+    if not key:
+        raise SystemExit("FISH_AUDIO_API_KEY secret is not set")
+    body = {"text": f"[{style}] {text}", "format": "mp3",
+            "mp3_bitrate": 192, "normalize": True,
+            "prosody": {"speed": 1.05, "volume": 0}}
+    if reference_id:
+        body["reference_id"] = reference_id
+    last = None
+    for model in [os.environ.get("FISH_MODEL", "s3-pro-free"),
+                  "s2.1-pro-free", "s2-pro"]:
+        req = urllib.request.Request(
+            "https://api.fish.audio/v1/tts",
+            data=json.dumps(body).encode(), method="POST",
+            headers={"Authorization": f"Bearer {key}", "model": model,
+                     "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                out.write_bytes(resp.read())
+            return
+        except Exception as e:
+            last = e
+    raise SystemExit(f"Fish Audio failed: {last}")
+
+
 def make_voices(story):
     """All dialogue TTS in parallel. Returns per-scene [(line, wav, secs)]."""
     WORK.mkdir(exist_ok=True)
@@ -121,8 +148,42 @@ def make_voices(story):
             v = story["voices"][line["speaker"]]
             jobs.append((si, li, line, v, WORK / f"s{si}-l{li}.mp3"))
 
-    engine = os.environ.get("VOICE_ENGINE", "gemini")
-    if engine == "gemini":
+    engine = os.environ.get("VOICE_ENGINE", "auto")
+    if engine == "auto":
+        # Fish (free, fast) first when its key exists, Gemini as fallback;
+        # without a Fish key this is just Gemini.
+        use_fish = bool(os.environ.get("FISH_AUDIO_API_KEY"))
+        async def all_auto():
+            sem = asyncio.Semaphore(3)
+            async def one(line, v, mp3):
+                async with sem:
+                    if use_fish:
+                        try:
+                            await asyncio.to_thread(
+                                fish_tts, line["text"],
+                                v.get("style", "warmly"), mp3,
+                                v.get("fish_voice"))
+                            return
+                        except SystemExit:
+                            pass
+                    await asyncio.to_thread(
+                        gemini_tts, line["text"], v["gemini_voice"],
+                        v.get("style", "warmly"), mp3)
+            await asyncio.gather(*[one(line, v, mp3)
+                                   for _, _, line, v, mp3 in jobs])
+        asyncio.run(all_auto())
+    elif engine == "fish":
+        async def all_fish():
+            sem = asyncio.Semaphore(5)
+            async def one(line, v, mp3):
+                async with sem:
+                    await asyncio.to_thread(
+                        fish_tts, line["text"], v.get("style", "warmly"),
+                        mp3, v.get("fish_voice"))
+            await asyncio.gather(*[one(line, v, mp3)
+                                   for _, _, line, v, mp3 in jobs])
+        asyncio.run(all_fish())
+    elif engine == "gemini":
         async def all_gemini():
             sem = asyncio.Semaphore(3)
             async def one(line, v, mp3):
