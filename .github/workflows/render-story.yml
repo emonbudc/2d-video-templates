@@ -10,6 +10,7 @@ on:
         options:
           - 01-arifer-school-bhorti
           - 02-mayer-duto-plate
+          - 03-babar-purono-cycle
       voice_engine:
         description: "ভয়েস ইঞ্জিন"
         type: choice

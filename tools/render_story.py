@@ -197,13 +197,24 @@ def pop(t):
     return ease(t / .6) * 1.08 if t < .6 else 1.08 - .08 * ease((t - .6) / .4)
 
 
-def char(cid, x, h, floor, dx, lt, phase=0):
-    slide = (1 - ease(lt / 0.9)) * dx
-    bob = (abs(math.sin((lt * 2.2 + phase) * math.pi)) * 5 * (1 - ease(lt / 0.9))
-           + math.sin((lt * 0.5 + phase) * math.pi) * 1.2)
+def char(cid, x, h, floor, dx, lt, phase=0, talking=False):
+    # body movement: walk-in steps, breathing, sway, talking nod/bounce
+    walk = 1 - ease(lt / 0.9)
+    slide = walk * dx
+    steps = abs(math.sin((lt * 2.6 + phase) * math.pi)) * 7 * walk
+    breath = math.sin((lt * 0.45 + phase) * math.pi * 2) * 1.6
+    sway = math.sin((lt * 0.35 + phase) * math.pi * 2) * 1.4
+    nod = bounce = 0.0
+    if talking:
+        nod = math.sin(lt * math.pi * 2.2) * 2.2
+        bounce = abs(math.sin(lt * math.pi * 2.2)) * 3.5
+    bob = steps + breath + bounce
     w = h * 160 / 285
+    sy = h / 285 * (1 + 0.006 * math.sin((lt * 0.45 + phase) * math.pi * 2))
     return (f'<g transform="translate({x+slide-w/2:.1f} {floor-h-bob:.1f}) '
-            f'scale({h/285:.4f})"><use href="#{cid}"/></g>')
+            f'scale({h/285:.4f} {sy:.4f})">'
+            f'<g transform="rotate({sway+nod:.2f} 80 285)">'
+            f'<use href="#{cid}"/></g></g>')
 
 
 def prop(pid, x, y, w, lt, delay=0.9):
@@ -281,9 +292,10 @@ def main():
     for secs, _ in timings:
         starts.append(acc); acc += secs
 
-    n_frames = int(total * FPS)
+    fps = story.get("fps", FPS)
+    n_frames = int(total * fps)
     for fi in range(n_frames):
-        t = fi / FPS
+        t = fi / fps
         si = max(i for i, s in enumerate(starts) if s <= t)
         scene = story["scenes"][si]
         lt = t - starts[si]
@@ -291,9 +303,14 @@ def main():
         zoom = 1 + 0.04 * ease(lt / secs)
         op = min(ease(lt / 0.4), 1 - ease((lt - (secs - 0.4)) / 0.4))
         content = [f'<use href="#{aid(scene["bg"])}"/>']
+        talking_ci = -1
+        for (line, _, _), (start, end) in zip(voices[si], spans):
+            if start <= lt <= end:
+                talking_ci = line.get("ci", -1)
         for i, (path, x, h) in enumerate(scene["chars"]):
             dx = -300 if x < 640 else 300
-            content.append(char(aid(path), x, h, 655, dx, lt, i * 0.3))
+            content.append(char(aid(path), x, h, 655, dx, lt, i * 0.3,
+                                talking=(i == talking_ci)))
         for path, x, y, w in scene.get("props", []):
             content.append(prop(aid(path), x, y, w, lt))
         for (line, _, _), (start, end) in zip(voices[si], spans):
@@ -315,7 +332,7 @@ def main():
         (frames_dir / f"f{fi:04d}.svg").write_text(svg, encoding="utf-8")
     print(n_frames, "frames")
 
-    run("ffmpeg", "-y", "-v", "error", "-framerate", str(FPS),
+    run("ffmpeg", "-y", "-v", "error", "-framerate", str(fps),
         "-i", str(frames_dir / "f%04d.svg"), "-i", str(audio),
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
         "-preset", "veryfast", "-af",
