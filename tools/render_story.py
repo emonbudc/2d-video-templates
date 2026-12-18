@@ -37,23 +37,28 @@ async def tts(text, voice, pitch, rate, out):
 
 
 def make_voices(story):
-    """Returns per-scene list of (line, wav_path, seconds)."""
+    """All dialogue TTS in parallel. Returns per-scene [(line, wav, secs)]."""
     WORK.mkdir(exist_ok=True)
-    result = []
+    jobs = []
     for si, scene in enumerate(story["scenes"]):
-        lines = []
         for li, line in enumerate(scene["lines"]):
             v = story["voices"][line["speaker"]]
-            mp3 = WORK / f"s{si}-l{li}.mp3"
-            wav = WORK / f"s{si}-l{li}.wav"
-            asyncio.run(tts(line["text"], v["voice"], v.get("pitch", "+0Hz"),
-                            v.get("rate", "+0%"), mp3))
-            run("ffmpeg", "-y", "-v", "error", "-i", str(mp3),
-                "-ar", "44100", "-ac", "1", str(wav))
-            lines.append((line, wav, duration(wav)))
-            print(f"voice scene {si+1} line {li+1}: {line['speaker']} "
-                  f"{lines[-1][2]:.1f}s")
-        result.append(lines)
+            jobs.append((si, li, line, v, WORK / f"s{si}-l{li}.mp3"))
+
+    async def all_tts():
+        await asyncio.gather(*[
+            tts(line["text"], v["voice"], v.get("pitch", "+0Hz"),
+                v.get("rate", "+0%"), mp3)
+            for _, _, line, v, mp3 in jobs])
+    asyncio.run(all_tts())
+
+    result = [[] for _ in story["scenes"]]
+    for si, li, line, v, mp3 in jobs:
+        wav = WORK / f"s{si}-l{li}.wav"
+        run("ffmpeg", "-y", "-v", "error", "-i", str(mp3),
+            "-ar", "44100", "-ac", "1", str(wav))
+        result[si].append((line, wav, duration(wav)))
+    print(f"voice: {len(jobs)} lines generated in parallel")
     return result
 
 
@@ -190,7 +195,12 @@ def main():
             aid(c[0])
         for p in scene.get("props", []):
             aid(p[0])
-    defs = "\n".join(f'<g id="{v}">{inner(k)}</g>' for k, v in assets.items())
+    scene_defs = []
+    for scene in story["scenes"]:
+        paths = [scene["bg"]] + [c[0] for c in scene["chars"]] + \
+                [p[0] for p in scene.get("props", [])]
+        scene_defs.append("\n".join(
+            f'<g id="{assets[p]}">{inner(p)}</g>' for p in dict.fromkeys(paths)))
 
     frames_dir = WORK / "frames"
     frames_dir.mkdir(exist_ok=True)
@@ -229,7 +239,7 @@ def main():
                      + text_at(story["episode"], 640, 330, 58, "#ffffff")
                      + text_at(story["title"], 640, 410, 38, "#F2A93B") + "</g>")
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" '
-               f'viewBox="0 0 1280 720"><defs>{defs}</defs>'
+               f'viewBox="0 0 1280 720"><defs>{scene_defs[si]}</defs>'
                f'<g opacity="{op:.3f}"><g transform="translate(640 360) '
                f'scale({zoom:.4f}) translate(-640 -360)">{"".join(content)}</g></g>'
                f'{extra}</svg>')
@@ -239,7 +249,7 @@ def main():
     run("ffmpeg", "-y", "-v", "error", "-framerate", str(FPS),
         "-i", str(frames_dir / "f%04d.svg"), "-i", str(audio),
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
-        "-preset", "medium", "-c:a", "aac", "-b:a", "160k",
+        "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k",
         "-movflags", "+faststart", "-shortest", str(out_mp4))
     print("done", out_mp4, f"{duration(out_mp4):.1f}s")
 
