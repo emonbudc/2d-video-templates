@@ -56,16 +56,23 @@ def eleven_tts(text, voice_id, out):
         out.write_bytes(resp.read())
 
 
+_GEMINI_MODEL = [None]
+
+
 def gemini_tts(text, voice_name, style, out):
     """Free-tier studio voice via Google Gemini TTS (AI Studio key)."""
     key = os.environ.get("GEMINI_API_KEY", "")
     if not key:
         raise SystemExit("GEMINI_API_KEY secret is not set in GitHub Actions")
-    models = [os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts"),
-              "gemini-3.1-flash-tts-preview",
-              "gemini-2.5-flash-preview-tts"]
-    prompt = (f"Read aloud in Bangladeshi Bengali, {style}. "
-              f"Say exactly this text: {text}")
+    models = ([_GEMINI_MODEL[0]] if _GEMINI_MODEL[0] else
+              [os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts"),
+               "gemini-3.1-flash-tts-preview",
+               "gemini-2.5-flash-preview-tts"])
+    prompt = (f"# AUDIO PROFILE: story character\n"
+              f"## DIRECTOR'S NOTES\n"
+              f"Language: Bangladeshi Bengali. Style: {style}. "
+              f"Pace: natural, brisk conversational pace, not slow.\n"
+              f"## TRANSCRIPT\n{text}")
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -88,6 +95,7 @@ def gemini_tts(text, voice_name, style, out):
             pcm = base64.b64decode(
                 data["candidates"][0]["content"]["parts"][0]
                     ["inlineData"]["data"])
+            _GEMINI_MODEL[0] = model
             with wave.open(str(out), "wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000)
                 w.writeframes(pcm)
@@ -135,6 +143,7 @@ def make_voices(story):
     for si, li, line, v, mp3 in jobs:
         wav = WORK / f"s{si}-l{li}.wav"
         run("ffmpeg", "-y", "-v", "error", "-i", str(mp3),
+            "-filter:a", "atempo=1.18",
             "-ar", "44100", "-ac", "1", str(wav))
         result[si].append((line, wav, duration(wav)))
     print(f"voice: {len(jobs)} lines generated in parallel")
