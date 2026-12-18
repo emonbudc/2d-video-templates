@@ -90,8 +90,15 @@ def gemini_tts(text, voice_name, style, out):
             headers={"x-goog-api-key": key,
                      "Content-Type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                data = json.loads(resp.read())
+            for attempt in range(5):
+                try:
+                    with urllib.request.urlopen(req, timeout=120) as resp:
+                        data = json.loads(resp.read())
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code != 429 or attempt == 4:
+                        raise
+                    time.sleep(15 * (attempt + 1))
             pcm = base64.b64decode(
                 data["candidates"][0]["content"]["parts"][0]
                     ["inlineData"]["data"])
@@ -117,11 +124,14 @@ def make_voices(story):
     engine = os.environ.get("VOICE_ENGINE", "gemini")
     if engine == "gemini":
         async def all_gemini():
-            await asyncio.gather(*[
-                asyncio.to_thread(gemini_tts, line["text"],
-                                  v["gemini_voice"], v.get("style", "warmly"),
-                                  mp3)
-                for _, _, line, v, mp3 in jobs])
+            sem = asyncio.Semaphore(3)
+            async def one(line, v, mp3):
+                async with sem:
+                    await asyncio.to_thread(
+                        gemini_tts, line["text"], v["gemini_voice"],
+                        v.get("style", "warmly"), mp3)
+            await asyncio.gather(*[one(line, v, mp3)
+                                   for _, _, line, v, mp3 in jobs])
         asyncio.run(all_gemini())
     elif engine == "elevenlabs":
         async def all_eleven():
