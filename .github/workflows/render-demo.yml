@@ -1,0 +1,35 @@
+name: Render 30s demo video
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg, Bangla font and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core libraqm0
+          python3 -m pip install --quiet pillow
+
+      - name: Generate SVG frames
+        run: python3 demo/render_frames.py
+
+      - name: Encode MP4 (1920x1080, 30s)
+        run: |
+          ffmpeg -y -v error -framerate 24 -i demo/frames/f%04d.svg \
+            -c:v libx264 -pix_fmt yuv420p -crf 20 -preset medium \
+            -movflags +faststart repdoc-2d-template-demo-30s-16x9.mp4
+          ffprobe -v error -show_entries stream=width,height \
+            -show_entries format=duration,size \
+            -of default=noprint_wrappers=1 repdoc-2d-template-demo-30s-16x9.mp4
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: repdoc-2d-template-demo-30s-16x9
+          path: repdoc-2d-template-demo-30s-16x9.mp4
+          retention-days: 30

@@ -1,0 +1,37 @@
+name: Generate templates
+
+on:
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Regenerate characters, backgrounds, props and catalog
+        run: |
+          python3 tools/generate-characters.py
+          python3 tools/generate-backgrounds.py
+          python3 tools/generate-props.py
+          python3 tools/update-catalog.py
+          rm -f characters/preview-fragment.html backgrounds/preview-fragment.html
+          python3 - <<'PY'
+          import pathlib, xml.etree.ElementTree as ET
+          files = list(pathlib.Path('.').rglob('*.svg'))
+          for f in files:
+              ET.parse(f)
+          print(len(files), 'SVG files valid')
+          PY
+
+      - name: Upload template pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2d-video-templates-pack
+          path: |
+            characters/
+            backgrounds/
+            props/
+            catalog.json
+            README.md
+          retention-days: 30
