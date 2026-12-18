@@ -286,43 +286,57 @@
    "pitch": "+38Hz",
    "rate": "+6%",
    "voice": "bn-BD-NabanitaNeural",
-   "eleven_id": "MF3mGyEYCl7XYWbV9V6O"
+   "eleven_id": "MF3mGyEYCl7XYWbV9V6O",
+   "gemini_voice": "Leda",
+   "style": "bright and excited, like an 8-year-old boy"
   },
   "কামাল": {
    "pitch": "-16Hz",
    "rate": "+2%",
    "voice": "bn-IN-BashkarNeural",
-   "eleven_id": "ErXwobaYiN019PkySvjV"
+   "eleven_id": "ErXwobaYiN019PkySvjV",
+   "gemini_voice": "Fenrir",
+   "style": "friendly and helpful, like a shopkeeper"
   },
   "নুসরাত": {
    "pitch": "+0Hz",
    "rate": "+0%",
    "voice": "bn-BD-NabanitaNeural",
-   "eleven_id": "21m00Tcm4TlvDq8ikWAM"
+   "eleven_id": "21m00Tcm4TlvDq8ikWAM",
+   "gemini_voice": "Kore",
+   "style": "warm and cheerful, like a young mother"
   },
   "মা": {
    "pitch": "-12Hz",
    "rate": "-4%",
    "voice": "bn-IN-TanishaaNeural",
-   "eleven_id": "EXAVITQu4vr4xnSDxMaL"
+   "eleven_id": "EXAVITQu4vr4xnSDxMaL",
+   "gemini_voice": "Aoede",
+   "style": "gentle and wise, like an elderly mother"
   },
   "রফিক": {
    "pitch": "+0Hz",
    "rate": "+0%",
    "voice": "bn-IN-BashkarNeural",
-   "eleven_id": "pNInz6obpgDQGcFmaJgB"
+   "eleven_id": "pNInz6obpgDQGcFmaJgB",
+   "gemini_voice": "Charon",
+   "style": "warm and natural, like a young village father"
   },
   "সচিব সাহেব": {
    "pitch": "-6Hz",
    "rate": "-6%",
    "voice": "bn-IN-BashkarNeural",
-   "eleven_id": "VR6AewLTigWG4xSOukaG"
+   "eleven_id": "VR6AewLTigWG4xSOukaG",
+   "gemini_voice": "Orus",
+   "style": "calm and official, like a government officer"
   },
   "স্যার": {
    "pitch": "+10Hz",
    "rate": "-2%",
    "voice": "bn-IN-BashkarNeural",
-   "eleven_id": "TxGEqnHWrfWFTfGW9XjX"
+   "eleven_id": "TxGEqnHWrfWFTfGW9XjX",
+   "gemini_voice": "Puck",
+   "style": "kind and welcoming, like a school teacher"
   }
  }
 }

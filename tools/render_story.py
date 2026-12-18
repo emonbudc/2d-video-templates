@@ -56,6 +56,47 @@ def eleven_tts(text, voice_id, out):
         out.write_bytes(resp.read())
 
 
+def gemini_tts(text, voice_name, style, out):
+    """Free-tier studio voice via Google Gemini TTS (AI Studio key)."""
+    key = os.environ.get("GEMINI_API_KEY", "")
+    if not key:
+        raise SystemExit("GEMINI_API_KEY secret is not set in GitHub Actions")
+    models = [os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts"),
+              "gemini-3.1-flash-tts-preview",
+              "gemini-2.5-flash-preview-tts"]
+    prompt = (f"Read aloud in Bangladeshi Bengali, {style}. "
+              f"Say exactly this text: {text}")
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseModalities": ["AUDIO"],
+            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig":
+                                             {"voiceName": voice_name}}},
+        },
+    }).encode()
+    last = None
+    for model in dict.fromkeys(models):
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{model}:generateContent",
+            data=body, method="POST",
+            headers={"x-goog-api-key": key,
+                     "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                data = json.loads(resp.read())
+            pcm = base64.b64decode(
+                data["candidates"][0]["content"]["parts"][0]
+                    ["inlineData"]["data"])
+            with wave.open(str(out), "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000)
+                w.writeframes(pcm)
+            return
+        except Exception as e:  # model retired / not on free tier -> next
+            last = e
+    raise SystemExit(f"Gemini TTS failed on all models: {last}")
+
+
 def make_voices(story):
     """All dialogue TTS in parallel. Returns per-scene [(line, wav, secs)]."""
     WORK.mkdir(exist_ok=True)
@@ -65,8 +106,16 @@ def make_voices(story):
             v = story["voices"][line["speaker"]]
             jobs.append((si, li, line, v, WORK / f"s{si}-l{li}.mp3"))
 
-    engine = os.environ.get("VOICE_ENGINE", "elevenlabs")
-    if engine == "elevenlabs":
+    engine = os.environ.get("VOICE_ENGINE", "gemini")
+    if engine == "gemini":
+        async def all_gemini():
+            await asyncio.gather(*[
+                asyncio.to_thread(gemini_tts, line["text"],
+                                  v["gemini_voice"], v.get("style", "warmly"),
+                                  mp3)
+                for _, _, line, v, mp3 in jobs])
+        asyncio.run(all_gemini())
+    elif engine == "elevenlabs":
         async def all_eleven():
             await asyncio.gather(*[
                 asyncio.to_thread(eleven_tts, line["text"],
