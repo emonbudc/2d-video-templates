@@ -213,6 +213,36 @@
       "file": "characters/42-schoolboy.svg",
       "name": "স্কুলছাত্র",
       "role": "স্কুলছাত্র"
+    },
+    {
+      "file": "characters/43-madrasa-student.svg",
+      "name": "মাদ্রাসার ছাত্র",
+      "role": "মাদ্রাসার ছাত্র"
+    },
+    {
+      "file": "characters/44-woman-farmer.svg",
+      "name": "কৃষাণী",
+      "role": "কৃষাণী"
+    },
+    {
+      "file": "characters/45-police-officer.svg",
+      "name": "পুলিশ অফিসার",
+      "role": "পুলিশ অফিসার"
+    },
+    {
+      "file": "characters/46-lawyer.svg",
+      "name": "উকিল",
+      "role": "উকিল"
+    },
+    {
+      "file": "characters/47-engineer.svg",
+      "name": "ইঞ্জিনিয়ার",
+      "role": "ইঞ্জিনিয়ার"
+    },
+    {
+      "file": "characters/48-photographer.svg",
+      "name": "ফটোগ্রাফার",
+      "role": "ফটোগ্রাফার"
     }
   ],
   "expressions": [
@@ -367,6 +397,36 @@
       "file": "backgrounds/24-rainy-road.svg",
       "name": "বর্ষার রাস্তা",
       "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/25-haat.svg",
+      "name": "গ্রামের হাট",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/26-school-building.svg",
+      "name": "স্কুল ভবন",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/27-police-station.svg",
+      "name": "থানা",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/28-wedding-hall.svg",
+      "name": "বিয়ের হল",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/29-winter-morning.svg",
+      "name": "শীতের সকাল",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/30-rooftop-night.svg",
+      "name": "ছাদের ওপর রাত",
+      "size": "1920x1080"
     }
   ],
   "props": [
@@ -465,6 +525,54 @@
     {
       "file": "props/table-fan.svg",
       "name": "টেবিল ফ্যান"
+    },
+    {
+      "file": "props/camera.svg",
+      "name": "ক্যামেরা"
+    },
+    {
+      "file": "props/tv.svg",
+      "name": "টিভি"
+    },
+    {
+      "file": "props/fridge.svg",
+      "name": "ফ্রিজ"
+    },
+    {
+      "file": "props/wardrobe.svg",
+      "name": "আলমারি"
+    },
+    {
+      "file": "props/bed.svg",
+      "name": "খাট"
+    },
+    {
+      "file": "props/sofa.svg",
+      "name": "সোফা"
+    },
+    {
+      "file": "props/tube-well.svg",
+      "name": "টিউবওয়েল"
+    },
+    {
+      "file": "props/kite.svg",
+      "name": "ঘুড়ি"
+    },
+    {
+      "file": "props/balloon.svg",
+      "name": "বেলুন"
+    },
+    {
+      "file": "props/gift.svg",
+      "name": "উপহারের বাক্স"
+    },
+    {
+      "file": "props/cake.svg",
+      "name": "কেক"
+    },
+    {
+      "file": "props/lantern.svg",
+      "name": "হারিকেন"
     }
   ]
 }

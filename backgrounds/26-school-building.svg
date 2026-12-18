@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#BFE3F5"/><circle cx="1140" cy="110" r="54" fill="#F6C945" stroke="#222" stroke-width="4"/><g transform="translate(260 100) scale(1)" fill="#fff"><ellipse cx="0" cy="0" rx="62" ry="28"/><ellipse cx="44" cy="-14" rx="46" ry="26"/><ellipse cx="-46" cy="-10" rx="40" ry="22"/></g><g transform="translate(720 76) scale(0.8)" fill="#fff"><ellipse cx="0" cy="0" rx="62" ry="28"/><ellipse cx="44" cy="-14" rx="46" ry="26"/><ellipse cx="-46" cy="-10" rx="40" ry="22"/></g>
+<path d="M0 540 h1280 v180 H0Z" fill="#8FC97A"/>
+<path d="M520 720 L600 540 h80 L760 720Z" fill="#E4C08A"/>
+<g><rect x="240" y="240" width="800" height="300" fill="#FDF0DC" stroke="#222" stroke-width="4"/>
+<rect x="240" y="240" width="800" height="64" fill="#C0392B"/>
+<text x="640" y="286" text-anchor="middle" font-family="Anek Bangla, sans-serif" font-size="42" font-weight="bold" fill="#fff">সরকারি প্রাথমিক বিদ্যালয়</text>
+<path d="M210 240 L640 150 L1070 240Z" fill="#8E5A3B" stroke="#222" stroke-width="4"/>
+<g fill="#BFE3F5" stroke="#222" stroke-width="4">
+<rect x="300" y="344" width="92" height="104" rx="8"/><rect x="440" y="344" width="92" height="104" rx="8"/>
+<rect x="748" y="344" width="92" height="104" rx="8"/><rect x="888" y="344" width="92" height="104" rx="8"/></g>
+<rect x="592" y="384" width="96" height="156" fill="#7A4A2B" stroke="#222" stroke-width="4"/>
+<circle cx="672" cy="466" r="6" fill="#F2A93B"/>
+<path d="M300 396 h92 M440 396 h92 M748 396 h92 M888 396 h92" stroke="#222" stroke-width="3"/></g>
+<g><path d="M150 540 V250" stroke="#8A5A2B" stroke-width="9"/>
+<path d="M150 256 h170 v104 H150Z" fill="#006A4E" stroke="#222" stroke-width="4"/><circle cx="226" cy="308" r="30" fill="#F42A41"/></g>
+<g transform="translate(1130 560) scale(0.9)"><path d="M-12 0 L-7-150 L8-150 L15 0Z" fill="#7A4A2B" stroke="#222" stroke-width="4"/><path d="M0-115 L-56-172 M3-128 L60-184" stroke="#7A4A2B" stroke-width="14" stroke-linecap="round"/><circle cx="-62" cy="-194" r="62" fill="#2E8B6E" stroke="#222" stroke-width="4"/><circle cx="62" cy="-204" r="68" fill="#35A07C" stroke="#222" stroke-width="4"/><circle cx="0" cy="-250" r="76" fill="#2E8B6E" stroke="#222" stroke-width="4"/><circle cx="-26" cy="-226" r="8" fill="#E5484D"/><circle cx="40" cy="-190" r="8" fill="#E5484D"/><circle cx="10" cy="-266" r="8" fill="#F2A93B"/></g>
+<circle cx="180" cy="640" r="10" fill="#F26D8D"/><circle cx="226" cy="660" r="10" fill="#F2A93B"/><circle cx="1060" cy="650" r="10" fill="#F26D8D"/>
+</svg>

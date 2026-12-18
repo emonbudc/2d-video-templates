@@ -24,5 +24,11 @@
 - `22-tea-stall.svg` — চায়ের দোকানের ভেতর (1920×1080, viewBox 1280×720)
 - `23-playground.svg` — খেলার মাঠ (1920×1080, viewBox 1280×720)
 - `24-rainy-road.svg` — বর্ষার রাস্তা (1920×1080, viewBox 1280×720)
+- `25-haat.svg` — গ্রামের হাট (1920×1080, viewBox 1280×720)
+- `26-school-building.svg` — স্কুল ভবন (1920×1080, viewBox 1280×720)
+- `27-police-station.svg` — থানা (1920×1080, viewBox 1280×720)
+- `28-wedding-hall.svg` — বিয়ের হল (1920×1080, viewBox 1280×720)
+- `29-winter-morning.svg` — শীতের সকাল (1920×1080, viewBox 1280×720)
+- `30-rooftop-night.svg` — ছাদের ওপর রাত (1920×1080, viewBox 1280×720)
 
 Flat SVG, #222 outline, same style as the 30-character cast. Lower centre kept clear for characters. Regenerate with `../generate-backgrounds.py`. Preview: `preview.html`.

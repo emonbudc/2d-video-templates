@@ -42,5 +42,11 @@
 - `40-barber.svg` — নাপিত (নাপিত)
 - `41-housewife.svg` — গৃহিণী (গৃহিণী)
 - `42-schoolboy.svg` — স্কুলছাত্র (স্কুলছাত্র)
+- `43-madrasa-student.svg` — মাদ্রাসার ছাত্র (মাদ্রাসার ছাত্র)
+- `44-woman-farmer.svg` — কৃষাণী (কৃষাণী)
+- `45-police-officer.svg` — পুলিশ অফিসার (পুলিশ অফিসার)
+- `46-lawyer.svg` — উকিল (উকিল)
+- `47-engineer.svg` — ইঞ্জিনিয়ার (ইঞ্জিনিয়ার)
+- `48-photographer.svg` — ফটোগ্রাফার (ফটোগ্রাফার)
 
 Transparent SVG, viewBox 160×285, exported 640×1140. For a 1920×1080 scene place adults ~480–540px tall, children ~360px, toddler ~280px, feet on the floor line. Rafik expressions in `expressions/`. Backgrounds: `../backgrounds/`. Regenerate: `../generate-characters.py`.

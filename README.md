@@ -4,9 +4,9 @@
 
 ## কী আছে
 
-- **characters/** — 42টা ক্যারেক্টার, transparent SVG (640×1140)। `characters/expressions/`-এ রফিকের ৬টা এক্সপ্রেশন (happy, sad, angry, surprised, think, love)।
-- **backgrounds/** — 24টা ব্যাকগ্রাউন্ড, 1920×1080। নিচের মাঝখানটা ক্যারেক্টার দাঁড়ানোর জন্য ফাঁকা রাখা।
-- **props/** — 24টা প্রপ/অবজেক্ট, transparent SVG (রিকশা, বাস, নৌকা, মোবাইল ইত্যাদি)।
+- **characters/** — 48টা ক্যারেক্টার, transparent SVG (640×1140)। `characters/expressions/`-এ রফিকের ৬টা এক্সপ্রেশন (happy, sad, angry, surprised, think, love)।
+- **backgrounds/** — 30টা ব্যাকগ্রাউন্ড, 1920×1080। নিচের মাঝখানটা ক্যারেক্টার দাঁড়ানোর জন্য ফাঁকা রাখা।
+- **props/** — 36টা প্রপ/অবজেক্ট, transparent SVG (রিকশা, বাস, নৌকা, মোবাইল ইত্যাদি)।
 - **catalog.json** — সব ফাইলের নাম/ভূমিকার তালিকা (প্রোগ্রাম থেকে পড়ার জন্য)।
 - **tools/** — জেনারেটর স্ক্রিপ্ট; নতুন টেমপ্লেট যোগ বা রঙ বদলাতে এগুলো চালালেই সব ফাইল আবার তৈরি হয়:
   - `python3 tools/generate-characters.py`
@@ -19,7 +19,7 @@
 
 1920×1080 সিনে প্রাপ্তবয়স্ক ক্যারেক্টার ~৪৮০–৫৪০px উঁচু, শিশু ~৩৬০px, বাবু ~২৮০px; পা ফ্লোর লাইনে রাখতে হবে।
 
-## ক্যারেক্টার (42)
+## ক্যারেক্টার (48)
 
 | নাম | ভূমিকা | ফাইল |
 |---|---|---|
@@ -65,8 +65,14 @@
 | নাপিত | নাপিত | `characters/40-barber.svg` |
 | গৃহিণী | গৃহিণী | `characters/41-housewife.svg` |
 | স্কুলছাত্র | স্কুলছাত্র | `characters/42-schoolboy.svg` |
+| মাদ্রাসার ছাত্র | মাদ্রাসার ছাত্র | `characters/43-madrasa-student.svg` |
+| কৃষাণী | কৃষাণী | `characters/44-woman-farmer.svg` |
+| পুলিশ অফিসার | পুলিশ অফিসার | `characters/45-police-officer.svg` |
+| উকিল | উকিল | `characters/46-lawyer.svg` |
+| ইঞ্জিনিয়ার | ইঞ্জিনিয়ার | `characters/47-engineer.svg` |
+| ফটোগ্রাফার | ফটোগ্রাফার | `characters/48-photographer.svg` |
 
-## ব্যাকগ্রাউন্ড (24)
+## ব্যাকগ্রাউন্ড (30)
 
 | নাম | ফাইল |
 |---|---|
@@ -94,8 +100,14 @@
 | চায়ের দোকানের ভেতর | `backgrounds/22-tea-stall.svg` |
 | খেলার মাঠ | `backgrounds/23-playground.svg` |
 | বর্ষার রাস্তা | `backgrounds/24-rainy-road.svg` |
+| গ্রামের হাট | `backgrounds/25-haat.svg` |
+| স্কুল ভবন | `backgrounds/26-school-building.svg` |
+| থানা | `backgrounds/27-police-station.svg` |
+| বিয়ের হল | `backgrounds/28-wedding-hall.svg` |
+| শীতের সকাল | `backgrounds/29-winter-morning.svg` |
+| ছাদের ওপর রাত | `backgrounds/30-rooftop-night.svg` |
 
-## প্রপস (24)
+## প্রপস (36)
 
 | নাম | ফাইল |
 |---|---|
@@ -123,6 +135,18 @@
 | স্কুল ব্যাগ | `props/school-bag.svg` |
 | চেয়ার | `props/chair.svg` |
 | টেবিল ফ্যান | `props/table-fan.svg` |
+| ক্যামেরা | `props/camera.svg` |
+| টিভি | `props/tv.svg` |
+| ফ্রিজ | `props/fridge.svg` |
+| আলমারি | `props/wardrobe.svg` |
+| খাট | `props/bed.svg` |
+| সোফা | `props/sofa.svg` |
+| টিউবওয়েল | `props/tube-well.svg` |
+| ঘুড়ি | `props/kite.svg` |
+| বেলুন | `props/balloon.svg` |
+| উপহারের বাক্স | `props/gift.svg` |
+| কেক | `props/cake.svg` |
+| হারিকেন | `props/lantern.svg` |
 
 ## স্টাইল
 

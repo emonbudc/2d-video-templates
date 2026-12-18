@@ -24,5 +24,17 @@
 - `school-bag.svg` — স্কুল ব্যাগ
 - `chair.svg` — চেয়ার
 - `table-fan.svg` — টেবিল ফ্যান
+- `camera.svg` — ক্যামেরা
+- `tv.svg` — টিভি
+- `fridge.svg` — ফ্রিজ
+- `wardrobe.svg` — আলমারি
+- `bed.svg` — খাট
+- `sofa.svg` — সোফা
+- `tube-well.svg` — টিউবওয়েল
+- `kite.svg` — ঘুড়ি
+- `balloon.svg` — বেলুন
+- `gift.svg` — উপহারের বাক্স
+- `cake.svg` — কেক
+- `lantern.svg` — হারিকেন
 
 Transparent SVG, viewBox 320×240. Regenerate: `../tools/generate-props.py`.

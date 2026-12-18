@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""2D story-video cast: 42 characters as transparent SVG files.
+"""2D story-video cast: 48 characters as transparent SVG files.
 Sized for YouTube 16:9 (1920x1080) scenes: place at ~480-540px tall
 (adults), ~360px children, ~280px toddler; feet on the scene floor line.
 Regenerate: python3 generate-characters.py
@@ -57,6 +57,12 @@ CAST = [
  ("40-barber","নাপিত","নাপিত",dict(body="shirt",c="#FFFFFF",pant="#33506E",hair="side",mustache=1,prop="scissors",skin="#D99E6E")),
  ("41-housewife","গৃহিণী","গৃহিণী",dict(body="sari",c="#0F766E",hair="bun",female=1,prop="bowl")),
  ("42-schoolboy","স্কুলছাত্র","স্কুলছাত্র",dict(body="child",c="#FFFFFF",hair="side")),
+ ("43-madrasa-student","মাদ্রাসার ছাত্র","মাদ্রাসার ছাত্র",dict(body="child",c="#F7F3E8",hair="cap")),
+ ("44-woman-farmer","কৃষাণী","কৃষাণী",dict(body="sari",c="#E07B39",hair="bun",female=1,prop="basket",skin="#D99E6E")),
+ ("45-police-officer","পুলিশ অফিসার","পুলিশ অফিসার",dict(body="shirt",c="#16365E",pant="#2B3A4A",hair="capnavy",sunglasses=1,prop="stick")),
+ ("46-lawyer","উকিল","উকিল",dict(body="shirt",c="#FFFFFF",pant="#222222",hair="grey",glasses=1,vest="#222222",tie="#222222",prop="book")),
+ ("47-engineer","ইঞ্জিনিয়ার","ইঞ্জিনিয়ার",dict(body="shirt",c="#F6C945",pant="#33506E",hair="helmet",prop="laptop")),
+ ("48-photographer","ফটোগ্রাফার","ফটোগ্রাফার",dict(body="shirt",c="#8E44AD",pant="#4A4A4A",hair="capblue",prop="camera",skin="#D99E6E")),
 ]
 
 def arm(x, r, c, skin):
@@ -200,6 +206,7 @@ def prop(cfg):
         "parcel": f'<g transform="rotate(-8 138 192)"><rect x="118" y="168" width="40" height="40" rx="4" fill="#D9A066" stroke="{O}" stroke-width="2.5"/><path d="M118 182 h40 M138 168 v40" stroke="#A9713F" stroke-width="4"/></g>',
         "steering": f'<circle cx="80" cy="196" r="34" fill="none" stroke="#222" stroke-width="9"/><circle cx="80" cy="196" r="9" fill="#C0CBD6" stroke="{O}" stroke-width="2.5"/><path d="M48 188 L72 194 M112 188 L88 194 M80 204 L80 228" stroke="#222" stroke-width="7" stroke-linecap="round"/>',
         "scissors": f'<g transform="rotate(-14 140 186)"><circle cx="132" cy="200" r="9" fill="none" stroke="{O}" stroke-width="3.5"/><circle cx="150" cy="200" r="9" fill="none" stroke="{O}" stroke-width="3.5"/><path d="M134 192 L152 158 M148 192 L130 158" stroke="#C0CBD6" stroke-width="5" stroke-linecap="round"/></g>',
+        "camera": f'<rect x="104" y="168" width="56" height="40" rx="8" fill="#333" stroke="{O}" stroke-width="2.5"/><circle cx="132" cy="188" r="14" fill="#BFE3F5" stroke="{O}" stroke-width="3"/><circle cx="132" cy="188" r="7" fill="#16365E"/><rect x="118" y="158" width="28" height="12" rx="4" fill="#333" stroke="{O}" stroke-width="2"/><circle cx="150" cy="176" r="4" fill="#F6C945"/>',
         "suitcase": f'<path d="M124 196 L128 222" stroke="#333" stroke-width="6" stroke-linecap="round"/><rect x="106" y="222" width="46" height="48" rx="7" fill="#C0392B" stroke="{O}" stroke-width="2.5"/><path d="M118 222 v48 M140 222 v48" stroke="#922B21" stroke-width="5"/><rect x="120" y="210" width="18" height="14" rx="5" fill="none" stroke="#333" stroke-width="4"/><circle cx="116" cy="274" r="5" fill="#333"/><circle cx="144" cy="274" r="5" fill="#333"/>',
     }
     return props.get(p, "")
