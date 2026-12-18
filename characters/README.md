@@ -31,4 +31,4 @@
 - `29-expat.svg` — প্রবাসী ভাই (প্রবাসী)
 - `30-babu.svg` — বাবু (শিশু)
 
-Transparent SVG, viewBox 160×285, exported 640×1140. For a 1920×1080 scene place adults ~520–620px tall, children ~430px, toddler ~340px, feet on the floor line. Rafik expressions in `expressions/`. Backgrounds: `../backgrounds/`. Regenerate: `../generate-characters.py`.
+Transparent SVG, viewBox 160×285, exported 640×1140. For a 1920×1080 scene place adults ~480–540px tall, children ~360px, toddler ~280px, feet on the floor line. Rafik expressions in `expressions/`. Backgrounds: `../backgrounds/`. Regenerate: `../generate-characters.py`.

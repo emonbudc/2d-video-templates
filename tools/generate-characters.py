@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """2D story-video cast: 30 characters as transparent SVG files.
-Sized for YouTube 16:9 (1920x1080) scenes: place at ~520-620px tall
-(adults), ~430px children, ~340px toddler; feet on the scene floor line.
+Sized for YouTube 16:9 (1920x1080) scenes: place at ~480-540px tall
+(adults), ~360px children, ~280px toddler; feet on the scene floor line.
 Regenerate: python3 generate-characters.py
 Output: characters/*.svg, characters/expressions/rafik-*.svg,
         characters/preview.html + preview-fragment.html, README.md
@@ -309,8 +309,8 @@ def main():
         w = h * 160 / 285
         return (f'<g transform="translate({x-w/2} {660-h}) scale({h/285})">{character(cfg)}</g>')
     sample = (f'<svg viewBox="0 0 1280 720">{bg_inner}'
-              + place(CAST[1][3], 470, 540) + place(CAST[0][3], 640, 570)
-              + place(CAST[4][3], 790, 420) + "</svg>")
+              + place(CAST[1][3], 500, 325) + place(CAST[0][3], 640, 340)
+              + place(CAST[4][3], 765, 250) + "</svg>")
     style = ('body{font-family:"Anek Bangla",system-ui,sans-serif;background:#FFF7EA;margin:0;padding:16px;color:#1E2A3A}'
              'h1{font-size:22px}.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}'
              '.card{background:#fff;border:1px solid #F0DFC2;border-radius:14px;padding:8px;text-align:center}'
@@ -326,7 +326,7 @@ def main():
     readme = "# Characters — 2D story-video cast (30)\n\n" + "\n".join(
         f"- `{slug}.svg` — {name} ({role})" for slug, name, role, _ in CAST) + (
         "\n\nTransparent SVG, viewBox 160×285, exported 640×1140. For a 1920×1080 "
-        "scene place adults ~520–620px tall, children ~430px, toddler ~340px, "
+        "scene place adults ~480–540px tall, children ~360px, toddler ~280px, "
         "feet on the floor line. Rafik expressions in `expressions/`. "
         "Backgrounds: `../backgrounds/`. Regenerate: `../generate-characters.py`.\n")
     (OUT / "README.md").write_text(readme, encoding="utf-8")
