@@ -12,11 +12,9 @@ on:
       voice_engine:
         description: "ভয়েস ইঞ্জিন"
         type: choice
-        default: auto
+        default: fish
         options:
-          - auto
           - fish
-          - gemini
           - elevenlabs
           - edge
 
@@ -45,7 +43,6 @@ jobs:
         env:
           VOICE_ENGINE: ${{ inputs.voice_engine }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
         run: |
           python3 tools/render_story.py \

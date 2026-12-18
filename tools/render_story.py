@@ -56,62 +56,6 @@ def eleven_tts(text, voice_id, out):
         out.write_bytes(resp.read())
 
 
-_GEMINI_MODEL = [None]
-
-
-def gemini_tts(text, voice_name, style, out):
-    """Free-tier studio voice via Google Gemini TTS (AI Studio key)."""
-    key = os.environ.get("GEMINI_API_KEY", "")
-    if not key:
-        raise SystemExit("GEMINI_API_KEY secret is not set in GitHub Actions")
-    models = ([_GEMINI_MODEL[0]] if _GEMINI_MODEL[0] else
-              [os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts"),
-               "gemini-3.1-flash-tts-preview",
-               "gemini-2.5-flash-preview-tts"])
-    prompt = (f"# AUDIO PROFILE: story character\n"
-              f"## DIRECTOR'S NOTES\n"
-              f"Language: Bangladeshi Bengali. Style: {style}. "
-              f"Pace: natural, brisk conversational pace, not slow.\n"
-              f"## TRANSCRIPT\n{text}")
-    body = json.dumps({
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "responseModalities": ["AUDIO"],
-            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig":
-                                             {"voiceName": voice_name}}},
-        },
-    }).encode()
-    last = None
-    for model in dict.fromkeys(models):
-        req = urllib.request.Request(
-            f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{model}:generateContent",
-            data=body, method="POST",
-            headers={"x-goog-api-key": key,
-                     "Content-Type": "application/json"})
-        try:
-            for attempt in range(5):
-                try:
-                    with urllib.request.urlopen(req, timeout=120) as resp:
-                        data = json.loads(resp.read())
-                    break
-                except urllib.error.HTTPError as e:
-                    if e.code != 429 or attempt == 4:
-                        raise
-                    time.sleep(15 * (attempt + 1))
-            pcm = base64.b64decode(
-                data["candidates"][0]["content"]["parts"][0]
-                    ["inlineData"]["data"])
-            _GEMINI_MODEL[0] = model
-            with wave.open(str(out), "wb") as w:
-                w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000)
-                w.writeframes(pcm)
-            return
-        except Exception as e:  # model retired / not on free tier -> next
-            last = e
-    raise SystemExit(f"Gemini TTS failed on all models: {last}")
-
-
 def fish_tts(text, style, out, reference_id=None):
     """Free Fish Audio TTS (s3-pro-free) with [emotion] tags."""
     key = os.environ.get("FISH_AUDIO_API_KEY", "")
@@ -148,31 +92,8 @@ def make_voices(story):
             v = story["voices"][line["speaker"]]
             jobs.append((si, li, line, v, WORK / f"s{si}-l{li}.mp3"))
 
-    engine = os.environ.get("VOICE_ENGINE", "auto")
-    if engine == "auto":
-        # Fish (free, fast) first when its key exists, Gemini as fallback;
-        # without a Fish key this is just Gemini.
-        use_fish = bool(os.environ.get("FISH_AUDIO_API_KEY"))
-        async def all_auto():
-            sem = asyncio.Semaphore(3)
-            async def one(line, v, mp3):
-                async with sem:
-                    if use_fish:
-                        try:
-                            await asyncio.to_thread(
-                                fish_tts, line["text"],
-                                v.get("style", "warmly"), mp3,
-                                v.get("fish_voice"))
-                            return
-                        except SystemExit:
-                            pass
-                    await asyncio.to_thread(
-                        gemini_tts, line["text"], v["gemini_voice"],
-                        v.get("style", "warmly"), mp3)
-            await asyncio.gather(*[one(line, v, mp3)
-                                   for _, _, line, v, mp3 in jobs])
-        asyncio.run(all_auto())
-    elif engine == "fish":
+    engine = os.environ.get("VOICE_ENGINE", "fish")
+    if engine == "fish":
         async def all_fish():
             sem = asyncio.Semaphore(5)
             async def one(line, v, mp3):
@@ -183,17 +104,6 @@ def make_voices(story):
             await asyncio.gather(*[one(line, v, mp3)
                                    for _, _, line, v, mp3 in jobs])
         asyncio.run(all_fish())
-    elif engine == "gemini":
-        async def all_gemini():
-            sem = asyncio.Semaphore(3)
-            async def one(line, v, mp3):
-                async with sem:
-                    await asyncio.to_thread(
-                        gemini_tts, line["text"], v["gemini_voice"],
-                        v.get("style", "warmly"), mp3)
-            await asyncio.gather(*[one(line, v, mp3)
-                                   for _, _, line, v, mp3 in jobs])
-        asyncio.run(all_gemini())
     elif engine == "elevenlabs":
         async def all_eleven():
             await asyncio.gather(*[
