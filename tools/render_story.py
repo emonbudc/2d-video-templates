@@ -9,7 +9,7 @@ Pipeline (all inside the Actions runner):
 
 Usage: python3 tools/render_story.py stories/01-arifer-school-bhorti.json out.mp4
 """
-import asyncio, base64, io, json, math, os, pathlib, subprocess, sys, urllib.request, wave
+import asyncio, base64, io, json, math, os, pathlib, subprocess, sys, time, urllib.error, urllib.request, wave
 
 import edge_tts
 from PIL import Image, ImageDraw, ImageFont
