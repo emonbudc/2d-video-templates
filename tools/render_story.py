@@ -9,7 +9,7 @@ Pipeline (all inside the Actions runner):
 
 Usage: python3 tools/render_story.py stories/01-arifer-school-bhorti.json out.mp4
 """
-import asyncio, base64, io, json, math, pathlib, subprocess, sys, wave
+import asyncio, base64, io, json, math, os, pathlib, subprocess, sys, urllib.request, wave
 
 import edge_tts
 from PIL import Image, ImageDraw, ImageFont
@@ -36,6 +36,26 @@ async def tts(text, voice, pitch, rate, out):
     await edge_tts.Communicate(text, voice, pitch=pitch, rate=rate).save(str(out))
 
 
+def eleven_tts(text, voice_id, out):
+    """Studio-level voice via ElevenLabs Eleven v3 (Bengali supported)."""
+    key = os.environ.get("ELEVENLABS_API_KEY", "")
+    if not key:
+        raise SystemExit("ELEVENLABS_API_KEY secret is not set in GitHub Actions")
+    body = json.dumps({
+        "text": text,
+        "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_v3"),
+        "voice_settings": {"stability": 0.45, "similarity_boost": 0.8,
+                           "style": 0.35, "use_speaker_boost": True},
+    }).encode()
+    req = urllib.request.Request(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}",
+        data=body, method="POST",
+        headers={"xi-api-key": key, "Content-Type": "application/json",
+                 "Accept": "audio/mpeg"})
+    with urllib.request.urlopen(req, timeout=120) as resp:
+        out.write_bytes(resp.read())
+
+
 def make_voices(story):
     """All dialogue TTS in parallel. Returns per-scene [(line, wav, secs)]."""
     WORK.mkdir(exist_ok=True)
@@ -45,12 +65,22 @@ def make_voices(story):
             v = story["voices"][line["speaker"]]
             jobs.append((si, li, line, v, WORK / f"s{si}-l{li}.mp3"))
 
-    async def all_tts():
-        await asyncio.gather(*[
-            tts(line["text"], v["voice"], v.get("pitch", "+0Hz"),
-                v.get("rate", "+0%"), mp3)
-            for _, _, line, v, mp3 in jobs])
-    asyncio.run(all_tts())
+    engine = os.environ.get("VOICE_ENGINE", "elevenlabs")
+    if engine == "elevenlabs":
+        async def all_eleven():
+            await asyncio.gather(*[
+                asyncio.to_thread(eleven_tts, line["text"],
+                                  v["eleven_id"], mp3)
+                for _, _, line, v, mp3 in jobs])
+        asyncio.run(all_eleven())
+    else:
+        async def all_tts():
+            await asyncio.gather(*[
+                tts(line["text"], v["voice"], v.get("pitch", "+0Hz"),
+                    v.get("rate", "+0%"), mp3)
+                for _, _, line, v, mp3 in jobs])
+        asyncio.run(all_tts())
+    print("voice engine:", engine)
 
     result = [[] for _ in story["scenes"]]
     for si, li, line, v, mp3 in jobs:
@@ -249,7 +279,9 @@ def main():
     run("ffmpeg", "-y", "-v", "error", "-framerate", str(FPS),
         "-i", str(frames_dir / "f%04d.svg"), "-i", str(audio),
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20",
-        "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k",
+        "-preset", "veryfast", "-af",
+        "highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=120,loudnorm=I=-14:TP=-1.5:LRA=11",
+        "-c:a", "aac", "-b:a", "192k",
         "-movflags", "+faststart", "-shortest", str(out_mp4))
     print("done", out_mp4, f"{duration(out_mp4):.1f}s")
 
