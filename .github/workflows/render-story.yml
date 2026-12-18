@@ -1,0 +1,39 @@
+name: Render story video (voice সহ)
+
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "কোন গল্প?"
+        type: choice
+        default: 01-arifer-school-bhorti
+        options:
+          - 01-arifer-school-bhorti
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg, Bangla font, Pillow, edge-tts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core libraqm0
+          python3 -m pip install --quiet pillow edge-tts
+
+      - name: Generate voice and render video
+        run: |
+          python3 tools/render_story.py \
+            stories/${{ inputs.story }}.json \
+            ${{ inputs.story }}.mp4
+          ffprobe -v error -show_entries stream=codec_type,width,height \
+            -show_entries format=duration,size \
+            -of default=noprint_wrappers=1 ${{ inputs.story }}.mp4
+
+      - name: Upload story video
+        uses: actions/upload-artifact@v4
+        with:
+          name: story-${{ inputs.story }}
+          path: ${{ inputs.story }}.mp4
+          retention-days: 30
