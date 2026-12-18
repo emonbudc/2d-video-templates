@@ -288,7 +288,9 @@
    "voice": "bn-BD-NabanitaNeural",
    "eleven_id": "MF3mGyEYCl7XYWbV9V6O",
    "gemini_voice": "Leda",
-   "style": "bright and excited, like an 8-year-old boy"
+   "style": "bright and excited, like an 8-year-old boy",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.25
   },
   "কামাল": {
    "pitch": "-16Hz",
@@ -296,7 +298,9 @@
    "voice": "bn-IN-BashkarNeural",
    "eleven_id": "ErXwobaYiN019PkySvjV",
    "gemini_voice": "Fenrir",
-   "style": "friendly and helpful, like a shopkeeper"
+   "style": "friendly and helpful, like a shopkeeper",
+   "fish_voice": "7b1be8d7714b4fa3a48ce78d16d978fb",
+   "fish_speed": 1.1
   },
   "নুসরাত": {
    "pitch": "+0Hz",
@@ -304,7 +308,9 @@
    "voice": "bn-BD-NabanitaNeural",
    "eleven_id": "21m00Tcm4TlvDq8ikWAM",
    "gemini_voice": "Kore",
-   "style": "warm and cheerful, like a young mother"
+   "style": "warm and cheerful, like a young mother",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.05
   },
   "মা": {
    "pitch": "-12Hz",
@@ -312,7 +318,9 @@
    "voice": "bn-IN-TanishaaNeural",
    "eleven_id": "EXAVITQu4vr4xnSDxMaL",
    "gemini_voice": "Aoede",
-   "style": "gentle and wise, like an elderly mother"
+   "style": "gentle and wise, like an elderly mother",
+   "fish_voice": "a76d242cc76442cf825311ed33bdf2be",
+   "fish_speed": 0.95
   },
   "রফিক": {
    "pitch": "+0Hz",
@@ -320,7 +328,9 @@
    "voice": "bn-IN-BashkarNeural",
    "eleven_id": "pNInz6obpgDQGcFmaJgB",
    "gemini_voice": "Charon",
-   "style": "warm and natural, like a young village father"
+   "style": "warm and natural, like a young village father",
+   "fish_voice": "832700ef0f4c425082729b6938119adb",
+   "fish_speed": 1.08
   },
   "সচিব সাহেব": {
    "pitch": "-6Hz",
@@ -328,7 +338,9 @@
    "voice": "bn-IN-BashkarNeural",
    "eleven_id": "VR6AewLTigWG4xSOukaG",
    "gemini_voice": "Orus",
-   "style": "calm and official, like a government officer"
+   "style": "calm and official, like a government officer",
+   "fish_voice": "832700ef0f4c425082729b6938119adb",
+   "fish_speed": 0.95
   },
   "স্যার": {
    "pitch": "+10Hz",
@@ -336,7 +348,9 @@
    "voice": "bn-IN-BashkarNeural",
    "eleven_id": "TxGEqnHWrfWFTfGW9XjX",
    "gemini_voice": "Puck",
-   "style": "kind and welcoming, like a school teacher"
+   "style": "kind and welcoming, like a school teacher",
+   "fish_voice": "7b1be8d7714b4fa3a48ce78d16d978fb",
+   "fish_speed": 0.98
   }
  }
 }

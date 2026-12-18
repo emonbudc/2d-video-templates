@@ -56,14 +56,14 @@ def eleven_tts(text, voice_id, out):
         out.write_bytes(resp.read())
 
 
-def fish_tts(text, style, out, reference_id=None):
+def fish_tts(text, style, out, reference_id=None, speed=1.05):
     """Free Fish Audio TTS (s3-pro-free) with [emotion] tags."""
     key = os.environ.get("FISH_AUDIO_API_KEY", "")
     if not key:
         raise SystemExit("FISH_AUDIO_API_KEY secret is not set")
     body = {"text": f"[{style}] {text}", "format": "mp3",
             "mp3_bitrate": 192, "normalize": True,
-            "prosody": {"speed": 1.05, "volume": 0}}
+            "prosody": {"speed": speed, "volume": 0}}
     if reference_id:
         body["reference_id"] = reference_id
     last = None
@@ -100,7 +100,7 @@ def make_voices(story):
                 async with sem:
                     await asyncio.to_thread(
                         fish_tts, line["text"], v.get("style", "warmly"),
-                        mp3, v.get("fish_voice"))
+                        mp3, v.get("fish_voice"), v.get("fish_speed", 1.05))
             await asyncio.gather(*[one(line, v, mp3)
                                    for _, _, line, v, mp3 in jobs])
         asyncio.run(all_fish())
