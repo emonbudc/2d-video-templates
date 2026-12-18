@@ -2,6 +2,7 @@
   "name": "2d-video-templates",
   "format": "YouTube 16:9 (1920x1080)",
   "style": "Flat 2D SVG, #222 outline, round-head characters, cream palette",
+  "character_scale": "adults ~480-540px tall in 1920x1080, children ~360px, toddler ~280px",
   "characters": [
     {
       "file": "characters/01-rafik.svg",
@@ -152,6 +153,36 @@
       "file": "characters/30-babu.svg",
       "name": "বাবু",
       "role": "শিশু"
+    },
+    {
+      "file": "characters/31-postman.svg",
+      "name": "পোস্টম্যান",
+      "role": "ডাকপিয়ন"
+    },
+    {
+      "file": "characters/32-hawker.svg",
+      "name": "ফেরিওয়ালা",
+      "role": "ফেরিওয়ালা"
+    },
+    {
+      "file": "characters/33-dada.svg",
+      "name": "দাদা",
+      "role": "দাদা"
+    },
+    {
+      "file": "characters/34-bon.svg",
+      "name": "বোন",
+      "role": "বোন"
+    },
+    {
+      "file": "characters/35-traffic-police.svg",
+      "name": "ট্রাফিক পুলিশ",
+      "role": "ট্রাফিক পুলিশ"
+    },
+    {
+      "file": "characters/36-woman-entrepreneur.svg",
+      "name": "মহিলা উদ্যোক্তা",
+      "role": "উদ্যোক্তা"
     }
   ],
   "expressions": [
@@ -246,6 +277,86 @@
       "file": "backgrounds/12-bedroom-night.svg",
       "name": "রাতের শোবার ঘর",
       "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/13-kitchen.svg",
+      "name": "রান্নাঘর",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/14-grocery-shop.svg",
+      "name": "মুদি দোকানের ভেতর",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/15-rail-station.svg",
+      "name": "রেলস্টেশন",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/16-city-road.svg",
+      "name": "শহরের রাস্তা",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/17-pond.svg",
+      "name": "পুকুরপাড়",
+      "size": "1920x1080"
+    },
+    {
+      "file": "backgrounds/18-fair.svg",
+      "name": "মেলার মাঠ",
+      "size": "1920x1080"
+    }
+  ],
+  "props": [
+    {
+      "file": "props/rickshaw.svg",
+      "name": "রিকশা"
+    },
+    {
+      "file": "props/bus.svg",
+      "name": "বাস"
+    },
+    {
+      "file": "props/boat.svg",
+      "name": "নৌকা"
+    },
+    {
+      "file": "props/bicycle.svg",
+      "name": "সাইকেল"
+    },
+    {
+      "file": "props/tree.svg",
+      "name": "গাছ"
+    },
+    {
+      "file": "props/house.svg",
+      "name": "বাড়ি"
+    },
+    {
+      "file": "props/mobile.svg",
+      "name": "মোবাইল"
+    },
+    {
+      "file": "props/laptop.svg",
+      "name": "ল্যাপটপ"
+    },
+    {
+      "file": "props/money.svg",
+      "name": "টাকার বান্ডিল"
+    },
+    {
+      "file": "props/tea-cup.svg",
+      "name": "চায়ের কাপ"
+    },
+    {
+      "file": "props/book.svg",
+      "name": "বই"
+    },
+    {
+      "file": "props/umbrella.svg",
+      "name": "ছাতা"
     }
   ]
 }

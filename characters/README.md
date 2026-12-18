@@ -30,5 +30,11 @@
 - `28-tailor.svg` — দর্জি খালা (দর্জি)
 - `29-expat.svg` — প্রবাসী ভাই (প্রবাসী)
 - `30-babu.svg` — বাবু (শিশু)
+- `31-postman.svg` — পোস্টম্যান (ডাকপিয়ন)
+- `32-hawker.svg` — ফেরিওয়ালা (ফেরিওয়ালা)
+- `33-dada.svg` — দাদা (দাদা)
+- `34-bon.svg` — বোন (বোন)
+- `35-traffic-police.svg` — ট্রাফিক পুলিশ (ট্রাফিক পুলিশ)
+- `36-woman-entrepreneur.svg` — মহিলা উদ্যোক্তা (উদ্যোক্তা)
 
 Transparent SVG, viewBox 160×285, exported 640×1140. For a 1920×1080 scene place adults ~480–540px tall, children ~360px, toddler ~280px, feet on the floor line. Rafik expressions in `expressions/`. Backgrounds: `../backgrounds/`. Regenerate: `../generate-characters.py`.

@@ -4,19 +4,21 @@
 
 ## কী আছে
 
-- **characters/** — ৩০টা ক্যারেক্টার, transparent SVG (640×1140)। `characters/expressions/`-এ রফিকের ৬টা এক্সপ্রেশন (happy, sad, angry, surprised, think, love)।
-- **backgrounds/** — ১২টা ব্যাকগ্রাউন্ড, 1920×1080। নিচের মাঝখানটা ক্যারেক্টার দাঁড়ানোর জন্য ফাঁকা রাখা।
+- **characters/** — 36টা ক্যারেক্টার, transparent SVG (640×1140)। `characters/expressions/`-এ রফিকের ৬টা এক্সপ্রেশন (happy, sad, angry, surprised, think, love)।
+- **backgrounds/** — 18টা ব্যাকগ্রাউন্ড, 1920×1080। নিচের মাঝখানটা ক্যারেক্টার দাঁড়ানোর জন্য ফাঁকা রাখা।
+- **props/** — 12টা প্রপ/অবজেক্ট, transparent SVG (রিকশা, বাস, নৌকা, মোবাইল ইত্যাদি)।
 - **catalog.json** — সব ফাইলের নাম/ভূমিকার তালিকা (প্রোগ্রাম থেকে পড়ার জন্য)।
-- **tools/** — জেনারেটর স্ক্রিপ্ট; নতুন ক্যারেক্টার/ব্যাকগ্রাউন্ড যোগ বা রঙ বদলাতে এগুলো চালালেই সব ফাইল আবার তৈরি হয়:
+- **tools/** — জেনারেটর স্ক্রিপ্ট; নতুন টেমপ্লেট যোগ বা রঙ বদলাতে এগুলো চালালেই সব ফাইল আবার তৈরি হয়:
   - `python3 tools/generate-characters.py`
   - `python3 tools/generate-backgrounds.py`
-- প্রিভিউ: `characters/preview.html` ও `backgrounds/preview.html` ব্রাউজারে খুললেই সব একসঙ্গে দেখা যাবে।
+  - `python3 tools/generate-props.py`
+- প্রিভিউ: প্রতিটা ফোল্ডারের `preview.html` ব্রাউজারে খুললেই সব একসঙ্গে দেখা যাবে।
 
 ## 16:9 সিনে বসানোর মাপ
 
 1920×1080 সিনে প্রাপ্তবয়স্ক ক্যারেক্টার ~৪৮০–৫৪০px উঁচু, শিশু ~৩৬০px, বাবু ~২৮০px; পা ফ্লোর লাইনে রাখতে হবে।
 
-## ক্যারেক্টার (৩০)
+## ক্যারেক্টার (36)
 
 | নাম | ভূমিকা | ফাইল |
 |---|---|---|
@@ -50,8 +52,14 @@
 | দর্জি খালা | দর্জি | `characters/28-tailor.svg` |
 | প্রবাসী ভাই | প্রবাসী | `characters/29-expat.svg` |
 | বাবু | শিশু | `characters/30-babu.svg` |
+| পোস্টম্যান | ডাকপিয়ন | `characters/31-postman.svg` |
+| ফেরিওয়ালা | ফেরিওয়ালা | `characters/32-hawker.svg` |
+| দাদা | দাদা | `characters/33-dada.svg` |
+| বোন | বোন | `characters/34-bon.svg` |
+| ট্রাফিক পুলিশ | ট্রাফিক পুলিশ | `characters/35-traffic-police.svg` |
+| মহিলা উদ্যোক্তা | উদ্যোক্তা | `characters/36-woman-entrepreneur.svg` |
 
-## ব্যাকগ্রাউন্ড (১২)
+## ব্যাকগ্রাউন্ড (18)
 
 | নাম | ফাইল |
 |---|---|
@@ -67,6 +75,29 @@
 | ধানক্ষেত | `backgrounds/10-paddy-field.svg` |
 | বাসস্ট্যান্ড | `backgrounds/11-bus-stand.svg` |
 | রাতের শোবার ঘর | `backgrounds/12-bedroom-night.svg` |
+| রান্নাঘর | `backgrounds/13-kitchen.svg` |
+| মুদি দোকানের ভেতর | `backgrounds/14-grocery-shop.svg` |
+| রেলস্টেশন | `backgrounds/15-rail-station.svg` |
+| শহরের রাস্তা | `backgrounds/16-city-road.svg` |
+| পুকুরপাড় | `backgrounds/17-pond.svg` |
+| মেলার মাঠ | `backgrounds/18-fair.svg` |
+
+## প্রপস (12)
+
+| নাম | ফাইল |
+|---|---|
+| রিকশা | `props/rickshaw.svg` |
+| বাস | `props/bus.svg` |
+| নৌকা | `props/boat.svg` |
+| সাইকেল | `props/bicycle.svg` |
+| গাছ | `props/tree.svg` |
+| বাড়ি | `props/house.svg` |
+| মোবাইল | `props/mobile.svg` |
+| ল্যাপটপ | `props/laptop.svg` |
+| টাকার বান্ডিল | `props/money.svg` |
+| চায়ের কাপ | `props/tea-cup.svg` |
+| বই | `props/book.svg` |
+| ছাতা | `props/umbrella.svg` |
 
 ## স্টাইল
 

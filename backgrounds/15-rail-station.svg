@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#DCE9F5"/><g transform="translate(240 90) scale(0.9)" fill="#fff"><ellipse cx="0" cy="0" rx="62" ry="28"/><ellipse cx="44" cy="-14" rx="46" ry="26"/><ellipse cx="-46" cy="-10" rx="40" ry="22"/></g><g transform="translate(1000 80) scale(0.8)" fill="#fff"><ellipse cx="0" cy="0" rx="62" ry="28"/><ellipse cx="44" cy="-14" rx="46" ry="26"/><ellipse cx="-46" cy="-10" rx="40" ry="22"/></g>
+<path d="M0 470 h1280 v250 H0Z" fill="#9AA7B4"/>
+<path d="M0 560 h1280 M0 620 h1280" stroke="#5D6D7E" stroke-width="12"/>
+<g stroke="#7A4A2B" stroke-width="10"><path d="M60 540 v100 M220 540 v100 M380 540 v100 M540 540 v100 M700 540 v100 M860 540 v100 M1020 540 v100 M1180 540 v100"/></g>
+<g><rect x="120" y="300" width="900" height="170" rx="28" fill="#0F766E" stroke="#222" stroke-width="5"/>
+<rect x="120" y="300" width="900" height="54" rx="28" fill="#F2A93B"/>
+<g fill="#BFE3F5" stroke="#222" stroke-width="4">
+<rect x="160" y="378" width="92" height="62" rx="10"/><rect x="286" y="378" width="92" height="62" rx="10"/>
+<rect x="412" y="378" width="92" height="62" rx="10"/><rect x="538" y="378" width="92" height="62" rx="10"/>
+<rect x="664" y="378" width="92" height="62" rx="10"/></g>
+<rect x="796" y="372" width="86" height="98" rx="10" fill="#0B5A52" stroke="#222" stroke-width="4"/>
+<path d="M1020 330 L1130 470 h-110Z" fill="#0F766E" stroke="#222" stroke-width="5"/>
+<circle cx="1086" cy="404" r="20" fill="#F6C945" stroke="#222" stroke-width="4"/>
+<circle cx="240" cy="486" r="34" fill="#222"/><circle cx="240" cy="486" r="14" fill="#C0CBD6"/>
+<circle cx="560" cy="486" r="34" fill="#222"/><circle cx="560" cy="486" r="14" fill="#C0CBD6"/>
+<circle cx="880" cy="486" r="34" fill="#222"/><circle cx="880" cy="486" r="14" fill="#C0CBD6"/></g>
+<g><path d="M150 300 V170" stroke="#34495E" stroke-width="10"/>
+<rect x="60" y="96" width="300" height="80" rx="12" fill="#16365E" stroke="#222" stroke-width="4"/>
+<text x="210" y="150" text-anchor="middle" font-family="Anek Bangla, sans-serif" font-size="42" font-weight="bold" fill="#fff">বগুড়া স্টেশন</text></g>
+<g><rect x="1060" y="540" width="170" height="20" rx="8" fill="#8A5A2B" stroke="#222" stroke-width="3"/>
+<rect x="1082" y="560" width="14" height="44" fill="#6E452B"/><rect x="1194" y="560" width="14" height="44" fill="#6E452B"/></g>
+</svg>

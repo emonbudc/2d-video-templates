@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""2D story-video cast: 30 characters as transparent SVG files.
+"""2D story-video cast: 36 characters as transparent SVG files.
 Sized for YouTube 16:9 (1920x1080) scenes: place at ~480-540px tall
 (adults), ~360px children, ~280px toddler; feet on the scene floor line.
 Regenerate: python3 generate-characters.py
@@ -45,6 +45,12 @@ CAST = [
  ("28-tailor","দর্জি খালা","দর্জি",dict(body="dress",c="#16A085",hijab="#F2A93B",female=1,glasses=1,prop="scissors")),
  ("29-expat","প্রবাসী ভাই","প্রবাসী",dict(body="shirt",c="#7FB3D5",pant="#33506E",hair="side",beard="small",sunglasses=1,prop="suitcase")),
  ("30-babu","বাবু","শিশু",dict(body="toddler",c="#F6C6D4",hair="tuft",female=1)),
+ ("31-postman","পোস্টম্যান","ডাকপিয়ন",dict(body="shirt",c="#C9A86A",pant="#5B4A3A",hair="capgreen",mustache=1,prop="parcel")),
+ ("32-hawker","ফেরিওয়ালা","ফেরিওয়ালা",dict(body="lungi",c="#F2A93B",lungi="#2E8B6E",hair="gamcha",prop="basket",skin="#C98A5A")),
+ ("33-dada","দাদা","দাদা",dict(body="panjabi",c="#DCE9F5",accent="#5D6D7E",hair="cap",beard="white",glasses=1,prop="cane",skin="#EFC39E")),
+ ("34-bon","বোন","বোন",dict(body="dress",c="#2E8B6E",hijab="#F6C6D4",female=1,prop="book")),
+ ("35-traffic-police","ট্রাফিক পুলিশ","ট্রাফিক পুলিশ",dict(body="shirt",c="#FFFFFF",pant="#16365E",hair="capblue",mustache=1,prop="stick",skin="#D99E6E")),
+ ("36-woman-entrepreneur","মহিলা উদ্যোক্তা","উদ্যোক্তা",dict(body="dress",c="#16365E",hijab="#8E2F3C",female=1,prop="laptop")),
 ]
 
 def arm(x, r, c, skin):

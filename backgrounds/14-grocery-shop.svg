@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1280 720">
+<rect width="1280" height="720" fill="#FFF3D6"/>
+<path d="M0 560 h1280 v160 H0Z" fill="#D9B98A"/><path d="M0 616 h1280 M0 672 h1280" stroke="#C4A271" stroke-width="5"/>
+<rect x="390" y="30" width="500" height="76" rx="14" fill="#C0392B" stroke="#222" stroke-width="4"/><text x="640.0" y="82" text-anchor="middle" font-family="Anek Bangla, sans-serif" font-size="44" font-weight="bold" fill="#fff">মুদি দোকান</text>
+<g><rect x="60" y="180" width="1160" height="18" fill="#8A5A2B"/><rect x="60" y="330" width="1160" height="18" fill="#8A5A2B"/>
+<g stroke="#222" stroke-width="3">
+<rect x="90" y="104" width="56" height="76" fill="#F2A93B"/><rect x="164" y="116" width="56" height="64" fill="#E5484D"/><rect x="238" y="98" width="56" height="82" fill="#2E8B6E"/>
+<rect x="312" y="110" width="56" height="70" fill="#7FB3D5"/><rect x="386" y="104" width="56" height="76" fill="#C65D7B"/><rect x="460" y="116" width="56" height="64" fill="#16A085"/>
+<rect x="760" y="104" width="56" height="76" fill="#E07B39"/><rect x="834" y="98" width="56" height="82" fill="#8E44AD"/><rect x="908" y="110" width="56" height="70" fill="#F2D492"/>
+<rect x="982" y="104" width="56" height="76" fill="#2F6FBE"/><rect x="1056" y="116" width="56" height="64" fill="#E5484D"/>
+<rect x="90" y="254" width="56" height="76" fill="#2E8B6E"/><rect x="164" y="266" width="56" height="64" fill="#F6C6D4"/><rect x="238" y="248" width="56" height="82" fill="#F2A93B"/>
+<rect x="760" y="254" width="56" height="76" fill="#7FB3D5"/><rect x="834" y="248" width="56" height="82" fill="#E5484D"/><rect x="908" y="260" width="56" height="70" fill="#2E8B6E"/>
+<rect x="982" y="254" width="56" height="76" fill="#F2D492"/><rect x="1056" y="266" width="56" height="64" fill="#16A085"/></g>
+<circle cx="640" cy="150" r="44" fill="#fff" stroke="#222" stroke-width="4"/><path d="M640 150 L640 122 M640 150 L660 164" stroke="#222" stroke-width="6" stroke-linecap="round"/></g>
+<g><rect x="90" y="466" width="1100" height="34" rx="10" fill="#8A5A2B" stroke="#222" stroke-width="4"/>
+<rect x="126" y="500" width="1028" height="112" fill="#A9713F" stroke="#222" stroke-width="4"/>
+<g><path d="M220 466 l14-64 h84 l14 64Z" fill="#E9C46A" stroke="#222" stroke-width="4"/><ellipse cx="276" cy="402" rx="42" ry="12" fill="#F6E3B4" stroke="#222" stroke-width="3"/></g>
+<g><path d="M430 466 l14-64 h84 l14 64Z" fill="#D9A066" stroke="#222" stroke-width="4"/><ellipse cx="486" cy="402" rx="42" ry="12" fill="#C98A5A" stroke="#222" stroke-width="3"/></g>
+<g><rect x="860" y="392" width="150" height="74" rx="10" fill="#34495E" stroke="#222" stroke-width="4"/>
+<rect x="884" y="356" width="102" height="44" rx="6" fill="#BFE3F5" stroke="#222" stroke-width="3"/>
+<circle cx="896" cy="436" r="9" fill="#F2A93B"/><circle cx="930" cy="436" r="9" fill="#fff"/><circle cx="964" cy="436" r="9" fill="#fff"/></g></g>
+</svg>
