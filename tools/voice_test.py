@@ -3,9 +3,9 @@
 import json, os, pathlib, urllib.request
 
 VARIANTS = [
-    ("1-sifat-calm", "e4ffe7b890fb44708ac6568bc3592628"),
-    ("2-raju-bo-soft", "2a23912a3b814cb3a7288ad7489dcff7"),
-    ("3-male-calm-deep", "7b1be8d7714b4fa3a48ce78d16d978fb"),
+    ("1-sila", "b2fb96c5cf3f48e78479ef7b09829a31"),
+    ("2-pradipta", "c8c693bccdb7465bb909ccff75ffe027"),
+    ("3-shanto", "361bb97c692b412c950262bff0517bfe"),
 ]
 TEXT = "[soft emotional storytelling, slow and heartfelt] প্রতিদিন রাতে মা খাবার টেবিলে দুটো প্লেট সাজিয়ে রাখেন। একটা নিজের জন্য, আরেকটা ছেলের জন্য।"
 key = os.environ["FISH_AUDIO_API_KEY"]
