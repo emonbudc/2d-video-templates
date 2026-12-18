@@ -1,0 +1,101 @@
+name: Generator (সবকিছু)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "কী জেনারেট করবেন?"
+        type: choice
+        default: all
+        options:
+          - all
+          - characters
+          - backgrounds
+          - props
+          - catalog
+          - demo-video
+      png_export:
+        description: "SVG-এর পাশাপাশি PNG-ও বানাবেন?"
+        type: boolean
+        default: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools (ffmpeg, Bangla font, Pillow)
+        if: inputs.target == 'all' || inputs.target == 'demo-video' || inputs.png_export
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core libraqm0
+          python3 -m pip install --quiet pillow
+
+      - name: Generate characters (48 + expressions)
+        if: inputs.target == 'all' || inputs.target == 'characters'
+        run: python3 tools/generate-characters.py
+
+      - name: Generate backgrounds (30, 16:9)
+        if: inputs.target == 'all' || inputs.target == 'backgrounds'
+        run: python3 tools/generate-backgrounds.py
+
+      - name: Generate props (36)
+        if: inputs.target == 'all' || inputs.target == 'props'
+        run: python3 tools/generate-props.py
+
+      - name: Update catalog and README
+        if: inputs.target == 'all' || inputs.target == 'catalog'
+        run: python3 tools/update-catalog.py
+
+      - name: Validate all SVG
+        run: |
+          rm -f characters/preview-fragment.html backgrounds/preview-fragment.html
+          python3 - <<'PY'
+          import pathlib, xml.etree.ElementTree as ET
+          files = list(pathlib.Path('.').rglob('*.svg'))
+          for f in files:
+              ET.parse(f)
+          print(len(files), 'SVG files valid')
+          PY
+
+      - name: Export PNG versions
+        if: inputs.png_export && inputs.target != 'demo-video'
+        run: |
+          mkdir -p png/characters png/backgrounds png/props
+          for f in characters/*.svg characters/expressions/*.svg; do
+            ffmpeg -y -v error -i "$f" "png/characters/$(basename "${f%.svg}").png"
+          done
+          for f in backgrounds/*.svg; do
+            ffmpeg -y -v error -i "$f" "png/backgrounds/$(basename "${f%.svg}").png"
+          done
+          for f in props/*.svg; do
+            ffmpeg -y -v error -i "$f" "png/props/$(basename "${f%.svg}").png"
+          done
+          find png -name '*.png' | wc -l
+
+      - name: Render 30s demo video
+        if: inputs.target == 'all' || inputs.target == 'demo-video'
+        run: |
+          python3 demo/render_frames.py
+          ffmpeg -y -v error -framerate 24 -i demo/frames/f%04d.svg \
+            -c:v libx264 -pix_fmt yuv420p -crf 20 -preset medium \
+            -movflags +faststart repdoc-2d-template-demo-30s-16x9.mp4
+          ffprobe -v error -show_entries stream=width,height \
+            -show_entries format=duration,size \
+            -of default=noprint_wrappers=1 repdoc-2d-template-demo-30s-16x9.mp4
+
+      - name: Upload generated pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2d-generator-${{ inputs.target }}
+          path: |
+            characters/
+            backgrounds/
+            props/
+            png/
+            catalog.json
+            README.md
+            repdoc-2d-template-demo-30s-16x9.mp4
+          if-no-files-found: ignore
+          retention-days: 30
