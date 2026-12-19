@@ -95,7 +95,7 @@ const makeScene = (plan: ScenePlan): React.FC<SP> => ({ t0, dur }) => {
         const x = xs[i], flip = i === chars.length - 1 && chars.length > 1;
         const bob = breathe(f + i * 17, 1.4);
         if (id === 'selim')
-          return <Person key={id} x={x} y={540 + bob} s={0.78} pose="stand" flip={flip} {...SELIM}
+          return <Person key={id} x={x} y={434 + bob} s={0.82} pose="stand" flip={flip} {...SELIM}
             blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
         if (id === 'shashuri')
           return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#8f98a0" blouse="#5d6a72"

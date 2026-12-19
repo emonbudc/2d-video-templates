@@ -51,7 +51,7 @@ jobs:
         run: |
           npm install --no-audit --no-fund
           npx tsc --noEmit
-          npx remotion render src/index.ts StoryVideo out.mp4 --codec=h264 --concurrency=4 --log=error
+          npx remotion render src/index.ts StoryVideo out.mp4 --codec=h264 --crf=24 --concurrency=4 --log=error
           ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -show_entries format=duration -of default=noprint_wrappers=1 out.mp4
       - uses: actions/upload-artifact@v4
         with:

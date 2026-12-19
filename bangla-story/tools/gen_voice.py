@@ -30,7 +30,7 @@ def dur(p):
     return float(subprocess.check_output(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)]))
 
-def wrap(text, width=26):
+def wrap(text, width=22):
     words, lines, cur = text.split(), [], ""
     for w in words:
         if len(cur) + len(w) + 1 > width and cur:
@@ -38,7 +38,7 @@ def wrap(text, width=26):
         else:
             cur = f"{cur} {w}".strip()
     if cur: lines.append(cur)
-    return "\\n".join(lines[:2]) if len(lines) <= 2 else "\\n".join(
+    return "\n".join(lines[:2]) if len(lines) <= 2 else "\n".join(
         [" ".join(lines[:len(lines)//2]), " ".join(lines[len(lines)//2:])])
 
 caps, speak, scenes, parts = [], {}, [], []
