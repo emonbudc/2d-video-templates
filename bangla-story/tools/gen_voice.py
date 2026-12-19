@@ -11,7 +11,7 @@ work = root / "voice-parts"; work.mkdir(exist_ok=True)
 
 SPEED = 1.10  # owner default speed
 CHAR_ID = {"03-ma": "shashuri", "02-nusrat": "nazma", "01-rafik": "selim"}
-SPEAKER_ID = {"শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator"}
+SPEAKER_ID = {"শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator", "শারমিন": "nazma", "হারুন": "selim", "মা": "shashuri", "বাবা": "selim"}
 
 def tts(text, voice, speed, out):
     body = json.dumps({"text": text, "reference_id": voice, "format": "mp3",
@@ -55,7 +55,7 @@ for si, scene in enumerate(story["scenes"]):
     scene_text = " ".join(l["text"] for l in scene["lines"])
     prop = ("jar" if any(k in scene_text for k in ["আচার", "বয়াম"]) else
             "phone" if any(k in scene_text for k in ["ফোন", "অনলাইন", "ছবি"]) else
-            "money" if any(k in scene_text for k in ["টাকা", "লাভ", "বেতন", "ভাড়া"]) else "none")
+            "money" if any(k in scene_text for k in ["টাকা", "লাভ", "বেতন", "ভাড়া", "মোহর", "পয়সা", "দেনা"]) else "none")
     for li, line in enumerate(scene["lines"]):
         v = story["voices"][line["speaker"]]
         out = work / f"{si:02d}-{li:02d}.mp3"
@@ -90,6 +90,6 @@ subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".j
                 str(root / "public" / "voice.mp3")], check=True)
 
 plan = {"total": total, "caps": caps, "speak": speak, "scenes": scenes,
-        "tags": [{"s": scenes[0]["s"], "e": scenes[0]["e"], "tag": "আচার কেউ কিনবে না!"}]}
+        "tags": [{"s": scenes[0]["s"], "e": scenes[0]["e"], "tag": story.get("tag", story.get("title", ""))}]}
 json.dump(plan, open(root / "src" / "plan.json", "w", encoding="utf-8"), ensure_ascii=False)
 print("total", total, "caps", len(caps), "scenes", len(scenes))

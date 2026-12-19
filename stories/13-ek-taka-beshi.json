@@ -1,0 +1,603 @@
+{
+ "title": "এক টাকা বেশি",
+ "tag": "এক টাকা বেশি!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "শারমিন": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "হারুন": {
+   "style": "middle-aged Bangladeshi man, emotional and sincere",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "শাশুড়ি": {
+   "style": "elderly Bangladeshi mother-in-law, aged voice, emotional",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "cold, loud, declaring in front of a crowd, no emotion",
+     "text": "শারমিন, আজ থেকে তুমি আমার স্ত্রী না। তোমাকে আমি তালাক দিলাম।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "উঠানভরা মানুষ। কারো মুখে কথা নাই।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "calm, quiet dignity, holding back tears, slow",
+     "text": "আলহামদুলিল্লাহ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "কিন্তু এই গল্পটা শুরু হয়েছিল আট বছর আগে, এক বিয়ের রাতে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "শারমিন জীবনে একটাই জিনিস চেয়েছিল। তার দেনমোহর, পঞ্চাশ হাজার এক টাকা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "nervous, hesitant, ashamed, speaking quietly",
+     "text": "শারমিন... মোহরানাটা যদি মাফ করে দিতে? আমার তো কিছুই নাই।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "smiling through tears, gentle, loving",
+     "text": "মাফ করব কেন? দেনা থাকুক। দেনাদার মানুষ পালায় না।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "surprised, emotional, voice breaking",
+     "text": "তুমি রাগ করলা না?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "warm, soft laugh, affectionate",
+     "text": "রাগ করলে সংসার হয়? তুমি থাকলেই হবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "হারুন পকেট হাতড়ে একটা এক টাকার পয়সা বের করল।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "emotional, sincere, trembling voice",
+     "text": "এই নাও। এক টাকা শোধ। বাকি পঞ্চাশ হাজার রইল।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "touched, whispering, holding back tears",
+     "text": "এই এক টাকাই আমার সবচেয়ে বড় সম্পদ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "শারমিন পয়সাটা শাড়ির আঁচলের গিঁটে বেঁধে রাখল।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "elderly, warm, teasing gently",
+     "text": "বউ, এক টাকা আঁচলে বেঁধে রাখলা?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "smiling, shy, soft",
+     "text": "আম্মা, এই গিঁট খুললেই বুঝব, আমার মানুষটা আর আমার নাই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "তারপর শুরু হলো অভাবের সংসার। আটটা বছর।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "tired, worried, sighing",
+     "text": "এই মাসেও বেতন অর্ধেক। চাল কিনব, না ওষুধ?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "calm, reassuring, gentle",
+     "text": "তুমি চিন্তা কইরো না। আমি হিসাব মিলায়া নিমু।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "ভাত কম পড়লে শারমিন বলত, তার খাওয়া হয়ে গেছে।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "elderly, concerned, scolding with love",
+     "text": "বউ, তুই আবার না খাইয়া থাকলি?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "smiling, hiding hunger, cheerful",
+     "text": "না আম্মা, আমি আগেই খাইছি। আপনারা খান।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad, slow, heartfelt",
+     "text": "মিথ্যাটা সবাই বুঝত। কেউ কিছু বলত না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "frustrated, ashamed, raising voice then quiet",
+     "text": "আমি তোমারে কিছুই দিতে পারলাম না, শারমিন।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "gentle, firm, loving",
+     "text": "তুমি নিজেই তো আমার সব। আর কী লাগবে?"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "quiet, guilty, slow",
+     "text": "তবু দেনাটা রয়ে গেল।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "soft laugh, warm",
+     "text": "দেনা থাকলেই তুমি থাকবা। ওইটাই তো চাইছিলাম।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "বছর গেল। হারুনের কাজ বদলাল, হাতে টাকা এল।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad, slow, heartfelt",
+     "text": "কিন্তু মানুষটা বদলে গেল আরও বেশি।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "cold, distant, dismissive",
+     "text": "তুমি এখন আর আমার পাশে মানাও না, শারমিন।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "hurt, voice trembling, quiet",
+     "text": "আট বছর মানাইছিলাম। এখন মানাই না?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "elderly, angry, scolding her son",
+     "text": "হারুন! যে বউ না খাইয়া তোর সংসার টানল, তারে এই কথা কস?"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 1,
+     "style": "stubborn, cold, defensive",
+     "text": "আম্মা, তুমি বুঝবা না। সিদ্ধান্ত নিয়া ফেলছি।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 2,
+     "style": "calm, dignified, holding back tears",
+     "text": "আম্মা, থাক। জোর করে মানুষ রাখা যায় না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "সেদিন উঠানে গ্রামের মানুষ জড়ো হলো।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "cold, loud, declaring in front of a crowd",
+     "text": "সবাই শোনেন। পঞ্চাশ হাজার এক টাকা আমি গুনে দিলাম।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "cold, final, no emotion",
+     "text": "আজ থেকে শারমিন আমার স্ত্রী না। তালাক দিলাম।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad, slow, heartfelt",
+     "text": "সবাই ভাবল, শারমিন এবার ভেঙে পড়বে। কাঁদবে।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "calm, quiet dignity, slow and clear",
+     "text": "আলহামদুলিল্লাহ।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 1,
+     "style": "elderly, crying, heartbroken",
+     "text": "বউ রে... তুই কাঁদস না কেন?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "gentle, tearful smile, calm",
+     "text": "কান্না দিয়ে কি দেনা শোধ হয়, আম্মা?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "শারমিন ধীরে ধীরে আঁচলের গিঁটটা খুলল। আট বছরের গিঁট।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "calm, clear, dignified",
+     "text": "হারুন, হাতটা বাড়াও।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 1,
+     "style": "confused, quiet, uneasy",
+     "text": "কেন?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "calm, gentle, final",
+     "text": "হিসাবে এক টাকা বেশি দিয়েছ। এই নাও, তোমার এক টাকা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad, slow, heartfelt",
+     "text": "এক টাকার পয়সাটা হারুনের হাতে পড়তেই উঠান চুপ হয়ে গেল।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 0,
+     "style": "shocked, voice breaking, realizing",
+     "text": "এইটা... এইটা সেই পয়সাটা? আট বছর ধরে রাখছ?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "quiet, tearful, dignified",
+     "text": "গিঁটটা খুললাম। এখন তুমি মুক্ত। আমিও।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "elderly, crying, proud and heartbroken",
+     "text": "আমার বউটা হেরে গেল না রে। হেরে গেল আমার ছেলেটা।"
+    },
+    {
+     "speaker": "হারুন",
+     "ci": 1,
+     "style": "crying, regretful, begging",
+     "text": "শারমিন... আমি ভুল করছি। ফিরে আসো।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 2,
+     "style": "calm, sad, final, walking away in voice",
+     "text": "দেনা শোধ হয়ে গেছে, হারুন। দেনাদার আর বাঁধা থাকে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "শারমিন মাথা উঁচু করে উঠান পার হয়ে গেল।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "পেছনে রইল পঞ্চাশ হাজার টাকা। আর একটা মানুষ, যার হাতে শুধু এক টাকা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, heartfelt closing",
+     "text": "কারণ কিছু দেনা টাকায় শোধ হয় না। শোধ হয় মায়ায়।"
+    }
+   ]
+  }
+ ]
+}
