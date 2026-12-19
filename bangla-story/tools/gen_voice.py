@@ -9,6 +9,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 work = root / "voice-parts"; work.mkdir(exist_ok=True)
 (root / "public").mkdir(exist_ok=True)
 
+SPEED = 1.10  # owner default speed
 CHAR_ID = {"03-ma": "shashuri", "02-nusrat": "nazma", "01-rafik": "selim"}
 SPEAKER_ID = {"শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator"}
 
@@ -59,7 +60,7 @@ for si, scene in enumerate(story["scenes"]):
         v = story["voices"][line["speaker"]]
         out = work / f"{si:02d}-{li:02d}.mp3"
         if not out.exists():
-            tts(f"[{line['style']}] {line['text']}", v["fish_voice"], v.get("fish_speed", 1.0), out)
+            tts(f"[{line['style']}] {line['text']}", v["fish_voice"], v.get("fish_speed", 1.0) * SPEED, out)
         d = dur(out)
         caps.append({"s": round(t, 2), "e": round(t + d, 2), "t": wrap(line["text"]),
                      **({"who": line["speaker"]} if line["speaker"] != "বর্ণনাকারী" else {})})
