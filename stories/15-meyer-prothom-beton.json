@@ -1,0 +1,567 @@
+{
+ "title": "মেয়ের প্রথম বেতন",
+ "tag": "এই শাড়ি পরে আমি কোথায় যাব?",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged trembling voice, deeply emotional",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "শারমিন": {
+   "style": "young Bangladeshi woman, warm and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "সেলিম": {
+   "style": "middle-aged Bangladeshi man, emotional and sincere",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, stunned, voice trembling with disbelief",
+     "text": "এই শাড়ি পরে আমি কোথায় যাব রে মা?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "young woman, tearful smile, loving and firm",
+     "text": "যেখানে ইচ্ছা যাবে মা, আজ থেকে তুমি শুধু আমার মা।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "soft but determined",
+     "text": "কারো বাড়ির কাজের মানুষ না।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 2,
+     "style": "warm, smiling, gentle",
+     "text": "মা, আজ শাড়িটা পরতেই হবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "সারাজীবন রাজিয়া অন্যের বাড়িতে কাজ করেছেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling, gentle pace",
+     "text": "নিজে না খেয়ে মেয়ে জুঁইকে পড়িয়েছেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tired but loving, pleading",
+     "text": "তুই পড়াশোনা কর মা, আমার মতো জীবন যেন তোর না হয়।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "young girl, determined, tearful promise",
+     "text": "মা, একদিন চাকরি পাব, তখন তুমি শুধু বসে থাকবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/05-classroom.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "জুঁই রাত জেগে পড়েছে, টিউশনি করে খরচ চালিয়েছে।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "exhausted whisper, determined",
+     "text": "মায়ের কষ্ট মনে পড়লেই ঘুম পালায়।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "quiet resolve, emotional",
+     "text": "আমাকে পারতেই হবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "nostalgic storytelling, soft",
+     "text": "ছোটবেলায় জুঁই মায়ের সঙ্গে বাজারে যেত।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "মা হিসাব করে সবচেয়ে সস্তাটাই কিনতেন।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "small girl, pleading softly",
+     "text": "মা, আমার জন্য খাতা কিনবে না?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, hiding her own hunger, loving",
+     "text": "কিনব মা। নিজে না খেয়ে হলেও কিনব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/03-computer-dokan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "excited, joyful, rushing",
+     "text": "জুঁই! স্কুলে শিক্ষক হিসেবে নিয়োগ পেয়েছ!"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "shocked, gasping, disbelief",
+     "text": "সত্যি ইমন? সত্যি বলছ?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "overwhelmed, tearful urgency",
+     "text": "মাকে আগে বলতে হবে!"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "warm, laughing gently",
+     "text": "চলো, আজই বাড়ি যাই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     470,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "breathless with joy, crying happily",
+     "text": "মা! আমি চাকরি পেয়েছি, স্কুলের শিক্ষক!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, overwhelmed, joyful tears",
+     "text": "আলহামদুলিল্লাহ! আমার মেয়ে শিক্ষক!"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 2,
+     "style": "respectful, warm, sincere",
+     "text": "মা, এবার আপনার ছুটি, কাজটা ছেড়ে দিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "worried, hesitant, old habit of fear",
+     "text": "কাজ ছাড়লে সংসার চলবে কী করে?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "reassuring, loving, firm",
+     "text": "আমার বেতনে চলবে মা।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "emotional promise",
+     "text": "প্রথম বেতন পেলেই তোমার জন্য কিছু কিনব।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "soft, selfless, smiling through tears",
+     "text": "আমার কিছু লাগবে না, তুই ভালো থাকলেই হলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/20-bank.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "প্রথম বেতনের দিন এল।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "curious, smiling",
+     "text": "প্রথম বেতন তুললে কেমন লাগছে?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "emotional, voice breaking, tearful",
+     "text": "মনে হচ্ছে মায়ের সব কষ্টের দাম আজ হাতে পেলাম।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "warm, decisive",
+     "text": "চলো, শাড়ি কিনি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "নিজের জন্য কিছু না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "মায়ের জন্য একটা শাড়ি।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "hopeful, asking softly",
+     "text": "ইমন, এই শাড়িটা মাকে মানাবে না?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "loving, smiling",
+     "text": "মা পরলে শাড়িটাই সুন্দর হয়ে যাবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     470,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "playful, hiding excitement",
+     "text": "মা, চোখ বন্ধ করো।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "confused, suspicious, soft",
+     "text": "কী করছিস রে?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "emotional reveal, crying happily",
+     "text": "এবার খোলো মা, তোমার প্রথম বেতনের শাড়ি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "stunned, trembling, overwhelmed",
+     "text": "এত দামি শাড়ি! আমি এটা পরে কোথায় যাব?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "শাড়ি পরে উঠানে দাঁড়ালেন, হাত কাঁপছিল, চোখে পানি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, crying, proud and broken",
+     "text": "সারাজীবন অন্যের উঠান ঝাড়ু দিয়েছি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "voice breaking, overwhelmed",
+     "text": "আজ নিজের উঠানে দাঁড়িয়ে আছি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "tearful, smiling",
+     "text": "মেয়ের দেওয়া শাড়ি পরে।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "loving, tearful smile",
+     "text": "মা, হাসো। ছবি তুলছি।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 2,
+     "style": "warm, proud",
+     "text": "আজ পাড়ার সবাই দেখবে,"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 2,
+     "style": "smiling, emotional",
+     "text": "শিক্ষকের মা কেমন সাজেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/17-pond.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "nostalgic, sad, soft",
+     "text": "তোর বাবা বেঁচে থাকলে আজ কত খুশি হতো।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "gentle, comforting",
+     "text": "বাবা দেখছেন মা।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "emotional promise",
+     "text": "তুমি শুধু দোয়া করো।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "firm, tearful",
+     "text": "যেন আর কোনোদিন কষ্ট করতে না হয়।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "proud, peaceful, tearful",
+     "text": "আমার মেয়েই আমার গর্ব।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "content, quiet smile",
+     "text": "আর কিছু চাই না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "heartfelt storytelling, slow and warm",
+     "text": "মায়ের না-খাওয়া দিনের দাম প্রথম বেতনে শোধ হয় না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm closing, emotional",
+     "text": "তবু একটা শাড়িতেই মা বুঝে যান, কষ্ট বৃথা যায়নি।"
+    }
+   ]
+  }
+ ]
+}

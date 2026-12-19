@@ -1,0 +1,545 @@
+{
+ "title": "দাদির তসবিহ",
+ "tag": "দাদি নেই, তসবিহটা আছে",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi grandmother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "সেলিম": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "নাজমা": {
+   "style": "middle-aged Bangladeshi mother, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and reverent",
+     "text": "দাদি চলে যাওয়ার পরের প্রথম জুমা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, emotional",
+     "text": "তসবিহ হাতে নাতি প্রথমবার নামাজে দাঁড়াল।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, voice trembling, whispering",
+     "text": "দাদি... আমি এসেছি।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "broken, tearful",
+     "text": "তুমি যেখানে দাঁড়াতে, ঠিক সেখানেই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "nostalgic storytelling, warm",
+     "text": "দাদির হাতে সবসময় তসবিহ, দানা গুনে দোয়া করতেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly grandmother, loving, gentle scolding",
+     "text": "নাতি, নামাজটা পড়লি আজ?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, careless, laughing",
+     "text": "দাদি, এখন সময় কোথায়? পরে পড়ব।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly grandmother, sad but patient, soft",
+     "text": "পরে বলতে বলতে জীবনটাই পরে হয়ে যায় রে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     700,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 2,
+     "style": "middle-aged mother, worried, pleading",
+     "text": "মা, ওকে বলে বলে আমি হয়রান।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly grandmother, calm, wise",
+     "text": "জোর করে নামাজ হয় না বউমা।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "gentle, hopeful",
+     "text": "মন টানলে নিজেই দাঁড়াবে একদিন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, annoyed, dismissive",
+     "text": "তোমরা দুজনেই শুরু করলে আবার!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly grandmother, smiling sadly",
+     "text": "আমি না থাকলে বুঝবি, কে তোর জন্য দোয়া করত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "রাতে সবাই ঘুমিয়ে গেলে দাদি জায়নামাজে বসতেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "reverent storytelling, slow pace",
+     "text": "তসবিহের দানায় দানায় একটাই নাম।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly grandmother, whispering prayer, tearful",
+     "text": "আল্লাহ, আমার নাতিটাকে হেদায়েত দাও।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "praying softly, emotional",
+     "text": "আমি না থাকলেও ওকে পথ দেখিও।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/07-hospital.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "somber storytelling, slow",
+     "text": "সেই শীতের রাতে দাদি হঠাৎ অসুস্থ হলেন।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "panicked, crying",
+     "text": "বাবা, তাড়াতাড়ি আয়! দাদির অবস্থা ভালো না!"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, frightened, rushing",
+     "text": "মা, আমি আসছি! দাদিকে বলো আমি আসছি!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "কিন্তু পৌঁছানোর আগেই সব শেষ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, broken, guilty, crying",
+     "text": "দাদি... একবার চোখ খুলো।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "sobbing, pleading",
+     "text": "আমি নামাজ পড়ব, কথা দিচ্ছি।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "grieving mother, tearful, gentle",
+     "text": "দাদি শেষ কথাটাও তোর নামেই বলেছেন।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "voice breaking",
+     "text": "বলেছেন, নাতিকে বলিস, আমি দোয়া করে গেছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "দাদির ঘর গোছাতে গিয়ে বালিশের নিচে পেল তসবিহটা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "suspenseful storytelling, slow pace",
+     "text": "আর তসবিহের সুতোয় বাঁধা একটা ছোট্ট চিরকুট।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, stunned whisper",
+     "text": "এটা... দাদির হাতের লেখা?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "reading aloud, voice trembling",
+     "text": "যেদিন তুই নামাজে দাঁড়াবি,"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "crying while reading",
+     "text": "সেদিন বুঝবি, আমি হারাইনি।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "broken, whispering",
+     "text": "আমি তোর দোয়ার ভেতরেই আছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "gentle, emotional",
+     "text": "তসবিহটা যত্নে রেখে দে বাবা।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "soft, grieving",
+     "text": "ওটা দাদির শেষ স্মৃতি।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, quiet resolve",
+     "text": "না মা। স্মৃতি আলমারিতে রাখলে ধুলো পড়ে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "emotional, firm",
+     "text": "দাদির তসবিহ দাদির কাজেই লাগবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "পরদিন ফজরের আজানে ঘুম ভাঙল নাতির।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling, hopeful",
+     "text": "জীবনে প্রথমবার নিজে থেকে উঠল সে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, nervous whisper",
+     "text": "দাদি, ওজুটা ঠিকমতো হচ্ছে তো?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "tearful small smile",
+     "text": "তুমি থাকলে এখন হেসে দিতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "reverent storytelling, slow and heartfelt",
+     "text": "মসজিদের শেষ কাতারে দাঁড়াল সে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "হাতে দাদির তসবিহ, বুকে কাঁপন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, whispering prayer, crying",
+     "text": "আল্লাহ, দাদিকে জান্নাত দাও।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "emotional, sincere",
+     "text": "আর আমাকে তাঁর দোয়ার যোগ্য করো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling",
+     "text": "সেজদায় গিয়ে সে কাঁদল অনেকক্ষণ।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "যেন দাদির কোলে মাথা রেখেছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "stunned, joyful tears",
+     "text": "বাবা... তুই মসজিদ থেকে এলি?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, peaceful, tearful smile",
+     "text": "হ্যাঁ মা। দাদি আমাকে পৌঁছে দিয়ে গেছেন।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "overwhelmed, crying happily",
+     "text": "তোর দাদির দোয়া কবুল হয়েছে রে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "gentle, emotional",
+     "text": "এখন থেকে প্রতি ওয়াক্তে যাব মা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "soft promise",
+     "text": "তসবিহটা আমার সঙ্গেই থাকবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/17-pond.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "কেউ বলে, প্রিয়জনের জিনিস যত্নে তুলে রাখতে হয়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "কেউ বলে, ব্যবহার করলেই স্মৃতি বেঁচে থাকে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, thoughtful, asking audience",
+     "text": "আপনারা কী বলেন?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "emotional, sincere question",
+     "text": "দাদির তসবিহটা আলমারিতে রাখব,"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "soft, heartfelt",
+     "text": "নাকি প্রতিদিন হাতে নিয়ে দোয়া করব?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm closing, inviting comments",
+     "text": "কমেন্টে জানাবেন, আর দাদির জন্য দোয়া করবেন।"
+    }
+   ]
+  }
+ ]
+}

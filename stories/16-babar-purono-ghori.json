@@ -1,0 +1,592 @@
+{
+ "title": "বাবার পুরোনো ঘড়ি",
+ "tag": "থেমে থাকা ঘড়িটাই বাবার বেঁচে থাকা",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "বাবা": {
+   "style": "elderly Bangladeshi father, aged deep voice, quiet and emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "সেলিম": {
+   "style": "middle-aged Bangladeshi man, emotional and sincere",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "শারমিন": {
+   "style": "young Bangladeshi woman, warm and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly father, suddenly furious, protective, loud",
+     "text": "ঘড়িটা ছুঁবি না!"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "angry then breaking, emotional",
+     "text": "ওটা থেমে আছে বলেই আমি এখনো বেঁচে আছি।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "stunned, hurt, helpless, quiet",
+     "text": "বাবা... আমি তো শুধু নতুনটা পরিয়ে দিতে চেয়েছিলাম।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "তিন বছর প্রবাস শেষে ফিরল ইমন, ব্যাগে বাবার ঘড়ি।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "hopeful, smiling",
+     "text": "বাবা ঘড়িটা দেখলে খুব খুশি হবেন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "determined, loving, smiling",
+     "text": "বাবা কিছু চাননি, এবার জোর করে পরিয়ে দেব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     470,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     700,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "respectful, emotional",
+     "text": "আসসালামু আলাইকুম বাবা।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, quiet joy, concerned",
+     "text": "ওয়ালাইকুম আসসালাম। রাস্তায় কষ্ট হয়নি তো?"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 2,
+     "style": "warm, smiling",
+     "text": "বাবা, আপনার জন্য একটা জিনিস এনেছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "proud, excited, unaware",
+     "text": "দেখুন বাবা, নতুন ঘড়ি! পুরোনোটা তো চলেই না।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, cold, firm, short",
+     "text": "আমারটা ঠিক আছে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "confused, insisting, puzzled",
+     "text": "ঠিক আছে মানে? কাঁটা তো নড়ে না বাবা!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "worried, whispering, confused",
+     "text": "বাবা রাগ করলেন কেন? ঘড়িটা তো ভাঙা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "sad, thoughtful, pained",
+     "text": "মা মারা যাওয়ার পর থেকে বাবা চুপ হয়ে গেছেন।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "gentle realization",
+     "text": "হয়তো ঘড়িটার সঙ্গে মায়ের স্মৃতি আছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "nostalgic storytelling",
+     "text": "ঈদে বাবা পুরোনো পরে ইমনকে নতুন কিনে দিতেন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "emotional memory, soft",
+     "text": "বাবা তো নিজের জন্য কিছুই চান না।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 0,
+     "style": "warm, smiling sadly",
+     "text": "তাহলে ঘড়িটাই হোক তোমার ঈদ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "soft, concerned",
+     "text": "বাবা, ঘুমাননি এখনো?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, tired, distant",
+     "text": "ঘুম আসে না। তুই শুয়ে পড়।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "hesitant, gentle",
+     "text": "ঘড়িটা... মা কিনে দিয়েছিলেন, তাই না?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "quiet, nostalgic, remembering",
+     "text": "তোর মা প্রথম বেতনে কিনেছিল, বিয়ের পরের বছর।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "eager to help",
+     "text": "তাহলে সারিয়ে নিন বাবা। আমি সারিয়ে দিই।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "firm, pained, final",
+     "text": "না। সারালে সময়টা বদলে যাবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "জলিল সাহেব ঘড়িটার দিকে তাকিয়ে থাকেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "suspenseful storytelling, slow pace",
+     "text": "কাঁটা থেমে আছে চারটা সতেরোতে।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly father, whispering, voice breaking",
+     "text": "রাজিয়া... আজও ওই সময়েই ঘুম ভাঙে আমার।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "troubled, thinking aloud",
+     "text": "জুঁই, ঘড়িটা থেমে আছে চারটা সতেরোতে।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 1,
+     "style": "careful, realization dawning",
+     "text": "মা মারা গিয়েছিলেন কখন, মনে আছে?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "remembering, shaken",
+     "text": "বিকেলবেলা। হাসপাতাল থেকে ফোন এসেছিল..."
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "stunned whisper",
+     "text": "চারটার পরপরই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "emotional, careful",
+     "text": "বাবা, মা যেদিন চলে গেলেন,"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "voice trembling",
+     "text": "সেদিনই ঘড়িটা থেমেছে, তাই না?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, reliving grief, slow",
+     "text": "হাসপাতালের বারান্দায় দাঁড়িয়ে ছিলাম।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "broken, quiet",
+     "text": "ডাক্তার এসে বলল, আর নেই।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "whispering, pained",
+     "text": "ঘড়ির দিকে তাকালাম। চারটা সতেরো।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "emotional, firm through tears",
+     "text": "তারপর থেকে কাঁটা আর নাড়াইনি।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "soft, heartbroken",
+     "text": "ওই সময়টায় তোর মা শেষবার"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "voice breaking",
+     "text": "আমার পাশে ছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/17-pond.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "guilty, tearful",
+     "text": "আমি বুঝতে পারিনি বাবা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "pleading softly",
+     "text": "মাফ করে দেবেন।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, forgiving, gentle",
+     "text": "তুই দূরে ছিলি, বুঝবি কী করে।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "nostalgic, soft",
+     "text": "তোর মা বলত, ছেলেটা ফিরলে"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "emotional reveal",
+     "text": "ঘড়িটা ওকেই দিও।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "stunned, whispering",
+     "text": "আমাকে?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     470,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     700,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly father, emotional, giving away treasure",
+     "text": "নে। এটা এখন তোর।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "wise, tearful, firm",
+     "text": "সময়টা থামিয়ে রাখিস না।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "soft, heartfelt",
+     "text": "মায়ের স্মৃতিটা রাখিস।"
+    },
+    {
+     "speaker": "শারমিন",
+     "ci": 2,
+     "style": "gentle, hopeful",
+     "text": "বাবা, নতুন ঘড়িটা তাহলে?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "small smile through tears, warm",
+     "text": "ওটা আমি পরব।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "loving, quiet pride",
+     "text": "ছেলে কিনে দিয়েছে, না পরলে হয়?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "সেদিন বিকেলে জলিল সাহেব নতুন ঘড়ি পরে বসলেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "heartfelt storytelling, slow",
+     "text": "আর ইমনের পকেটে রইল থেমে থাকা ঘড়িটা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft closing",
+     "text": "চারটা সতেরোতে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "emotional promise, whispering",
+     "text": "মা, তোমার সময়টা আমি ধরে রাখব।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "firm, tearful",
+     "text": "কথা দিলাম।"
+    }
+   ]
+  }
+ ]
+}
