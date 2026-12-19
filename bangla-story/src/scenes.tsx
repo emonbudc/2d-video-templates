@@ -78,7 +78,7 @@ const Money: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => (
   </g>
 );
 
-const SELIM = { skin: '#9A6238', ear: '#8A5530', shirt: '#5f7d95', pants: '#2A3550', hair: '#15110e' };
+const SELIM = { skin: '#9A6238', ear: '#8A5530', shirt: '#7d94a6', pants: '#3f6b4f', hair: '#15110e' };
 
 const makeScene = (plan: ScenePlan): React.FC<SP> => ({ t0, dur }) => {
   const { f, t } = useT(t0);
@@ -98,9 +98,9 @@ const makeScene = (plan: ScenePlan): React.FC<SP> => ({ t0, dur }) => {
           return <Person key={id} x={x} y={434 + bob} s={0.82} pose="stand" flip={flip} {...SELIM}
             blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
         if (id === 'shashuri')
-          return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#8f98a0" blouse="#5d6a72"
+          return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#e8e2d4" blouse="#8a7a68"
             hair="#cfcfcf" skin="#96603a" glasses blink={blinkAt(f + i * 31)} mouth={speaking(id)} bob={bob} />;
-        return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#2C7A6B" blouse="#C8451E"
+        return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#4a7a5c" blouse="#2C483B"
           hair="#1b140f" blink={blinkAt(f + i * 31)} mouth={speaking(id)} bob={bob} />;
       })}
       <rect x={60} y={648} width={420} height={30} rx={15} fill="#b5543a" opacity={0.3} />

@@ -24,10 +24,12 @@ export const Stage: React.FC<{ dur: number; push?: number; children: React.React
   const sc = 1 + push * (f / dur);
   const op = interpolate(f, [0, 4], [0.55, 1], clamp);
   return (
-    <AbsoluteFill style={{ background: bg ?? C.beige, opacity: op }}>
+    <AbsoluteFill style={{ background: '#000', opacity: op }}>
       <div style={{ position: 'absolute', inset: 0, transform: `scale(${sc})`, transformOrigin: '50% 58%' }}>
-        <div style={{ width: 540, height: 960, transform: 'scale(2)', transformOrigin: '0 0', position: 'relative', overflow: 'hidden' }}>
-          <svg width={540} height={960} viewBox="0 0 540 960" style={{ position: 'absolute', left: 0, top: 0 }}>{children}</svg>
+        <div style={{ width: 540, height: 960, transform: 'scale(2)', transformOrigin: '0 0', position: 'relative', overflow: 'hidden', background: '#000' }}>
+          <div style={{ position: 'absolute', left: 0, top: 300, width: 540, height: 360, overflow: 'hidden' }}>
+            <svg width={540} height={960} viewBox="0 0 540 960" style={{ position: 'absolute', left: 0, top: -300 }}>{children}</svg>
+          </div>
         </div>
       </div>
     </AbsoluteFill>
@@ -48,9 +50,9 @@ const Caption: React.FC<{ cap: Cap; len: number }> = ({ cap, len }) => {
   const sp = spring({ frame: f, fps: FPS, config: SPRING });
   const out = interpolate(f, [len - 5, len], [1, 0], clamp);
   return (
-    <div style={{ position: 'absolute', left: 0, right: 0, bottom: 168, display: 'flex', justifyContent: 'center', opacity: Math.min(1, sp) * out, transform: `translateY(${(1 - sp) * 14}px) scale(${0.92 + 0.08 * sp})` }}>
-      <div style={{ padding: '12px 24px', borderRadius: 20, background: C.card, boxShadow: '0 4px 14px #0003', fontFamily: 'Hind', fontWeight: 700, fontSize: 28, lineHeight: 1.38, color: C.ink, textAlign: 'center', whiteSpace: 'nowrap' }}>
-        {cap.who && <div style={{ fontSize: 14, fontWeight: 600, color: '#8a7a68', marginBottom: 2 }}>● {cap.who}</div>}
+    <div style={{ position: 'absolute', left: 0, right: 0, bottom: 96, display: 'flex', justifyContent: 'center', opacity: Math.min(1, sp) * out, transform: `translateY(${(1 - sp) * 14}px) scale(${0.92 + 0.08 * sp})` }}>
+      <div style={{ padding: '6px 20px', fontFamily: 'Hind', fontWeight: 700, fontSize: 30, lineHeight: 1.4, color: '#fff', textShadow: '0 2px 8px #000', textAlign: 'center', whiteSpace: 'nowrap' }}>
+        {cap.who && <div style={{ fontSize: 14, fontWeight: 600, color: '#FFD11A', marginBottom: 2 }}>● {cap.who}</div>}
         {parse(cap.t)}
       </div>
     </div>
@@ -68,10 +70,10 @@ export const Overlay: React.FC = () => {
       <div style={{ position: 'absolute', inset: 0 }}>
         <div style={{ width: 540, height: 960, transform: 'scale(2)', transformOrigin: '0 0', position: 'relative' }}>
           {PAGE_NAME !== '' && (
-            <div style={{ position: 'absolute', left: '50%', top: 26, transform: 'translateX(-50%)', padding: '6px 26px', borderRadius: 24, background: '#f1e8d8d9', fontFamily: 'NSB', fontWeight: 800, fontSize: 17, color: C.ink, whiteSpace: 'nowrap' }}>— {PAGE_NAME} —</div>
+            <div style={{ position: 'absolute', left: '50%', top: 120, transform: 'translateX(-50%)', padding: '6px 26px', fontFamily: 'NSB', fontWeight: 800, fontSize: 20, color: '#fff', whiteSpace: 'nowrap' }}>— {PAGE_NAME} —</div>
           )}
           {tag && (
-            <div style={{ position: 'absolute', left: '50%', top: 68, transform: `translateX(-50%) scale(${0.85 + 0.15 * Math.min(1, tsp)})`, opacity: Math.min(1, tsp), padding: '7px 24px 8px', borderRadius: 30, background: '#F6EFE8', border: `3px solid ${C.red}`, boxShadow: '0 4px 12px #0003', fontFamily: 'Hind', fontWeight: 700, fontSize: 27, lineHeight: 1.25, color: C.ink, whiteSpace: 'nowrap' }}>
+            <div style={{ position: 'absolute', left: '50%', top: 168, transform: `translateX(-50%) scale(${0.85 + 0.15 * Math.min(1, tsp)})`, opacity: Math.min(1, tsp), padding: '7px 24px 8px', borderRadius: 30, background: '#F6EFE8', border: `3px solid ${C.red}`, boxShadow: '0 4px 12px #0003', fontFamily: 'Hind', fontWeight: 700, fontSize: 27, lineHeight: 1.25, color: C.ink, whiteSpace: 'nowrap' }}>
               <i style={{ display: 'inline-block', width: 13, height: 13, borderRadius: '50%', background: C.red, marginRight: 11, verticalAlign: 'middle' }} />{tag.tag}
             </div>
           )}

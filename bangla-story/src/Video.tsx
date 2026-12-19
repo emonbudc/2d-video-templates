@@ -9,7 +9,7 @@ import { SCENES } from './scenes';
 export const Video: React.FC = () => {
   useFonts();
   return (
-    <AbsoluteFill style={{ background: '#DDCFB7' }}>
+    <AbsoluteFill style={{ background: '#000' }}>
       {SCENES.map(({ s, e, C: Comp }, i) => (
         <Sequence key={i} from={T(s)} durationInFrames={T(e) - T(s)}>
           <Comp t0={s} dur={T(e) - T(s)} />
