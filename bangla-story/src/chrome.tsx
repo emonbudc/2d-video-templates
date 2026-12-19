@@ -27,8 +27,8 @@ export const Stage: React.FC<{ dur: number; push?: number; children: React.React
     <AbsoluteFill style={{ background: '#000', opacity: op }}>
       <div style={{ position: 'absolute', inset: 0, transform: `scale(${sc})`, transformOrigin: '50% 58%' }}>
         <div style={{ width: 540, height: 960, transform: 'scale(2)', transformOrigin: '0 0', position: 'relative', overflow: 'hidden', background: '#000' }}>
-          <div style={{ position: 'absolute', left: 0, top: 300, width: 540, height: 360, overflow: 'hidden' }}>
-            <svg width={540} height={960} viewBox="0 0 540 960" style={{ position: 'absolute', left: 0, top: -300 }}>{children}</svg>
+          <div style={{ position: 'absolute', left: 0, top: 210, width: 540, height: 540, overflow: 'hidden' }}>
+            <svg width={540} height={540} viewBox="0 140 540 540" style={{ position: 'absolute', left: 0, top: 0 }}>{children}</svg>
           </div>
         </div>
       </div>
