@@ -14,7 +14,7 @@ while True:
     print("page",page,"total",data.get("total"),"got",len(items))
     if not items or len(voices)>=(data.get("total") or 0): break
     page+=1
-    if page>20: break
+    if page>1: break
 print("voices",len(voices))
 LINE="আসসালামু আলাইকুম। আমি মনের গল্পঘরের গল্প বলছি। মা বললেন, বাবা, তুই ফিরে আয়। সেই ডাক শুনে চোখে পানি এসে গেল।"
 index=[]
@@ -24,7 +24,7 @@ for i,(vid,v) in enumerate(voices.items(),1):
     fn=out/f"{i:03d}-{safe}.mp3"
     body=json.dumps({"text":LINE,"reference_id":vid,"format":"mp3"}).encode()
     req=urllib.request.Request("https://api.fish.audio/v1/tts",data=body,
-        headers={"Authorization":f"Bearer {key}","Content-Type":"application/json","model":"s2-pro"})
+        headers={"Authorization":f"Bearer {key}","Content-Type":"application/json","model":"s3-pro-free"})
     try:
         with urllib.request.urlopen(req,timeout=120) as r: fn.write_bytes(r.read())
         print(i,title,"ok",fn.stat().st_size)
