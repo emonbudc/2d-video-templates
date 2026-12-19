@@ -15,6 +15,10 @@ on:
           - 05-barir-kotha-mone-pore
           - 06-barir-kotha-hook
           - 07-barir-kotha-hookonly
+          - 11-meyer-prothom-beton
+          - 10-khali-cheyarta
+          - 09-video-call-e-ma
+          - 08-babar-purono-ghori
       voice_engine:
         description: "ভয়েস ইঞ্জিন"
         type: choice

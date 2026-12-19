@@ -1,0 +1,363 @@
+{
+ "title": "ভিডিও কলে মা",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "ইমন": {
+   "style": "young man, emotional and sincere",
+   "fish_voice": "0a8f45e56e5946b0b2363d175b97867b",
+   "fish_speed": 1.0
+  },
+  "রাজিয়া সুলতানা": {
+   "style": "gentle elderly mother, warm and emotional",
+   "fish_voice": "a76d242cc76442cf825311ed33bdf2be",
+   "fish_speed": 0.92
+  },
+  "মিম": {
+   "style": "young girl, worried and honest",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.05
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     640,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "আমি খুব ভালো আছি বাবা। তুই চিন্তা করিস না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "কিন্তু রাজিয়া সুলতানা দুই দিন ধরে ঠিকমতো খাননি। কথাটা ছেলে জানে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/16-city-road.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "প্রবাসে কাজ করে ইমন। প্রতিদিন রাতে মায়ের সঙ্গে ভিডিও কল, এটাই তার বাড়ি ফেরা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "মা, আজ রান্না কী করলে?"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": -1,
+     "text": "ডাল আর ভর্তা। তুই খেয়েছিস?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     640,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "দেখ, তোর পাঠানো শাড়িটা পরেছি। কেমন লাগছে?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": -1,
+     "text": "খুব সুন্দর মা। কিন্তু তুমি শুকিয়ে গেছ মনে হচ্ছে।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "আরে না, ক্যামেরায় অমন লাগে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/12-mim.svg",
+     760,
+     300
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মিম",
+     "ci": 1,
+     "text": "খালা, ওষুধটা খেয়েছেন?"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "চুপ কর। ইমন শুনতে পাবে।"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 1,
+     "text": "আপনি তো কাল থেকে কিছু খাননি খালা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "মা, পাশে কে কথা বলছিল?"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": -1,
+     "text": "পাশের বাড়ির মিম এসেছে। ওই তো আমার দেখাশোনা করে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "মিমকে একটু দাও তো মা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/12-mim.svg",
+     520,
+     300
+    ],
+    [
+     "characters/03-ma.svg",
+     760,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "ভাইয়া, আমি মিম।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": -1,
+     "text": "মিম, মা সত্যি ভালো আছে তো?"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "ভাইয়া... খালা আপনাকে মিথ্যা বলেন। ঘরে চাল প্রায় শেষ, ওষুধও নেই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/12-mim.svg",
+     760,
+     300
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "মিম! এসব বললি কেন? ছেলেটা দূরে থেকে কষ্ট পাবে।"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 1,
+     "text": "খালা, না বললে আপনি আরও অসুস্থ হবেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": -1,
+     "text": "মা, তুমি আমাকে এতদিন লুকালে কেন?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": -1,
+     "text": "তুই কষ্ট করে টাকা পাঠাস। নিজের জন্য কিছু রাখিস না। আমি আর কতদিন..."
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "মা, এমন কথা বলবে না। আমি আসছি।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": -1,
+     "text": "না বাবা, কাজ ছেড়ে আসিস না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/20-bank.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "সেদিন রাতেই ইমন টিকিট কাটল। মাকে কিছু বলল না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "মা প্রতিদিন ভালো থাকার অভিনয় করেছে। এবার আমার পালা, চমকে দেওয়ার।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "সাত দিন পর। গবারপাড়ার মোড়ে বাস থেকে নামল ইমন, হাতে মায়ের ওষুধ আর বাজারের ব্যাগ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "বাড়িটা আজ কত কাছে মনে হচ্ছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/12-mim.svg",
+     760,
+     300
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মিম",
+     "ci": 1,
+     "text": "খালা, দরজায় কে যেন কড়া নাড়ছে।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "এই ভরদুপুরে কে এল আবার?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": -1,
+     "text": "মা, দরজা খোলো। আমি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/01-rafik.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "ইমন! তুই সত্যি এসেছিস? আমি স্বপ্ন দেখছি না তো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "স্বপ্ন না মা। এবার থেকে প্রতিদিন ভিডিও কলে না, সামনে বসে খাব।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "আয় বাবা, ভাত বাড়ি। আজ অনেকদিন পর ঘরে মানুষ এল।"
+    }
+   ]
+  }
+ ]
+}

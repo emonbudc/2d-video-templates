@@ -1,0 +1,440 @@
+{
+ "title": "বাবার পুরোনো ঘড়ি",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "ইমন": {
+   "style": "young man, emotional and sincere",
+   "fish_voice": "0a8f45e56e5946b0b2363d175b97867b",
+   "fish_speed": 1.0
+  },
+  "জুঁই": {
+   "style": "young woman, gentle and emotional",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.0
+  },
+  "জলিল সাহেব": {
+   "style": "strict elderly father, stern but pained",
+   "fish_voice": "832700ef0f4c425082729b6938119adb",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     345
+    ],
+    [
+     "characters/01-rafik.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "ঘড়িটা ছুঁবি না! ওটা থেমে আছে বলেই আমি এখনো বেঁচে আছি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "বাবা... আমি তো শুধু নতুনটা পরিয়ে দিতে চেয়েছিলাম।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     345
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "তিন বছর পর প্রবাস থেকে বাড়ি ফিরেছে ইমন। ব্যাগে বাবার জন্য দামি ঘড়ি, জুঁইয়ের জন্য শাড়ি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "বাবা ঘড়িটা দেখলে খুব খুশি হবেন, দেখো।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "বাবা কোনোদিন কিছু চাননি। এবার জোর করে পরিয়ে দেব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     430,
+     345
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ],
+    [
+     "characters/02-nusrat.svg",
+     850,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "আসসালামু আলাইকুম বাবা।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "ওয়ালাইকুম আসসালাম। রাস্তায় কষ্ট হয়নি তো?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "text": "বাবা, আপনার জন্য একটা জিনিস এনেছি আমরা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     345
+    ],
+    [
+     "characters/04-baba.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "দেখুন বাবা, নতুন ঘড়ি। পুরোনোটা তো চলেই না।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 1,
+     "text": "আমারটা ঠিক আছে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "ঠিক আছে মানে? কাঁটা তো নড়ে না বাবা!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "বাবা রাগ করলেন কেন? ঘড়িটা তো ভাঙা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "বুঝতে পারছি না। মা মারা যাওয়ার পর থেকে বাবা কেমন চুপ হয়ে গেছেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "হয়তো ঘড়িটার সঙ্গে মায়ের কোনো স্মৃতি আছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     345
+    ],
+    [
+     "characters/04-baba.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "বাবা, ঘুমাননি এখনো?"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 1,
+     "text": "ঘুম আসে না। তুই শুয়ে পড়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "ঘড়িটা... মা কিনে দিয়েছিলেন, তাই না?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     345
+    ],
+    [
+     "characters/01-rafik.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "তোর মা প্রথম বেতনের টাকায় কিনেছিল। বিয়ের পরের বছর।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "তাহলে সারিয়ে নিন বাবা। আমি সারিয়ে দিই।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "না। সারালে সময়টা বদলে যাবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "জলিল সাহেব ঘড়িটার দিকে তাকিয়ে থাকেন। কাঁটা থেমে আছে চারটা সতেরোতে।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "রাজিয়া... আজও ঠিক ওই সময়েই ঘুম ভাঙে আমার।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     345
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "জুঁই, ঘড়িটা থেমে আছে চারটা সতেরোতে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "মা মারা গিয়েছিলেন কখন, মনে আছে?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "বিকেলবেলা। হাসপাতাল থেকে ফোন এসেছিল... চারটার পরপরই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     345
+    ],
+    [
+     "characters/04-baba.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "বাবা, মা যেদিন চলে গেলেন, সেদিনই ঘড়িটা থেমেছে, তাই না?"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 1,
+     "text": "হাসপাতালের বারান্দায় দাঁড়িয়ে ছিলাম। ডাক্তার এসে বলল, আর নেই। ঘড়ির দিকে তাকালাম, চারটা সতেরো।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 1,
+     "text": "তারপর থেকে কাঁটা আর নাড়াইনি। ওই সময়টায় তোর মা শেষবার আমার পাশে ছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/17-pond.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     345
+    ],
+    [
+     "characters/01-rafik.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "আমি বুঝতে পারিনি বাবা। মাফ করে দেবেন।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "তুই দূরে ছিলি, বুঝবি কী করে। তোর মা বলত, ছেলেটা ফিরলে ঘড়িটা ওকেই দিও।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "আমাকে?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     430,
+     345
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ],
+    [
+     "characters/02-nusrat.svg",
+     850,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "নে। এটা এখন তোর। সময়টা থামিয়ে রাখিস না, মায়ের স্মৃতিটা রাখিস।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "text": "বাবা, নতুন ঘড়িটা তাহলে?"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "ওটা আমি পরব। ছেলে কিনে দিয়েছে, না পরলে হয়?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     430,
+     345
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ],
+    [
+     "characters/02-nusrat.svg",
+     850,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "সেদিন বিকেলে জলিল সাহেব নতুন ঘড়ি পরে উঠানে বসলেন। আর ইমনের পকেটে রইল থেমে থাকা পুরোনো ঘড়িটা, চারটা সতেরোতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "মা, তোমার সময়টা আমি ধরে রাখব। কথা দিলাম।"
+    }
+   ]
+  }
+ ]
+}

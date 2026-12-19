@@ -1,0 +1,408 @@
+{
+ "title": "খালি চেয়ারটা",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "ইমন": {
+   "style": "young man, emotional and sincere",
+   "fish_voice": "0a8f45e56e5946b0b2363d175b97867b",
+   "fish_speed": 1.0
+  },
+  "জুঁই": {
+   "style": "young woman, gentle and emotional",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.0
+  },
+  "রাজিয়া সুলতানা": {
+   "style": "gentle elderly mother, warm and emotional",
+   "fish_voice": "a76d242cc76442cf825311ed33bdf2be",
+   "fish_speed": 0.92
+  },
+  "জলিল সাহেব": {
+   "style": "strict elderly father, stern but pained",
+   "fish_voice": "832700ef0f4c425082729b6938119adb",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     345
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "চেয়ারটা সরাবি না। ও বসবে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "বাবা, ইমন তো এবারও আসতে পারবে না বলেছে।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "বলেছে তো কী হয়েছে। চেয়ারটা থাক।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "প্রতি ঈদে জলিল সাহেব টেবিলে একটা চেয়ার খালি রাখেন। প্রবাসী বড় ছেলে ইমনের জন্য।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "তিন বছর ধরে চেয়ারটা খালিই থাকে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "বাবা আশা ছাড়েন না মা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     760,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "ইমন ফোনে বলল, ছুটি পায়নি।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "বাবাকে বলিস না এখন। ঈদের আগের রাত, মন খারাপ করবেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "কিন্তু চেয়ারটা দেখলেই তো বুঝে যাবেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     345
+    ],
+    [
+     "characters/03-ma.svg",
+     760,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "রাজিয়া, ইমনের পছন্দের সেমাইটা করেছ তো?"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "করেছি। কিন্তু ও তো..."
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "ও আসবে। বাবার মন বলে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "ওদিকে প্রবাসে ইমন শেষ মুহূর্তে ছুটি পেয়ে গেছে। কাউকে জানায়নি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "বাবা প্রতি ঈদে চেয়ার খালি রাখেন। এবার চেয়ারটা আর খালি থাকবে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     345
+    ],
+    [
+     "characters/03-ma.svg",
+     760,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "ঈদের সকালে জলিল সাহেবের শরীরটা ভালো নেই। তবু তিনি টেবিল সাজাতে বসলেন।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "আপনি শুয়ে থাকুন, আমি সাজাচ্ছি।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "না। চেয়ারটা আমি নিজে রাখব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     430,
+     345
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     850,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "বাবা, খেয়ে নিন। সবাই বসেছে।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "একটু দাঁড়া। আরেকটু দেখি।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 2,
+     "text": "তিন বছর ধরে এভাবেই তাকিয়ে থাকেন দরজার দিকে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     760,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "মা, বাবার জ্বর বেড়েছে মনে হচ্ছে।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "ডাক্তার ডাকতে হবে। ইমনটা থাকলে..."
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "ফোন করি ওকে?"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "না। দূরে থেকে শুধু কাঁদবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "বাসস্ট্যান্ডে নেমে ইমন দৌড়ে বাড়ির পথ ধরল। হাতে বাবার জন্য পাঞ্জাবি, মায়ের জন্য শাড়ি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "আর একটু পথ। বাবা, আমি আসছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     430,
+     345
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     850,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "রাজিয়া... দরজায় কে?"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "কেউ না, আপনি শুয়ে থাকুন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": -1,
+     "text": "বাবা! আমি এসেছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     345
+    ],
+    [
+     "characters/04-baba.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "ইমন গিয়ে বসল সেই খালি চেয়ারটায়। তিন বছর পর চেয়ারটা ভরল।"
+    },
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 1,
+     "text": "জানতাম আসবি। চেয়ারটা তোর জন্যই রেখেছিলাম।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "text": "বাবা, এবার থেকে প্রতি ঈদে এই চেয়ারেই বসব। কথা দিলাম।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     640,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "আজ বাড়িটা সত্যি ঈদের বাড়ি মনে হচ্ছে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 3,
+     "text": "চেয়ারটা আর কোনোদিন খালি থাকবে না, তাই না ইমন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "text": "না। আর খালি থাকবে না।"
+    }
+   ]
+  }
+ ]
+}

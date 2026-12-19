@@ -1,0 +1,376 @@
+{
+ "title": "মেয়ের প্রথম বেতন",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "ইমন": {
+   "style": "young man, emotional and sincere",
+   "fish_voice": "0a8f45e56e5946b0b2363d175b97867b",
+   "fish_speed": 1.0
+  },
+  "জুঁই": {
+   "style": "young woman, gentle and emotional",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.0
+  },
+  "রাজিয়া সুলতানা": {
+   "style": "gentle elderly mother, warm and emotional",
+   "fish_voice": "a76d242cc76442cf825311ed33bdf2be",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "এই শাড়ি পরে আমি কোথায় যাব রে মা?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "যেখানে ইচ্ছা যাবে মা। আজ থেকে তুমি শুধু আমার মা, কারো বাড়ির কাজের মানুষ না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "রাজিয়া সুলতানা সারাজীবন অন্যের বাড়িতে কাজ করেছেন। মেয়ে জুঁইকে পড়িয়েছেন নিজে না খেয়ে।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "তুই পড়াশোনা কর। আমার মতো জীবন যেন তোর না হয়।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "মা, একদিন আমি চাকরি পাব। তখন তুমি শুধু বসে থাকবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/05-classroom.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "জুঁই পড়েছে রাত জেগে, টিউশনি করে নিজের খরচ চালিয়েছে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "মায়ের কষ্টের কথা মনে পড়লেই ঘুম পালিয়ে যায়। আমাকে পারতেই হবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/03-computer-dokan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "জুঁই, তোমার চাকরির খবর এসেছে! স্কুলে শিক্ষক হিসেবে নিয়োগ।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "সত্যি ইমন? মাকে আগে বলতে হবে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "চলো, আজই বাড়ি যাই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     430,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     850,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "মা, আমি চাকরি পেয়েছি। স্কুলের শিক্ষক।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "আলহামদুলিল্লাহ! আমার মেয়ে শিক্ষক!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "text": "মা, এবার আপনার ছুটি। কাজ ছেড়ে দিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "কাজ ছাড়লে সংসার চলবে কী করে?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "আমার বেতনে চলবে মা। প্রথম বেতনটা পেলেই তোমার জন্য কিছু কিনব।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "আমার কিছু লাগবে না। তুই ভালো থাকলেই হলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     760,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "প্রথম বেতনের দিন জুঁই সোজা বাজারে গেল। নিজের জন্য কিছু না, মায়ের জন্য একটা শাড়ি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "ইমন, এই শাড়িটা মাকে মানাবে না?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "text": "মা পরলে শাড়িটাই সুন্দর হয়ে যাবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     760,
+     335
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "মা, চোখ বন্ধ করো।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 1,
+     "text": "কী করছিস রে?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "text": "এবার খোলো। তোমার প্রথম বেতনের শাড়ি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     430,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     850,
+     345
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "এত দামি শাড়ি! আমি এটা পরে কোথায় যাব?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "আজ তুমি সাজবে মা। আমরা ছবি তুলব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "text": "মা, আজ পাড়ার সবাই দেখবে, শিক্ষকের মা কেমন সাজেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "শাড়ি পরে রাজিয়া সুলতানা উঠানে দাঁড়ালেন। হাত কাঁপছিল, চোখে পানি।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "সারাজীবন অন্যের বাড়ির উঠান ঝাড়ু দিয়েছি। আজ নিজের উঠানে দাঁড়িয়ে আছি মেয়ের দেওয়া শাড়ি পরে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "মা, হাসো। ছবি তুলছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/17-pond.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     335
+    ],
+    [
+     "characters/02-nusrat.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "তোর বাবা বেঁচে থাকলে আজ কত খুশি হতো।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "text": "বাবা দেখছেন মা। তুমি শুধু দোয়া করো, যেন তোমাকে আর কোনোদিন কষ্ট করতে না হয়।"
+    },
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "আমার মেয়েই আমার গর্ব। আর কিছু চাই না।"
+    }
+   ]
+  }
+ ]
+}
