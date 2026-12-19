@@ -2,10 +2,10 @@ import json,os,pathlib,urllib.request
 key=os.environ["FISH_AUDIO_API_KEY"]
 out=pathlib.Path("elder-demo"); out.mkdir(exist_ok=True)
 cands={
- "moddho-mohila-1-m":("a21d6a800e904877909accd9f0d1fbc5","[emotional, crying, middle-aged woman] আমার ছেলেটা তিন বছর ধরে বাড়ি আসে না। ঈদের দিনও শুধু ফোনে কথা হয়।"),
- "moddho-mohila-2-emotional-narrator":("6497b68d100f4e2186ef406e154452b6","[emotional, crying, middle-aged woman] আমার ছেলেটা তিন বছর ধরে বাড়ি আসে না। ঈদের দিনও শুধু ফোনে কথা হয়।"),
- "moddho-mohila-3-maliha":("a76d242cc76442cf825311ed33bdf2be","[emotional, crying, middle-aged woman] আমার ছেলেটা তিন বছর ধরে বাড়ি আসে না। ঈদের দিনও শুধু ফোনে কথা হয়।"),
- "moddho-mohila-4-anu":("c921881a034144b98a7a1d2719ca8961","[emotional, crying, middle-aged woman] আমার ছেলেটা তিন বছর ধরে বাড়ি আসে না। ঈদের দিনও শুধু ফোনে কথা হয়।"),
+ "shashuri-1-ma":("3d6df8d2b70141b6ae5fcdf623814e81","[furious, scolding angrily, stern elderly mother-in-law] আচার বেচবি তুই? এই বাড়ির বউ বাজারে নামবে? তোর আচার কেউ কিনবে না! এক বয়ামও না!"),
+ "shashuri-2-praggo-probin":("c81e37fbe36649889a6d620abf898c22","[furious, scolding angrily, stern elderly mother-in-law] আচার বেচবি তুই? এই বাড়ির বউ বাজারে নামবে? তোর আচার কেউ কিনবে না! এক বয়ামও না!"),
+ "shashuri-3-driro-kontho":("c9985ca5a6bc4e4eb6c6689aae652032","[furious, scolding angrily, stern elderly mother-in-law] আচার বেচবি তুই? এই বাড়ির বউ বাজারে নামবে? তোর আচার কেউ কিনবে না! এক বয়ামও না!"),
+ "shashuri-4-shanto-bolistho":("f8f923d6e00d4be7a482625aada3f06c","[furious, scolding angrily, stern elderly mother-in-law] আচার বেচবি তুই? এই বাড়ির বউ বাজারে নামবে? তোর আচার কেউ কিনবে না! এক বয়ামও না!"),
 }
 for name,(vid,text) in cands.items():
     body=json.dumps({"text":text,"reference_id":vid,"format":"mp3","mp3_bitrate":192,"normalize":True,"prosody":{"speed":0.95,"volume":0}}).encode()
