@@ -24,7 +24,7 @@
    "fish_speed": 0.92
   },
   "জলিল সাহেব": {
-   "style": "strict elderly father, stern but pained",
+   "style": "furious elderly father, shouting angrily, loud and harsh, trembling with rage",
    "fish_voice": "832700ef0f4c425082729b6938119adb",
    "fish_speed": 0.95
   }
@@ -43,7 +43,8 @@
     {
      "speaker": "জলিল সাহেব",
      "ci": 0,
-     "text": "এই বিয়ে আমি মানি না, মানবও না!"
+     "text": "এই বিয়ে আমি মানি না! কোনোদিন মানব না!",
+     "style": "furious, shouting angrily, loud harsh voice, full of rage"
     }
    ]
   },
