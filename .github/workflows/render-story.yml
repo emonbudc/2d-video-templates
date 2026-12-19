@@ -12,6 +12,7 @@ on:
           - 02-mayer-duto-plate
           - 03-babar-purono-cycle
           - 04-demo-emon
+          - 05-barir-kotha-mone-pore
       voice_engine:
         description: "ভয়েস ইঞ্জিন"
         type: choice
