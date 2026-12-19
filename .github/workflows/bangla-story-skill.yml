@@ -1,0 +1,49 @@
+name: Bangla story skill render
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: story json path
+        default: stories/12-acharer-byabsha.json
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install ffmpeg and numpy
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy
+      - name: Generate narration and plan
+        working-directory: bangla-story
+        env:
+          FISH_AUDIO_API_KEY: ${{ secrets.FISH_AUDIO_API_KEY }}
+        run: python3 tools/gen_voice.py "../${{ inputs.story }}"
+      - name: Fonts, SFX, RMS
+        working-directory: bangla-story
+        run: |
+          mkdir -p public/fonts
+          base=https://cdn.jsdelivr.net/fontsource/fonts
+          curl -sL $base/hind-siliguri@latest/bengali-600-normal.woff2 -o public/fonts/hind-siliguri-bengali-600-normal.woff2
+          curl -sL $base/hind-siliguri@latest/bengali-700-normal.woff2 -o public/fonts/hind-siliguri-bengali-700-normal.woff2
+          curl -sL $base/noto-serif-bengali@latest/bengali-800-normal.woff2 -o public/fonts/noto-serif-bengali-bengali-800-normal.woff2
+          ls -la public/fonts
+          DUR=$(python3 -c "import json;print(json.load(open('src/plan.json'))['total']+5)")
+          node gen-sfx.mjs warm $DUR
+          python3 tools/make_rms.py public/voice.mp3 src/rms.json
+      - name: Install and render
+        working-directory: bangla-story
+        run: |
+          npm install --no-audit --no-fund
+          npx tsc --noEmit || true
+          npx remotion render src/index.ts StoryVideo out.mp4 --codec=h264 --concurrency=4 --log=error
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -show_entries format=duration -of default=noprint_wrappers=1 out.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bangla-story-skill-video
+          path: bangla-story/out.mp4
