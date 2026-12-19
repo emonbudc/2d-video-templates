@@ -197,24 +197,24 @@ def pop(t):
     return ease(t / .6) * 1.08 if t < .6 else 1.08 - .08 * ease((t - .6) / .4)
 
 
-def char(cid, x, h, floor, dx, lt, phase=0, talking=False):
-    # body movement: walk-in steps, breathing, sway, talking nod/bounce
-    walk = 1 - ease(lt / 0.9)
-    slide = walk * dx
-    steps = abs(math.sin((lt * 2.6 + phase) * math.pi)) * 7 * walk
-    breath = math.sin((lt * 0.45 + phase) * math.pi * 2) * 1.6
-    sway = math.sin((lt * 0.35 + phase) * math.pi * 2) * 1.4
-    nod = bounce = 0.0
-    if talking:
-        nod = math.sin(lt * math.pi * 2.2) * 2.2
-        bounce = abs(math.sin(lt * math.pi * 2.2)) * 3.5
-    bob = steps + breath + bounce
+def gsap_power3_out(t):
+    """GSAP power3.out easing curve."""
+    return 1 - (1 - clamp(t, 0, 1)) ** 4
+
+
+def char(cid, x, h, floor, dx, lt, phase=0, talking=False, mouth_amp=0.0):
+    # No jumping/bobbing/swaying (owner rule): characters stay planted.
+    # Only a smooth GSAP-eased slide-in, plus lip-sync mouth while talking.
+    slide = (1 - gsap_power3_out(lt / 0.9)) * dx
     w = h * 160 / 285
-    sy = h / 285 * (1 + 0.006 * math.sin((lt * 0.45 + phase) * math.pi * 2))
-    return (f'<g transform="translate({x+slide-w/2:.1f} {floor-h-bob:.1f}) '
-            f'scale({h/285:.4f} {sy:.4f})">'
-            f'<g transform="rotate({sway+nod:.2f} 80 285)">'
-            f'<use href="#{cid}"/></g></g>')
+    mouth = ""
+    if talking:
+        ry = 1.2 + clamp(mouth_amp, 0, 1) * 6.5
+        rx = 8.5 + clamp(mouth_amp, 0, 1) * 2.5
+        mouth = (f'<ellipse cx="80" cy="98" rx="{rx:.1f}" ry="{ry:.1f}" '
+                 f'fill="#7A3B2E" stroke="#222" stroke-width="2.5"/>')
+    return (f'<g transform="translate({x+slide-w/2:.1f} {floor-h:.1f}) '
+            f'scale({h/285:.4f})"><use href="#{cid}"/>{mouth}</g>')
 
 
 def prop(pid, x, y, w, lt, delay=0.9):
@@ -250,6 +250,28 @@ def bubble(x, y, speaker, text, lt, delay):
             f'fill="#fff" stroke="#222" stroke-width="4"/>'
             f'<rect x="{-w/2}" y="{-bh/2:.0f}" width="{w}" height="{bh}" rx="26" '
             f'fill="#fff" stroke="#222" stroke-width="4"/>{"".join(parts)}</g>')
+
+
+def line_amplitudes(wav_path, fps):
+    """Per-frame RMS amplitude (0..1) of a dialogue wav, for lip-sync."""
+    import struct
+    with wave.open(str(wav_path)) as w:
+        sr, n = w.getframerate(), w.getnframes()
+        raw = w.readframes(n)
+    samples = struct.unpack(f"<{len(raw)//2}h", raw)
+    per = max(1, int(sr / fps))
+    amps = []
+    for i in range(0, len(samples), per):
+        chunk = samples[i:i + per]
+        rms = math.sqrt(sum(v * v for v in chunk) / max(1, len(chunk)))
+        amps.append(clamp(rms / 9000, 0, 1))
+    # smooth like a GSAP tween between frames (no jitter)
+    out = []
+    for i, a in enumerate(amps):
+        prev = amps[i - 1] if i else a
+        nxt = amps[i + 1] if i + 1 < len(amps) else a
+        out.append((prev + 2 * a + nxt) / 4)
+    return out
 
 
 def main():
@@ -293,6 +315,8 @@ def main():
         starts.append(acc); acc += secs
 
     fps = story.get("fps", FPS)
+    amps = [[line_amplitudes(wav, fps) for _, wav, _ in lines]
+            for lines in voices]
     n_frames = int(total * fps)
     for fi in range(n_frames):
         t = fi / fps
@@ -304,13 +328,18 @@ def main():
         op = min(ease(lt / 0.4), 1 - ease((lt - (secs - 0.4)) / 0.4))
         content = [f'<use href="#{aid(scene["bg"])}"/>']
         talking_ci = -1
-        for (line, _, _), (start, end) in zip(voices[si], spans):
+        mouth_amp = 0.0
+        for li, ((line, _, _), (start, end)) in enumerate(zip(voices[si], spans)):
             if start <= lt <= end:
                 talking_ci = line.get("ci", -1)
+                idx = int((lt - start) * fps)
+                if idx < len(amps[si][li]):
+                    mouth_amp = amps[si][li][idx]
         for i, (path, x, h) in enumerate(scene["chars"]):
             dx = -300 if x < 640 else 300
             content.append(char(aid(path), x, h, 655, dx, lt, i * 0.3,
-                                talking=(i == talking_ci)))
+                                talking=(i == talking_ci),
+                                mouth_amp=mouth_amp))
         for path, x, y, w in scene.get("props", []):
             content.append(prop(aid(path), x, y, w, lt))
         for (line, _, _), (start, end) in zip(voices[si], spans):
