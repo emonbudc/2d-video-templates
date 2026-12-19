@@ -346,6 +346,15 @@ def main():
             if start - 0.15 <= lt <= end + 0.3:
                 content.append(bubble(640, 195, line["speaker"],
                                       line["text"], lt, start - 0.15))
+        # on-screen Bangla caption bar (bottom) for sound-off viewers
+        for (line, _, _), (start, end) in zip(voices[si], spans):
+            if start <= lt <= end:
+                clines = wrap(line["text"], 52)[:2]
+                ch = 34 + len(clines) * 40
+                content.append(
+                    f'<rect x="140" y="{720 - ch - 12}" width="1000" height="{ch}" rx="18" fill="#0A192F" opacity="0.82"/>'
+                    + "".join(text_at(cl, 640, 720 - ch + 22 + i * 40, 30, "#ffffff")
+                              for i, cl in enumerate(clines)))
         extra = ""
         if scene.get("end_card") and lt > secs - 2.2:
             eop = ease((lt - (secs - 2.2)) / 0.8)
