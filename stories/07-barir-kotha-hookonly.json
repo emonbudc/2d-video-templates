@@ -1,0 +1,73 @@
+{
+ "title": "বাড়ির কথা মনে পড়ে",
+ "episode": "2D গল্প — পর্ব ৫",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "ইমন": {
+   "style": "young man, emotional and sincere",
+   "fish_voice": "0a8f45e56e5946b0b2363d175b97867b",
+   "fish_speed": 1.0
+  },
+  "জুঁই": {
+   "style": "young woman, gentle and emotional",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.0
+  },
+  "রাজিয়া সুলতানা": {
+   "style": "gentle elderly mother, warm and emotional",
+   "fish_voice": "a76d242cc76442cf825311ed33bdf2be",
+   "fish_speed": 0.92
+  },
+  "জলিল সাহেব": {
+   "style": "strict elderly father, stern but pained",
+   "fish_voice": "832700ef0f4c425082729b6938119adb",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     640,
+     380
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জলিল সাহেব",
+     "ci": 0,
+     "text": "এই বিয়ে আমি মানি না, মানবও না!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     640,
+     370
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "রাজিয়া সুলতানা",
+     "ci": 0,
+     "text": "তোর বাবা জানলে সর্বনাশ হবে। তবু তুই আমার ছেলে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "text": "বাবা বিয়েটা মানেননি। মা লুকিয়ে ফোন করেন। দুই বছর ধরে চলছে এই লুকোচুরি।"
+    }
+   ]
+  }
+ ]
+}
