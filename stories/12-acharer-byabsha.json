@@ -1,0 +1,688 @@
+{
+ "title": "শাশুড়ি বলেছিলেন আচার কেউ কিনবে না",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "নাজমা": {
+   "style": "young woman, gentle and emotional",
+   "fish_voice": "119724370a4a4ad18e28bac07cfa7fa8",
+   "fish_speed": 1.0
+  },
+  "শাশুড়ি": {
+   "style": "gentle elderly mother, warm and emotional",
+   "fish_voice": "a76d242cc76442cf825311ed33bdf2be",
+   "fish_speed": 0.92
+  },
+  "সেলিম": {
+   "style": "young man, emotional and sincere",
+   "fish_voice": "0a8f45e56e5946b0b2363d175b97867b",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "furious elderly mother-in-law, shouting angrily, loud harsh voice",
+     "text": "আচার বেচবি তুই? এই বাড়ির বউ বাজারে নামবে?"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "angry, mocking and dismissive, sharp tone",
+     "text": "শুনে রাখ, তোর আচার কেউ কিনবে না! এক বয়ামও না!"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "hurt, voice trembling, holding back tears",
+     "text": "আম্মা... আমি তো শুধু সংসারটাকে একটু সাহায্য করতে চেয়েছিলাম।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 2,
+     "style": "helpless, quiet, ashamed, speaking slowly",
+     "text": "নাজমা... আম্মা যা বললেন, তাই হোক।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "সেলিমের কারখানার কাজটা তখন প্রায় বন্ধ। মাস শেষে হাতে আসত অর্ধেক বেতন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "worried, tired, sighing between words",
+     "text": "এই মাসে বাসা ভাড়াটাই বা দেব কী করে, নাজমা?"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "gentle, reassuring, warm and calm",
+     "text": "তুমি চিন্তা কোরো না। একটা পথ ঠিক বের হবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling, slow and heartfelt",
+     "text": "পথটা নাজমার মাথায় এল রান্নাঘরের তাকের দিকে তাকিয়ে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling, gentle pace",
+     "text": "তাকে সারি সারি বয়াম। কাঁচা আমের আচার, রসুনের আচার, বড়ইয়ের আচার।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "excited whisper, hopeful, eyes shining",
+     "text": "পাড়ার সবাই তো বলে, আমার আচার নাকি দোকানের চেয়েও মজা!"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "determined, quiet confidence",
+     "text": "তাহলে... অনলাইনে বেচলে কেমন হয়?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     470,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     710,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "nervous, pleading softly, hesitant",
+     "text": "আম্মা, একটা কথা বলি? রাগ করবেন না তো?"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "hopeful, speaking carefully",
+     "text": "আমি ফেসবুকে আচারের ছবি দিয়ে অর্ডার নিতে চাই।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 1,
+     "style": "shocked, then angry, raising voice",
+     "text": "কী বললি? ফেসবুকে মুখ দেখিয়ে বেচবি?"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 1,
+     "style": "stern, offended, firm and loud",
+     "text": "এই বাড়ির ইজ্জত আছে। বউরা ব্যবসা করে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     780,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "earnest, pleading, voice shaking slightly",
+     "text": "আম্মা, মুখ দেখাব না। শুধু বয়ামের ছবি দেব।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "soft, sincere, almost whispering",
+     "text": "নামটাও থাকবে না। শুধু আচারটা যাবে মানুষের ঘরে।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 1,
+     "style": "sarcastic, dismissive, cold tone",
+     "text": "হুঁ! বয়ামের ছবি দেখে মানুষ টাকা দেবে? স্বপ্ন দেখিস।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "hesitant, worried, low voice",
+     "text": "নাজমা, আম্মা রাজি না। তবু করবে?"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "quiet determination, emotional",
+     "text": "পনেরো হাজার টাকা আমার জমানো আছে। ওটা দিয়েই শুরু করি।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "pleading, tearful but brave",
+     "text": "একবার চেষ্টা করতে দাও। না হলে আর বলব না।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "softening, supportive, gentle",
+     "text": "ঠিক আছে। আমি পাশে আছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "suspenseful storytelling, slow pace",
+     "text": "সেই রাতে নাজমা প্রথম পোস্টটা দিল। বয়ামের ছবি, দাম, আর এক লাইন লেখা।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "anxious whisper, praying softly",
+     "text": "আল্লাহ, একটা অর্ডার অন্তত আসুক..."
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling, pause before reveal",
+     "text": "এক ঘণ্টা গেল। দুই ঘণ্টা গেল। ফোনটা চুপ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "sudden excitement, gasping with joy",
+     "text": "সেলিম! সেলিম, ওঠো! অর্ডার এসেছে!"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "sleepy, confused, then surprised",
+     "text": "কী? সত্যি? কয় বয়াম?"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "laughing through tears, overwhelmed",
+     "text": "দুই বয়াম! ঢাকা থেকে! আপাটা লিখেছেন, মায়ের হাতের মতো আচার খুঁজছিলেন!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     500,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     760,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "পরদিন সকাল থেকে রান্নাঘরে যুদ্ধ। বয়াম ধোয়া, লেবেল লাগানো, প্যাকেট বাঁধা।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 1,
+     "style": "sarcastic, grumbling, pretending indifference",
+     "text": "দুই বয়াম বেচেই এত লাফালাফি? দেখব কদিন চলে।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "polite, holding back hurt, quiet",
+     "text": "দোয়া করবেন আম্মা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/16-city-road.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "hopeful storytelling, gentle pace",
+     "text": "সেলিম নিজে গিয়ে প্যাকেট পৌঁছে দিল। ফিরে এল হাসিমুখে, হাতে টাকা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "proud, excited, laughing",
+     "text": "নাজমা, আপাটা আরও পাঁচ বয়াম অর্ডার করেছেন! অফিসের সবাইকে খাওয়াবেন!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "সেই শুরু। তারপর অর্ডার আসতেই থাকল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "tired but happy, counting softly",
+     "text": "আজ বিশ বয়াম গেল। কালকের অর্ডার ত্রিশটা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "amazed, proud, emotional",
+     "text": "তুমি একা পারবে তো? আমি কাল থেকে প্যাকিংয়ে সাহায্য করব।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "grateful, tearful smile",
+     "text": "তুমি পাশে থাকলেই পারব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "lively storytelling",
+     "text": "হাট থেকে কাঁচা আম, সরিষার তেল, মসলা কিনতে এখন নাজমা নিজেই যায়।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "confident, cheerful, businesslike",
+     "text": "চাচা, আমগুলো টক দেখে দেবেন। আমার আচারের নাম আছে এখন!"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "laughing, proud",
+     "text": "শুনলে? তোমার আচারের নাম হয়ে গেছে!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, secretive storytelling, slow pace",
+     "text": "এক দুপুরে শাশুড়ি একা রান্নাঘরে ঢুকলেন। চারদিকে তাকিয়ে বয়ামের ঢাকনা খুললেন।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "surprised whisper, tasting, unable to hide delight",
+     "text": "হুম... মজা তো! ঠিক আমার মায়ের হাতের মতো..."
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling, warm",
+     "text": "ঢাকনাটা আবার বন্ধ করে তিনি চুপচাপ বেরিয়ে গেলেন। কাউকে কিছু বললেন না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "proud storytelling",
+     "text": "ছয় মাসে বয়াম গেল দোকানেও। পাড়ার দোকানদার নিজে এসে অর্ডার দিয়ে গেলেন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "excited, disbelieving, happy",
+     "text": "একশো বয়াম! নাজমা, একশো বয়াম একসঙ্গে!"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "emotional, grateful, voice trembling",
+     "text": "পনেরো হাজার দিয়ে শুরু করেছিলাম... আল্লাহর রহমত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/20-bank.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling, slow reveal",
+     "text": "মাসের হিসাব মেলাতে বসে নাজমার হাত কাঁপছিল।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "stunned whisper, then crying with joy",
+     "text": "সেলিম... এই মাসে লাভ একচল্লিশ হাজার টাকা!"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "overjoyed, laughing and crying",
+     "text": "একচল্লিশ হাজার! আম্মাকে বলতে হবে আজই!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "nervous, respectful, soft voice",
+     "text": "আম্মা... এই টাকাটা আপনার। সংসারের জন্য।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "emotional, voice breaking, apologetic",
+     "text": "আমি বলেছিলাম, কেউ কিনবে না... আমি ভুল ছিলাম রে মা।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "proud, tearful, warm and loud",
+     "text": "আমার বউয়ের আচার এখন সারা দেশে যায়!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm happy storytelling",
+     "text": "এখন সকালে শাশুড়ি নিজেই বসেন লেবেল লাগাতে। কোন বয়ামে কোন আচার, সব তাঁর মুখস্থ।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "cheerful, proud, bossy in a loving way",
+     "text": "এই বয়ামটা ঢাকার অর্ডার। যত্ন করে বাঁধিস, আমার বউয়ের নাম যাবে সঙ্গে!"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "laughing, happy, grateful",
+     "text": "আম্মা, আপনি পাশে থাকলে আর ভয় কীসের?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     470,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     700,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     920,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "heartfelt storytelling, slow and warm",
+     "text": "যে আচার কেউ কিনবে না বলেছিলেন, সেই আচারই আজ এই সংসারের হাসি ফিরিয়ে এনেছে।"
+    },
+    {
+     "speaker": "শাশুড়ি",
+     "ci": 0,
+     "style": "proud, emotional, smiling through tears",
+     "text": "লোকে জিজ্ঞেস করলে বলি, এটা আমার মেয়ের ব্যবসা। বউ না, মেয়ে।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "crying happily, overwhelmed with gratitude",
+     "text": "আম্মা..."
+    }
+   ]
+  }
+ ]
+}

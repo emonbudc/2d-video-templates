@@ -15,6 +15,7 @@ on:
           - 05-barir-kotha-mone-pore
           - 06-barir-kotha-hook
           - 07-barir-kotha-hookonly
+          - 12-acharer-byabsha
           - 11-meyer-prothom-beton
           - 10-khali-cheyarta
           - 09-video-call-e-ma
