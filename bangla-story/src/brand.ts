@@ -1,1 +1,1 @@
-export const PAGE_NAME = 'মনের গল্পঘর';
+export const PAGE_NAME: string = 'মনের গল্পঘর';
