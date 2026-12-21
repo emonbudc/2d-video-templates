@@ -1,0 +1,548 @@
+{
+ "title": "হারানো মানিব্যাগ",
+ "tag": "পকেট খালি, তবু ফেরত দিল",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "সেলিম": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "বাবা": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "নাজমা": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother coughing, weak, pleading",
+     "text": "ওষুধটা আজই লাগবে বাবা..."
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, breathless, frightened",
+     "text": "নইলে আজ রাতটা পার হবে না রে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, panicked, helpless",
+     "text": "মা, পকেটে আছে মাত্র একশ বিশ টাকা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, broken, whispering",
+     "text": "ওষুধের দাম দুই হাজার চারশ। আমি কী করব?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft emotional storytelling",
+     "text": "সেলিম দিনমজুর। কাজ না পেলে সেদিন চুলা জ্বলে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সেদিন বাসস্ট্যান্ডে কাজের অপেক্ষায় বসে ছিল সে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, surprised, low voice",
+     "text": "এটা কী? কার মানিব্যাগ পড়ে আছে এখানে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "suspenseful, slow",
+     "text": "চারদিকে তাকাল। কেউ নেই। কেউ দেখছেও না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, shocked, whispering",
+     "text": "আঠারো হাজার পাঁচশ টাকা! পুরো মাসের বেতন!"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, trembling, tempted",
+     "text": "মায়ের ওষুধ... বাড়িভাড়া... সব হয়ে যাবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "হাতটা কাঁপছিল তার। মায়ের কাশির শব্দ কানে বাজছিল।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, conflicted, tearful",
+     "text": "কেউ তো দেখেনি। নিলে কেউ জানবেও না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "মানিব্যাগের ভেতরে একটা ভাঁজ করা চিরকুট।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man reading, voice breaking",
+     "text": "মেয়ের ভর্তির টাকা। হারালে ভর্তি হবে না।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, stunned, soft",
+     "text": "কারো মেয়ের ভবিষ্যৎ আমার হাতে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional, slow",
+     "text": "সেলিম চোখ বন্ধ করল। মায়ের মুখটা ভেসে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, gentle but firm",
+     "text": "বাবা, হারামের টাকায় ওষুধ খেলে শরীর সারে না।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, loving, emotional",
+     "text": "আমি মরলেও তুই মানুষ থাকিস।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, crying, determined",
+     "text": "না মা। এই টাকা আমার না।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, firm, emotional",
+     "text": "যার টাকা, তাকেই ফেরত দেব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling, warm",
+     "text": "পরিচয়পত্রে ঠিকানা ছিল। তিন গ্রাম দূরে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ভাড়ার টাকা বাঁচাতে সেলিম হেঁটেই রওনা দিল।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, tired, talking to himself",
+     "text": "পা ব্যথা করছে, তবু থামা যাবে না।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, soft, hopeful",
+     "text": "লোকটা নিশ্চয়ই পাগলের মতো খুঁজছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly man, desperate, crying",
+     "text": "আমার মানিব্যাগটা হারিয়ে গেছে! মেয়ের ভর্তি শেষ!"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "middle-aged woman, sobbing",
+     "text": "বাবা, তাহলে আমার পড়া আর হবে না?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly man, broken, helpless",
+     "text": "সারা মাসের বেতন ছিল ওতে মা..."
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional, slow",
+     "text": "ঠিক তখনই উঠানে এসে দাঁড়াল সেলিম।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, gentle, emotional",
+     "text": "চাচা, এই নিন আপনার মানিব্যাগ।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, honest, soft",
+     "text": "গুনে দেখুন। আঠারো হাজার পাঁচশই আছে।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly man, stunned, tearful",
+     "text": "তুমি... তুমি ফেরত দিলে বাবা?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly man, crying with relief",
+     "text": "আল্লাহ তোমাকে পাঠিয়েছেন!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "middle-aged woman, grateful, emotional",
+     "text": "ভাইয়া, আপনার জন্য আমার ভর্তি বাঁচল।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly man, curious, emotional",
+     "text": "তোমার নিজের অবস্থা কেমন বাবা?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 2,
+     "style": "young man, shy, hiding pain",
+     "text": "আমি ভালো আছি চাচা। চিন্তা করবেন না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "কিন্তু তার ছেঁড়া স্যান্ডেল আর শুকনো মুখ সব বলে দিচ্ছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly man, firm, loving",
+     "text": "সত্যি করে বলো। বাড়িতে কে অসুস্থ?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, breaking down, crying",
+     "text": "মা... মায়ের ওষুধ কেনার টাকা নেই চাচা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, sobbing",
+     "text": "তবু আপনার টাকায় ওষুধ কিনতে পারিনি।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly man, emotional, tearful",
+     "text": "এমন ছেলে আমি জীবনে দেখিনি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/21-pharmacy.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly man, warm, determined",
+     "text": "চলো, আগে তোমার মায়ের ওষুধ কিনি।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, protesting, emotional",
+     "text": "চাচা, আমি দান নিতে পারব না।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly man, gentle, firm",
+     "text": "দান না বাবা। এটা ধার। কাজ করে শোধ দিও।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "সেদিন সন্ধ্যায় মায়ের ওষুধ পৌঁছাল বাড়িতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, weak but smiling, emotional",
+     "text": "ওষুধ এলো বাবা? টাকা পেলি কোথায়?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, tearful, smiling",
+     "text": "তোমার শেখানো পথেই পেলাম মা।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, proud, crying softly",
+     "text": "আমার ছেলে মানুষ হয়েছে। আর ভয় নেই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, heartfelt",
+     "text": "সততার দাম টাকায় মাপা যায় না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning",
+     "text": "পকেট খালি, মা অসুস্থ, সামনে অন্যের বেতন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি হলে কী করতেন?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "ফেরত দিতেন, নাকি মায়ের ওষুধ কিনতেন?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing",
+     "text": "কমেন্টে সত্যি কথাটা লিখে যাবেন।"
+    }
+   ]
+  }
+ ]
+}

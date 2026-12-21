@@ -1,0 +1,522 @@
+{
+ "title": "বাবার ছেঁড়া জুতা",
+ "tag": "ছেঁড়া জুতাটাই কেন?",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "বাবা": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "সেলিম": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "নাজমা": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, angry, embarrassed, shouting",
+     "text": "বাবা! ছেঁড়া জুতা পরে হাটে এলে কেন?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, angry, ashamed",
+     "text": "নতুন জুতা কিনে দিলাম, তবু এইটা? আমার মানসম্মান নেই?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, quiet, hurt, soft",
+     "text": "হাসুক লোকে। আমি এই জুতাটাই পরব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "হাটভরা মানুষের সামনে বাবা মাথা নিচু করে দাঁড়িয়ে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "সেলিম বাবার জন্য নতুন জুতা কিনেছিল বেতনের টাকায়।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, proud, happy",
+     "text": "বাবা, দেখো! এবার ঈদে নতুন জুতা পরবে।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, gentle, refusing softly",
+     "text": "ভালো হয়েছে বাবা। তুলে রাখ, পরে পরব।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 2,
+     "style": "middle-aged woman, puzzled, soft",
+     "text": "বাবা কোনোদিন নতুন জুতা পরেন না কেন?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ছেঁড়া জুতাটা বাবা নিজে সেলাই করে পরেন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, frustrated",
+     "text": "সেলাই করতে করতে জুতাটার আর কিছু বাকি নেই!"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, calm, emotional",
+     "text": "তোর চোখে ছেঁড়া, আমার চোখে এটা সম্পদ।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow",
+     "text": "সেলিম সেদিনও বুঝতে পারেনি কেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "হাটে বন্ধুরা সেলিমকে দেখে হেসে উঠল।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, ashamed, angry whisper",
+     "text": "বাবা, বাড়ি চলো। আর এখানে থাকা যাবে না।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, hurt, tearful, quiet",
+     "text": "আমার জন্য তোর লজ্জা লাগে বাবা?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional, slow",
+     "text": "কথাটা সেলিমের বুকে গিয়ে বিঁধল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ফেরার পথে বাবা চুপচাপ হাঁটছিলেন।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, guilty, soft",
+     "text": "বাবা, রাগ করো না। আমি বুঝতে পারিনি।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, emotional, slow",
+     "text": "এই জুতাটা তোর মা কিনে দিয়েছিল।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, tearful",
+     "text": "মারা যাওয়ার আগের ঈদে। নিজের হাতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "nostalgic storytelling",
+     "text": "সেই ঈদে মা নিজে বাজারে গিয়ে জুতাটা বেছেছিলেন।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly father, remembering, emotional",
+     "text": "বলেছিল, এই জুতা পরে মসজিদে যেও।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly father, crying softly",
+     "text": "আমি তোমার পাশে পাশে হাঁটব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "মা নেই আজ তিন বছর। জুতাটা আছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, shocked, tearful",
+     "text": "বাবা... তুমি আগে বলোনি কেন?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, soft, emotional",
+     "text": "বললে তুই কাঁদতি। তাই বলিনি।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, tearful, loving",
+     "text": "এই জুতা পরে হাঁটলে মনে হয় সে পাশে হাঁটছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional, slow",
+     "text": "সেলিম রাস্তার মাঝখানেই বাবাকে জড়িয়ে ধরল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "middle-aged woman, emotional, soft",
+     "text": "বাবা, জুতাটা আমি যত্নে তুলে রাখি?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, gentle, firm",
+     "text": "না বউমা। বাক্সে রাখলে সে একা হয়ে যাবে।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, emotional",
+     "text": "পায়ে থাকলেই সে আমার সঙ্গে থাকে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 2,
+     "style": "young man, tearful, determined",
+     "text": "তাহলে আমিও তোমার পাশে হাঁটব বাবা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/22-tea-stall.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "পরের হাটের দিন সেলিম নিজে বাবাকে ডাকল।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, proud, emotional",
+     "text": "বাবা, চলো হাটে যাই। তোমার ছেঁড়া জুতাতেই।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, surprised, tearful",
+     "text": "লোকে হাসবে না বাবা?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, firm, loving",
+     "text": "হাসুক। আমার বাবা আমার গর্ব।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling, warm",
+     "text": "হাটে সেলিম বাবার হাত ধরে হাঁটল সবার সামনে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, proud, emotional",
+     "text": "এই জুতাটা আমার মায়ের শেষ উপহার।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "যারা হেসেছিল, তারা চুপ করে গেল।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 1,
+     "style": "elderly father, crying with pride",
+     "text": "আজ তোর মা থাকলে খুব খুশি হতো রে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly father, soft, emotional",
+     "text": "নতুন জুতাটা তুই পরিস বাবা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, tearful, smiling",
+     "text": "না বাবা। ওটা তোমার জন্যই থাকবে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, emotional",
+     "text": "যেদিন মন চাইবে, সেদিন পরবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "heartfelt, slow",
+     "text": "কিছু জিনিসের দাম টাকায় হয় না, স্মৃতিতে হয়।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning",
+     "text": "বাবা-মায়ের পুরোনো জিনিস আমরা ফেলে দিতে চাই।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার বাবার এমন কোনো জিনিস আছে?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "যেটা তিনি কিছুতেই ছাড়তে চান না?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing",
+     "text": "কমেন্টে লিখে যাবেন। বাবাকে আজ একবার জড়িয়ে ধরবেন।"
+    }
+   ]
+  }
+ ]
+}

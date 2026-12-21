@@ -1,0 +1,517 @@
+{
+ "title": "প্রবাসীর ঈদ",
+ "tag": "ঈদেও কাজের পোশাক",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "সেলিম": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "নাজমা": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "বাবা": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/19-office-room.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young expat worker, pleading, emotional",
+     "text": "স্যার, আজ ঈদ। একটা ঘণ্টা ছুটি হবে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, sad storytelling",
+     "text": "বস মাথা নাড়লেন। ঈদের দিনেও ডিউটি।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, broken, whispering",
+     "text": "বাড়িতে সবাই অপেক্ষা করছে স্যার..."
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional, slow",
+     "text": "প্রবাসীর ঈদ মানে কাজের পোশাকেই ঈদ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "দেশের বাড়িতে তখন ঈদের সকাল।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "middle-aged woman, cheerful, excited",
+     "text": "মা, দেখেন! সবার নতুন জামা হয়ে গেছে!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, emotional, missing son",
+     "text": "শুধু আমার সেলিমটাই নেই রে।"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 2,
+     "style": "elderly father, soft, sad",
+     "text": "ছেলেটা থাকলে উঠানটা ভরে যেত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/19-office-room.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "সেলিম সবার জন্য টাকা পাঠিয়েছিল আগেই।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, talking to himself, sad smile",
+     "text": "মায়ের শাড়ি, বাবার পাঞ্জাবি, নাজমার জামা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, soft, hiding pain",
+     "text": "আমার জন্য কিছু লাগবে না। ওরা খুশি থাকলেই হলো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "নিজের জন্য সে কিনেছিল শুধু একটা পুরোনো পাঞ্জাবি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "নাজমা",
+     "ci": 0,
+     "style": "middle-aged woman, calling, happy",
+     "text": "সেলিম, ভিডিও কল দিলাম! তাড়াতাড়ি ধরো!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, eager, emotional",
+     "text": "আমার বাবাটাকে একটু দেখি!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "suspenseful, gentle",
+     "text": "ওপাশে সেলিম তাড়াহুড়ো করে পাঞ্জাবিটা গায়ে চড়াল।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow",
+     "text": "কাজের পোশাকের ওপরেই। যাতে মা বুঝতে না পারেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, forcing a smile, cheerful act",
+     "text": "ঈদ মোবারক মা! কেমন আছো তোমরা?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, suspicious, emotional",
+     "text": "বাবা, তোর পাঞ্জাবির নিচে ওটা কী রে?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, nervous, lying softly",
+     "text": "কিছু না মা। এমনিই পরেছি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, tearful, knowing",
+     "text": "মায়ের চোখ ফাঁকি দেওয়া যায় না বাবা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, breaking down, crying",
+     "text": "মা, আজও ছুটি পাইনি। ডিউটি চলছে।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "middle-aged woman, crying",
+     "text": "ঈদের দিনও তোমাকে কাজ করতে হয়?"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 2,
+     "style": "elderly father, emotional, guilty",
+     "text": "আমাদের জন্যই তুই এত কষ্ট করিস বাবা।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, tearful, loving",
+     "text": "তোমাদের হাসিই আমার ঈদ বাবা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "বাড়িতে তখন সেমাই, পোলাও, মাংসের গন্ধ।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, emotional, soft",
+     "text": "সেলিমের প্লেটটা আলাদা করে রেখে দে।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "middle-aged woman, sad, gentle",
+     "text": "ও এলে একসাথে খাব মা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "খালি প্লেটটা টেবিলে পড়ে রইল সারাদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/19-office-room.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad storytelling",
+     "text": "প্রবাসের রুমে সেলিমের ঈদের খাবার ঠান্ডা ভাত।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, lonely, whispering",
+     "text": "মায়ের হাতের সেমাইটা খুব মনে পড়ছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle",
+     "text": "তখনই দরজায় টোকা। পাশের রুমের ভাইয়েরা এসেছে।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, surprised, emotional",
+     "text": "আপনারা? ঈদের দিনে আমার রুমে?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/19-office-room.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "সবাই মিলে এক বাটি সেমাই ভাগ করে খেল।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, tearful, smiling",
+     "text": "প্রবাসে আমরাই আমাদের পরিবার।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional, slow",
+     "text": "কেউ হাসল, কেউ লুকিয়ে চোখ মুছল।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft",
+     "text": "সবার বাড়িতেই কেউ না কেউ অপেক্ষা করছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, praying, emotional",
+     "text": "আল্লাহ, আমার ছেলেটাকে ভালো রেখো।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tearful prayer",
+     "text": "আগামী ঈদে ওকে বাড়ি ফিরিয়ে দিও।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 1,
+     "style": "young man, hopeful, emotional",
+     "text": "মা, কথা দিলাম। আগামী ঈদে বাড়িতেই থাকব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "প্রতিটা প্রবাসীই এই কথাটা বলে। প্রতি বছর।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "style": "elderly father, proud, emotional",
+     "text": "আমার ছেলে দূরে থাকে, তবু সংসারটা ওরই হাতে।"
+    },
+    {
+     "speaker": "নাজমা",
+     "ci": 1,
+     "style": "middle-aged woman, soft, missing husband",
+     "text": "টাকা পাঠায়, কিন্তু নিজের ঈদটা পাঠাতে পারে না।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, crying softly",
+     "text": "ওর পাঠানো শাড়িটা পরলাম, মনটা ভরল না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional, slow",
+     "text": "প্রবাসীর টাকায় বাড়ি হয়, ঈদ হয় না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning",
+     "text": "সবাই নতুন জামা পরল, সে পরল কাজের পোশাক।"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার বাড়িতেও কি কেউ প্রবাসে আছে?"
+    },
+    {
+     "speaker": "সেলিম",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আজ তাকে একটা ফোন করেছেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing",
+     "text": "কমেন্টে তার নামটা লিখে দোয়া করে যাবেন।"
+    }
+   ]
+  }
+ ]
+}
