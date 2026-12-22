@@ -10,8 +10,8 @@ work = root / "voice-parts"; work.mkdir(exist_ok=True)
 (root / "public").mkdir(exist_ok=True)
 
 SPEED = 1.10  # owner default speed
-CHAR_ID = {"03-ma": "shashuri", "02-nusrat": "nazma", "01-rafik": "selim"}
-SPEAKER_ID = {"শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator", "শারমিন": "nazma", "হারুন": "selim", "মা": "shashuri", "বাবা": "selim"}
+CHAR_ID = {"03-ma": "shashuri", "02-nusrat": "nazma", "01-rafik": "selim", "04-baba": "baba"}
+SPEAKER_ID = {"শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator", "শারমিন": "nazma", "হারুন": "selim", "মা": "shashuri", "বাবা": "baba", "ইমন": "selim", "জুঁই": "nazma", "দোকানদার": "baba", "আব্দুল জলিল": "baba"}
 
 def tts(text, voice, speed, out):
     body = json.dumps({"text": text, "reference_id": voice, "format": "mp3",

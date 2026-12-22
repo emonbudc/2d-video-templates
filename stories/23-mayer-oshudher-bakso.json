@@ -1,0 +1,604 @@
+{
+ "title": "মায়ের ওষুধের বাক্স",
+ "tag": "ওষুধ শেষ, মা বলেননি!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, panicked, pleading, weak",
+     "text": "বাক্সটা খুলিস না বাবা! ওতে কিছু নেই!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, shocked, angry with worry",
+     "text": "মা! ওষুধের পাতা সব খালি! কবে শেষ হয়েছে?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, guilty, whispering, tearful",
+     "text": "তিন দিন আগে... তোকে বলিনি বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, broken, shouting through tears",
+     "text": "তিন দিন ওষুধ ছাড়া? মা, তুমি আমাকে বললে না কেন?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tearful, soft, explaining",
+     "text": "তোর হাতে টাকা ছিল না বাবা, আমি জানতাম।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, emotional, loving",
+     "text": "বললে তুই ধার করে আনতি, ঋণে পড়তি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, crying, helpless",
+     "text": "ঋণ বড়, নাকি তুমি বড় মা? বলো তো!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "রাজিয়া সুলতানা চুপ করে রইলেন। চোখে পানি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জুঁই তখন রান্নাঘর থেকে ছুটে এলো শব্দ শুনে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, shocked, worried",
+     "text": "মা, আপনি ওষুধ খাননি তিন দিন? আমাকেও বলেননি!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, guilty, soft",
+     "text": "তোমরা দুজনেই কষ্টে আছো বউমা, বোঝা বাড়াতে চাইনি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, crying, emotional",
+     "text": "মা, আপনি বোঝা না। আপনি আমাদের মাথার ছাদ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ইমনের চাকরির বেতন আটকে ছিল দুই মাস ধরে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, ashamed, soft, explaining",
+     "text": "বেতন পাইনি বলে বাড়ির খরচই টানতে পারছিলাম না।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, quiet, emotional",
+     "text": "তোর মা সব বুঝে চুপ করে ছিল বাবা।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, tearful, proud and sad",
+     "text": "মায়েরা এমনই হয়। নিজে কষ্ট পায়, বলে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/21-pharmacy.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "urgent storytelling",
+     "text": "সেই রাতেই ইমন ছুটল বাজারের ফার্মেসিতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, pleading, desperate",
+     "text": "ভাই, মায়ের ওষুধটা দিন। টাকা কাল সকালে দিয়ে যাব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "দোকানদার ইমনের মুখের দিকে তাকিয়ে ওষুধটা এগিয়ে দিলেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, grateful, tearful",
+     "text": "ধন্যবাদ ভাই। এই উপকার আমি ভুলব না কোনোদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, weak, surprised, emotional",
+     "text": "ওষুধ আনলি বাবা? টাকা পেলি কোথায় এত রাতে?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, soft, firm, loving",
+     "text": "সেটা তোমার চিন্তা না মা। আগে ওষুধটা খাও।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "style": "middle-aged woman, gentle, caring",
+     "text": "মা, পানি এনেছি। ধীরে ধীরে খান, তাড়া নেই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, emotional storytelling",
+     "text": "মা ওষুধ খেয়ে ছেলের হাতটা ধরে রইলেন অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tearful, confessing softly",
+     "text": "জানিস বাবা, ছোটবেলায় তুই অসুস্থ হলে আমি না খেয়ে থাকতাম।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, emotional, remembering",
+     "text": "তোর ওষুধের টাকা জোগাড় করতে নিজের শাড়ি বেচেছিলাম।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, crying, broken",
+     "text": "মা, সেই কথা তুমি আজ বলছ? এত বছর পর?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt storytelling",
+     "text": "ঘরটা নীরব হয়ে গেল। শুধু মায়ের নিঃশ্বাসের শব্দ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন সকালে ইমন বাবার কাছে গিয়ে বসল উঠানে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, emotional",
+     "text": "বাবা, মায়ের ওষুধ আর কোনোদিন শেষ হতে দেব না।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, wise, gentle, firm",
+     "text": "কথা দিলে রাখতে হয় বাবা। মায়ের দোয়াই তোর সম্পদ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, firm, tearful",
+     "text": "নিজে কম খাব, তবু মায়ের ওষুধ আগে আসবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, practical, loving, planning",
+     "text": "আমি একটা খাতা বানিয়েছি। ওষুধ শেষ হওয়ার আগেই লিখে রাখব।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, soft, emotional",
+     "text": "প্রতি মাসের এক তারিখে আগে মায়ের ওষুধ, তারপর বাজার।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling through tears",
+     "text": "বউমা, তুমি আমার মেয়ের মতোই খেয়াল রাখো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "জুঁই মায়ের পাশে বসে হাতটা ধরে হাসল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "সেই মাসে ইমন অতিরিক্ত কাজ নিল সন্ধ্যার পরেও।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tired, talking to himself, determined",
+     "text": "কষ্ট হোক, মায়ের ওষুধের টাকা আলাদা করে রাখতেই হবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "প্রথম বেতন পেয়েই সে সোজা ফার্মেসিতে গেল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, relieved",
+     "text": "ভাই, আগের ধারটা নিন। আর মায়ের এক মাসের ওষুধ দিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, surprised, emotional, happy",
+     "text": "এত ওষুধ একসাথে? বাবা, টাকা নষ্ট করলি কেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, smiling, tearful, loving",
+     "text": "টাকা নষ্ট না মা। এটা আমার শান্তি কেনা।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, proud, emotional, soft",
+     "text": "আমার ছেলে বড় হয়েছে। সত্যিই বড় হয়েছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional storytelling",
+     "text": "বাক্সটা ভরে উঠল ওষুধে, আর ঘরটা ভরে উঠল শান্তিতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "রাতে ছাদে বসে ইমন আকাশের দিকে তাকিয়ে রইল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, emotional, whispering",
+     "text": "মা তিন দিন ওষুধ ছাড়া ছিল, আমি জানতামই না।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, comforting",
+     "text": "এখন থেকে আমরা দুজনেই খেয়াল রাখব, কথা দিলাম।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, grateful",
+     "text": "মা থাকতে মায়ের কদর বুঝতে হয় জুঁই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, praying, emotional, soft",
+     "text": "আল্লাহ, আমার ছেলেটাকে ভালো রেখো, সুস্থ রেখো।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tearful prayer",
+     "text": "ওর কষ্ট যেন কমে যায়, ও যেন শান্তি পায়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt storytelling",
+     "text": "দরজার আড়ালে দাঁড়িয়ে ইমন মায়ের দোয়া শুনছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, whispering, crying softly",
+     "text": "মা, তোমার দোয়াই আমার সবচেয়ে বড় সম্পদ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "ওষুধ শেষ হয়ে গিয়েছিল তিন দিন আগে, মা বলেননি টাকা বাঁচাতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার মাও কি এমন করে কষ্ট লুকিয়ে রাখেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking audience",
+     "text": "আজ বাড়ি গিয়ে মায়ের ওষুধের বাক্সটা একবার দেখবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, মায়ের জন্য আজ কী করবেন।"
+    }
+   ]
+  }
+ ]
+}

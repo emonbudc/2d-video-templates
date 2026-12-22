@@ -1,0 +1,609 @@
+{
+ "title": "দোকানদারের সততা",
+ "tag": "বেশি টাকা ফেরত দিতে দৌড়!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "দোকানদার": {
+   "style": "elderly Bangladeshi shopkeeper, aged deep voice, honest and kind",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly shopkeeper shouting, out of breath, urgent",
+     "text": "এই ছেলে! থামো! তুমি নয়শ টাকা বেশি দিয়ে গেছ!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, startled, confused",
+     "text": "কী বললেন চাচা? আমি তো একশ টাকার নোট দিলাম!"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly man, panting, holding money out",
+     "text": "না বাবা, হাজার টাকার নোট দিয়েছ। এই নাও, নয়শ ফেরত।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "বুড়ো মানুষটা হাঁটু ব্যথা নিয়েও দৌড়ে এসেছেন রাস্তার মোড় পর্যন্ত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, stunned, soft",
+     "text": "চাচা, আপনি না বললে আমি তো জানতামই না।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, calm, firm, kind",
+     "text": "তুমি না জানলেও আল্লাহ জানেন বাবা।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, gentle, wise",
+     "text": "পরের টাকা ঘরে ঢুকলে রিজিকে বরকত থাকে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ইমন টাকাটা হাতে নিয়ে চুপ করে দাঁড়িয়ে রইল অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "দোকানটা ছোট। বালুয়া বাজারের এক কোণে, টিনের চালা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, curious, respectful",
+     "text": "চাচা, আপনার দোকানে তো তেমন বিক্রি হয় না, তাই না?"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, smiling sadly",
+     "text": "হয় বাবা, অল্প হয়। তাতেই সংসার চলে যায়।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, content, soft",
+     "text": "কম হলেও হালাল হলে মনটা শান্ত থাকে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "সেদিন ইমন এসেছিল মায়ের ওষুধ কেনার পথে চাল কিনতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, explaining",
+     "text": "এই টাকাটা মায়ের ওষুধের জন্য রেখেছিলাম চাচা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, grateful",
+     "text": "আপনি ফেরত না দিলে আজ ওষুধ কেনা হতো না।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, emotional, blessing",
+     "text": "মায়ের ওষুধের টাকা আল্লাহই পৌঁছে দিলেন বাবা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পাশের দোকানদার হেসে উঠল কথাটা শুনে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, puzzled",
+     "text": "চাচা, লোকে হাসছে কেন? আপনি তো ভালো কাজ করলেন।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, calm, smiling",
+     "text": "হাসুক বাবা। সততার দাম সবাই বোঝে না।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, wise, slow",
+     "text": "আজ হাসছে, কাল বিপদে পড়লে এই দোকানেই আসবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "বাড়ি ফিরে ইমন মাকে সব খুলে বলল।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, emotional, proud",
+     "text": "বাবা, ওই মানুষটাকে একদিন বাড়িতে ডাকিস।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, gentle",
+     "text": "এমন মানুষের দোয়া পাওয়া ভাগ্যের ব্যাপার।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, curious",
+     "text": "কিন্তু দোকানটা এত ছোট কেন, জানো কিছু?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "পরদিন ইমন আবার গেল সেই দোকানে, খোঁজ নিতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, respectful, asking",
+     "text": "চাচা, এত বছর ধরে এই ছোট দোকানটাই চালাচ্ছেন?"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, nostalgic, emotional",
+     "text": "ত্রিশ বছর বাবা। এই দোকানেই ছেলেমেয়ে মানুষ করেছি।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, tearful, proud",
+     "text": "কেউ বলতে পারবে না, কারো এক টাকা মেরেছি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly man, remembering, sad smile",
+     "text": "একবার এক বিধবা মহিলা বেশি টাকা দিয়ে গিয়েছিলেন।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly man, emotional",
+     "text": "তিন গ্রাম হেঁটে গিয়ে ফেরত দিয়ে এসেছিলাম।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, amazed, soft",
+     "text": "তিন গ্রাম হেঁটে? শুধু টাকা ফেরত দিতে?"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly man, firm, gentle",
+     "text": "ওটা তার হক ছিল বাবা। হক ফেরত দিতেই হয়।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জুমার দিন দোকানদার চাচা সবার আগে মসজিদে যান।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly man, praying, soft, emotional",
+     "text": "আল্লাহ, হালাল রিজিক দিও, আর কারো হক যেন না খাই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "নামাজ শেষে তিনি বসে থাকেন অনেকক্ষণ, চুপচাপ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, whispering, moved",
+     "text": "এই মানুষটার মুখে এত শান্তি কোথা থেকে আসে?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "কিছুদিন পর বাজারে খবর ছড়াল, চাচা অসুস্থ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, worried, urgent",
+     "text": "চাচা দোকান খোলেননি তিন দিন! কী হলো তাঁর?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, concerned, soft",
+     "text": "শুনলাম জ্বর। বাড়িতে একা থাকেন, ছেলে ঢাকায়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, emotional",
+     "text": "চলো, আজই তাঁর বাড়ি যাই। খোঁজ নেওয়া দরকার।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly man, weak, surprised, emotional",
+     "text": "তোমরা এসেছ বাবা? আমার খোঁজ নিতে?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, kind, emotional",
+     "text": "ভাই, আপনার সততায় আমার ছেলের মায়ের ওষুধ বেঁচেছে।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 0,
+     "style": "elderly man, tearful, humble",
+     "text": "আমি তো শুধু আমার দায়িত্বটাই করেছি বোন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional storytelling",
+     "text": "সেদিন উঠানভরা মানুষ জড়ো হলো চাচাকে দেখতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling, warm",
+     "text": "যারা একদিন হেসেছিল, তারাই এলো ফলমূল নিয়ে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, proud",
+     "text": "চাচা, দেখলেন? আপনার সততাই আজ সবাইকে টেনে এনেছে।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, crying softly, grateful",
+     "text": "আল্লাহর কাছে শুকরিয়া বাবা। আর কিছু চাই না।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, praying, emotional",
+     "text": "আল্লাহ আপনাকে সুস্থ রাখুন ভাই, অনেক দিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সুস্থ হয়ে চাচা আবার দোকান খুললেন আগের মতোই।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, smiling, respectful",
+     "text": "চাচা, এখন থেকে আমার বাজার আপনার দোকান থেকেই হবে।"
+    },
+    {
+     "speaker": "দোকানদার",
+     "ci": 1,
+     "style": "elderly man, laughing softly, kind",
+     "text": "আসো বাবা। তবে বেশি টাকা দিলে আবার দৌড়াতে হবে!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, heartfelt",
+     "text": "দুজনেই হেসে উঠল। ছোট দোকানটায় সেদিন ভিড় ছিল বেশি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "নয়শ টাকা। কেউ জানত না। তবু তিনি দৌড়ে ফেরত দিলেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি হলে কী করতেন? ফেরত দিতেন, নাকি রেখে দিতেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "সত্যি করে কমেন্টে লিখুন তো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "আপনার এলাকায় এমন সৎ মানুষ আছেন? তাঁর কথা লিখে যাবেন।"
+    }
+   ]
+  }
+ ]
+}

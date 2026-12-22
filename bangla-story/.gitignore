@@ -1,4 +1,5 @@
 node_modules/
-public/
+public/*
+!public/logo.png
 voice-parts/
 out.mp4

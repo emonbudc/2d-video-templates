@@ -72,6 +72,7 @@ export const Overlay: React.FC = () => {
           {PAGE_NAME !== '' && (
             <div style={{ position: 'absolute', left: '50%', top: 120, transform: 'translateX(-50%)', padding: '6px 26px', fontFamily: 'NSB', fontWeight: 800, fontSize: 20, color: '#fff', whiteSpace: 'nowrap' }}>— {PAGE_NAME} —</div>
           )}
+          <img src={staticFile('logo.png')} alt="" style={{ position: 'absolute', right: 18, top: 18, width: 72, height: 72, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 2px 10px rgba(0,0,0,0.45)' }} />
           {tag && (
             <div style={{ position: 'absolute', left: '50%', top: 168, transform: `translateX(-50%) scale(${0.85 + 0.15 * Math.min(1, tsp)})`, opacity: Math.min(1, tsp), padding: '7px 24px 8px', borderRadius: 30, background: '#F6EFE8', border: `3px solid ${C.red}`, boxShadow: '0 4px 12px #0003', fontFamily: 'Hind', fontWeight: 700, fontSize: 27, lineHeight: 1.25, color: C.ink, whiteSpace: 'nowrap' }}>
               <i style={{ display: 'inline-block', width: 13, height: 13, borderRadius: '50%', background: C.red, marginRight: 11, verticalAlign: 'middle' }} />{tag.tag}

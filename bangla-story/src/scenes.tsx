@@ -97,6 +97,11 @@ const makeScene = (plan: ScenePlan): React.FC<SP> => ({ t0, dur }) => {
         if (id === 'selim')
           return <Person key={id} x={x} y={434 + bob} s={0.82} pose="stand" flip={flip} {...SELIM}
             blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        if (id === 'baba')
+          return <Person key={id} x={x} y={434 + bob} s={0.82} pose="stand" flip={flip}
+            skin="#96603a" ear="#7d4f2e" shirt="#e8e2d4" pants="#5c4a38" hair="#cfcfcf"
+            long lungi="#8a7a68" glasses mustache="#cfcfcf"
+            blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
         if (id === 'shashuri')
           return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#e8e2d4" blouse="#8a7a68"
             hair="#cfcfcf" skin="#96603a" glasses blink={blinkAt(f + i * 31)} mouth={speaking(id)} bob={bob} />;
