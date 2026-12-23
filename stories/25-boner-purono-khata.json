@@ -1,0 +1,609 @@
+{
+ "title": "বোনের পুরোনো খাতা",
+ "tag": "শেষ পাতায় ভাইয়ের নাম!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "বোন": {
+   "style": "young Bangladeshi sister, emotional, tearful and loving",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.02
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/34-bon.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বোন",
+     "ci": 0,
+     "style": "young sister, pleading, tearful, on phone",
+     "text": "ভাই, খাতাটা ফেলে দিস না! ওতে আমার সব কথা আছে!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, startled, confused",
+     "text": "কোন খাতা আপা? তুই কাঁদছিস কেন?"
+    },
+    {
+     "speaker": "বোন",
+     "ci": 0,
+     "style": "young sister, crying softly",
+     "text": "আমার পুরোনো খাতাটা। আলমারির নিচের তাকে আছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "বিয়ের এক বছর পর বোনের ফোনে ইমন চমকে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "রাতে ইমন খাতাটা বের করল ধুলো ঝেড়ে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, curious, soft",
+     "text": "এত পুরোনো খাতা! আপা এটা এত যত্নে রেখেছিলেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, slow",
+     "text": "প্রথম পাতায় লেখা, আমার ভাইয়ের জন্য।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ইমনের হাত কাঁপছিল পাতা উল্টাতে গিয়ে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/05-classroom.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "খাতার পাতায় পাতায় ছিল বোনের স্কুলজীবনের হিসাব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reading, stunned",
+     "text": "আজ টিফিনের টাকা বাঁচালাম, ভাইয়ের খাতা কিনব।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, tearful, soft",
+     "text": "আপা নিজে না খেয়ে তোমার জন্য জমাতেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, crying, broken",
+     "text": "আমি তো কিছুই জানতাম না জুঁই!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, emotional, remembering",
+     "text": "তোর বোনটা ছোটবেলা থেকেই এমন ছিল বাবা।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tearful, proud",
+     "text": "নিজের ঈদের জামার টাকায় তোর জুতা কিনেছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, shocked, tearful",
+     "text": "মা, তুমি আমাকে কোনোদিন বলোনি কেন?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, soft, wise",
+     "text": "ও মানা করেছিল বাবা। বললে তুই কষ্ট পাবি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জুঁই তখন খাতার মাঝের পাতাগুলো পড়ছিল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, emotional, reading",
+     "text": "ভাই পরীক্ষায় পাস করলে আমি সবচেয়ে খুশি হব।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, crying softly",
+     "text": "আপা তোমার সাফল্যেই নিজের সুখ খুঁজেছেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, broken, whispering",
+     "text": "আর আমি ওর বিয়েতেও ঠিকমতো খরচ করতে পারিনি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "chars": [
+    [
+     "characters/34-bon.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "বোনের বিয়ের দিনটা ইমনের চোখে ভেসে উঠল।"
+    },
+    {
+     "speaker": "বোন",
+     "ci": 0,
+     "style": "young sister, tearful, smiling",
+     "text": "ভাই, তুই কাঁদিস না। আমি ভালো থাকব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, crying, helpless",
+     "text": "আপা, তোকে ভালো করে বিদায়ও দিতে পারলাম না।"
+    },
+    {
+     "speaker": "বোন",
+     "ci": 0,
+     "style": "young sister, loving, firm",
+     "text": "তুই বড় হ, সেটাই আমার সবচেয়ে বড় উপহার।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "রাত গভীর হলো, খাতার শেষ পাতা বাকি রইল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, trembling, slow",
+     "text": "শেষ পাতাটা খুলতে ভয় লাগছে জুঁই।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, gentle, encouraging",
+     "text": "খোলো। আপা চেয়েছেন তুমি এটা পড়ো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "ইমন ধীরে ধীরে শেষ পাতাটা উল্টাল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reading, crying hard",
+     "text": "আমার ভাই ইমন একদিন অনেক বড় হবে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sobbing, reading",
+     "text": "সেদিন আমি দূর থেকে দেখে হাসব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "শেষ পাতায় শুধু ভাইয়ের নাম, আর এক ফোঁটা শুকনো পানি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, crying, soft",
+     "text": "আপা কাঁদতে কাঁদতে লিখেছিলেন এই লাইনটা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পরদিন সকালে ইমন বাবার কাছে গিয়ে বসল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, emotional",
+     "text": "বাবা, আপার জন্য কিছু করতে চাই আমি।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, wise, gentle",
+     "text": "বোনের হক আদায় করা ভাইয়ের দায়িত্ব বাবা।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, tearful, proud",
+     "text": "ও তোকে মানুষ করেছে, এবার তোর পালা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "সেই সপ্তাহেই ইমন অতিরিক্ত কাজ নিল বাজারে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tired, determined, to himself",
+     "text": "আপার জন্য একটা শাড়ি আর কিছু টাকা জমাতেই হবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "প্রতিদিনের জমানো টাকা সে খাতার ভেতরে রাখত।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, loving, soft",
+     "text": "আমিও আমার জমানো টাকাটা দিলাম, আপার জন্য।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "এক মাস পর ইমন রওনা দিল বোনের শ্বশুরবাড়ি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, nervous, emotional",
+     "text": "আপা জানেই না আমি আসছি। সারপ্রাইজ দেব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ব্যাগে ছিল শাড়ি, মিষ্টি, আর সেই পুরোনো খাতাটা।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, smiling, soft",
+     "text": "খাতাটা ফেরত দেবে আপাকে, নিজের হাতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/34-bon.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বোন",
+     "ci": 0,
+     "style": "young sister, shocked, joyful, crying",
+     "text": "ভাই! তুই এসেছিস? আমাকে বলিসনি কেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, crying, hugging",
+     "text": "আপা, তোর খাতাটা পড়েছি আমি। সব পড়েছি।"
+    },
+    {
+     "speaker": "বোন",
+     "ci": 0,
+     "style": "young sister, tearful, embarrassed",
+     "text": "ওসব পুরোনো কথা ভাই, ভুলে যা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, firm, emotional",
+     "text": "ভুলব না আপা। কোনোদিন ভুলব না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/34-bon.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, giving",
+     "text": "এই শাড়িটা তোর। আর এই খামটা রাখ।"
+    },
+    {
+     "speaker": "বোন",
+     "ci": 1,
+     "style": "young sister, crying, protesting",
+     "text": "ভাই, তোর নিজের সংসার আছে, এসব কেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, firm, loving",
+     "text": "তুই না খেয়ে আমাকে খাইয়েছিস আপা। এবার আমার পালা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "বোন খাতাটা বুকে জড়িয়ে কাঁদল অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "বিয়ের পর বোনের খাতা খুলে ভাই দেখল শেষ পাতায় নিজের নাম।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার বোনও কি এমন করে আপনার জন্য ত্যাগ করেছেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আজই বোনকে একটা ফোন করে ধন্যবাদ বলবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, আপনার বোনের কথা।"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "title": "এতিমের হাসি",
+ "tag": "ছেলের কেক এতিমখানায় কেন?",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, shocked, protesting",
+     "text": "ছেলের জন্মদিনের কেকটা এতিমখানায় নিয়ে যাচ্ছ কেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, calm, firm, emotional",
+     "text": "আজ কেকটা ওখানেই কাটা হবে জুঁই।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, confused, hurt",
+     "text": "আর আমাদের ছেলে? ওর জন্মদিনটা কী হবে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "জুঁই বুঝতে পারছিল না, ইমন হঠাৎ এমন সিদ্ধান্ত নিল কেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, gentle, asking",
+     "text": "বাবা, ছেলেটা সকাল থেকে কেকের আশায় বসে আছে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, explaining softly",
+     "text": "মা, ছেলেও যাবে আমাদের সঙ্গে। ও নিজে কেক কাটবে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, sincere",
+     "text": "কিন্তু কেকটা ভাগ হবে ওই বাচ্চাগুলোর সঙ্গে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, moved, soft",
+     "text": "তুই কার কথা বলছিস বাবা? কোন বাচ্চা?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "গত সপ্তাহে বাজারের রাস্তায় ইমন একটা ছেলেকে দেখেছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, remembering, sad",
+     "text": "ছেলেটা দোকানের কাচে মুখ লাগিয়ে কেক দেখছিল মা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional",
+     "text": "জিজ্ঞেস করলাম, জন্মদিন কবে? ও বলল, জানি না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "এতিম ছেলেটা নিজের জন্মদিনের তারিখটাই জানে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, softening, tearful",
+     "text": "তুমি আমাকে আগে বলোনি কেন এই কথা?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, gentle, emotional",
+     "text": "বললে তুমি কাঁদতে। আমি চেয়েছিলাম সবাই মিলে যাই।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, determined, loving",
+     "text": "তাহলে আরেকটা কেকও নেব। একটা কেকে হবে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "জুঁইয়ের চোখের পানি তখন হাসিতে বদলে গেছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/26-school-building.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বিকেলে সবাই পৌঁছল গ্রামের এতিমখানার উঠানে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, nervous, soft",
+     "text": "আসসালামু আলাইকুম। আজ আমার ছেলের জন্মদিন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, humble",
+     "text": "কেকটা এখানকার বাচ্চাদের সঙ্গে কাটতে এসেছি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "উঠানভরা বাচ্চা চুপ করে তাকিয়ে রইল কেকটার দিকে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, emotional, calling softly",
+     "text": "আয় বাবারা, সবাই কাছে আয়। ভয় পাস না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "একটা ছোট ছেলে ধীরে ধীরে এগিয়ে এলো সবার আগে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, gentle",
+     "text": "তুমিই তো সেই ছেলে! বাজারে কেক দেখছিলে!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ছেলেটা মাথা নিচু করে হাসল। সেই হাসিটাই ছিল আসল উপহার।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, emotional, soft",
+     "text": "আজ থেকে এই দিনটা তোমারও জন্মদিন, কেমন?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "দুই ছেলে একসঙ্গে কেক কাটল, সবাই হাততালি দিল।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, praying, tearful",
+     "text": "আল্লাহ, এই বাচ্চাগুলোকে তুমি নিজে আগলে রেখো।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, emotional, proud",
+     "text": "এতিমের মাথায় হাত রাখলে আল্লাহ খুশি হন বাবা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "সন্ধ্যায় মসজিদে আব্দুল জলিল ছেলেকে ডেকে বসালেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, gentle",
+     "text": "জানিস, এতিমের হাসি কেনার টাকা লাগে না।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, emotional, firm",
+     "text": "লাগে শুধু একটু মন, আর একটু সময়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, grateful",
+     "text": "বাবা, আজ ছেলের জন্মদিনটা সার্থক হলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বাড়ি ফিরে জুঁই ছেলের নতুন জামাটা হাতে নিল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, soft, reflective",
+     "text": "আজ ছেলে একটা জামা কম পেল, কিন্তু মনটা বড় হলো।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, smiling, emotional",
+     "text": "ও নিজে বলেছে, আগামী বছরও ওখানেই যাবে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, proud, tearful",
+     "text": "এই শিক্ষাটাই তো আসল সম্পদ বাবা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন বাজারে দোকানদার ইমনকে ডেকে থামালেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, surprised",
+     "text": "চাচা, কিছু বলবেন? কালকের কেকের টাকা বাকি আছে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "দোকানদার হেসে মাথা নাড়লেন, টাকা নিতে চাইলেন না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, amazed, emotional",
+     "text": "না চাচা, টাকা আপনাকে নিতেই হবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "খবরটা তখন পুরো বাজারে ছড়িয়ে গেছে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, soft",
+     "text": "শুনলে? আরও দুই পরিবার এতিমখানায় যাচ্ছে কাল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, humble",
+     "text": "ভালো কাজ এমনই জুঁই, একজন শুরু করলেই ছড়ায়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "ছোট্ট একটা কেক পুরো গ্রামকে নাড়িয়ে দিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/26-school-building.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "এক মাস পর ইমন আবার গেল এতিমখানায় খোঁজ নিতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, gentle, asking",
+     "text": "তোমরা ভালো আছো তো? পড়াশোনা কেমন চলছে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "সেই ছেলেটা দৌড়ে এসে ইমনের হাত ধরল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, crying softly",
+     "text": "তুমি আমাকে ভুলে যাওনি দেখছি!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, praying, emotional",
+     "text": "আল্লাহ, যার বাবা-মা নেই, তুমিই তার অভিভাবক।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, whispering, tearful",
+     "text": "মা, ওই ছেলেটার হাসি আমি ভুলতে পারি না।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, soft",
+     "text": "ওই হাসিটাই তোর সদকা বাবা, কবুল হোক।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "রাতের নীরবতায় মায়ের দোয়া ভেসে রইল ঘরজুড়ে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "নিজের ছেলের জন্মদিনের কেক এতিমখানায় নিয়ে গেল বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি হলে কী করতেন? কেকটা বাড়িতেই কাটতেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আপনার এলাকার এতিম বাচ্চাদের খোঁজ রাখেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, শেষ কবে কোনো এতিমকে হাসিয়েছেন।"
+    }
+   ]
+  }
+ ]
+}
