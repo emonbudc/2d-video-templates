@@ -4,35 +4,35 @@
  "episode": "2D গল্প — মনের গল্পঘর",
  "fps": 12,
  "voices": {
-  "আব্দুল জলিল": {
-   "style": "elderly Bangladeshi father, aged deep voice, emotional",
-   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
-   "fish_speed": 0.92
-  },
   "বৃদ্ধ": {
    "style": "very elderly Bangladeshi man, weak trembling voice, humble",
    "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
    "fish_speed": 0.88
   },
-  "ইমন": {
-   "style": "young Bangladeshi man, emotional, voice often trembling",
-   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
-   "fish_speed": 1.0
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
   },
   "বর্ণনাকারী": {
    "style": "soft emotional storytelling, slow and heartfelt",
    "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
    "fish_speed": 0.95
   },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
   "জুঁই": {
    "style": "middle-aged Bangladeshi woman, gentle and emotional",
    "fish_voice": "c921881a034144b98a7a1d2719ca8961",
    "fish_speed": 1.0
-  },
-  "মা": {
-   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
-   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
-   "fish_speed": 0.92
   }
  },
  "scenes": [
@@ -40,7 +40,7 @@
    "bg": "backgrounds/08-mosque.svg",
    "chars": [
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      520,
      340
     ],
@@ -86,7 +86,7 @@
      340
     ],
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      770,
      340
     ]
@@ -127,7 +127,7 @@
      340
     ],
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      770,
      340
     ]
@@ -163,7 +163,7 @@
    "bg": "backgrounds/14-grocery-shop.svg",
    "chars": [
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      520,
      340
     ],
@@ -214,7 +214,7 @@
      340
     ],
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      640,
      340
     ]
@@ -255,7 +255,7 @@
      340
     ],
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      770,
      340
     ]
@@ -327,7 +327,7 @@
    "bg": "backgrounds/12-bedroom-night.svg",
    "chars": [
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      520,
      340
     ],
@@ -460,7 +460,7 @@
      340
     ],
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      640,
      340
     ]
@@ -496,7 +496,7 @@
    "bg": "backgrounds/29-winter-morning.svg",
    "chars": [
     [
-     "characters/33-dada.svg",
+     "characters/04-baba.svg",
      520,
      340
     ],
