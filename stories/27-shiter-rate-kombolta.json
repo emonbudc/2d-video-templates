@@ -1,0 +1,614 @@
+{
+ "title": "শীতের রাতে কম্বলটা",
+ "tag": "মা সারারাত কাঁপলেন, ছেলে জানল না!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, shivering but hiding it, firm",
+     "text": "কম্বলটা তোর গায়ে দে বাবা, আমার শীত লাগে না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, feverish, weak",
+     "text": "মা, তুমি কাঁপছ তো! আমি দেখতে পাচ্ছি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, loving, insisting",
+     "text": "জ্বরে তুই কাঁপছিস বাবা, কম্বলটা তোরই লাগবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "বাড়িতে কম্বল ছিল একটাই, মানুষ ছিল দুজন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "সেই রাতে ইমন ঘুমাল কম্বল গায়ে, মা জাগলেন কাঁপতে কাঁপতে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, whispering, praying",
+     "text": "আল্লাহ, আমার ছেলেটাকে সুস্থ করে দাও।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, shivering, soft",
+     "text": "আমার শীতটা তুমি নিয়ে নাও, ওকে দিও না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মা নিজের শাড়ির আঁচল জড়িয়ে বসে রইলেন সারারাত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, shocked, angry-tearful",
+     "text": "মা সারারাত কাঁপছিলেন, তুমি জানো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stunned, guilty",
+     "text": "কী বলছ জুঁই! মা তো বলল শীত লাগে না!"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, crying, firm",
+     "text": "মায়েরা এমনই বলে। সকালে মায়ের গা পুড়ছে জ্বরে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "ইমনের বুকের ভেতরটা হু হু করে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, crying, kneeling",
+     "text": "মা, কেন এমন করলে? আমি কি এতই ছোট?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, weak, smiling",
+     "text": "তুই সুস্থ থাকলেই আমার শীত কেটে যায় বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, broken, sobbing",
+     "text": "তোমার জ্বর উঠেছে মা, আমার জন্য!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, gentle, wise",
+     "text": "মায়ের কষ্টে হিসাব থাকে না বাবা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জুঁই গরম পানি আর ওষুধ নিয়ে ছুটে এলো।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, tearful, caring",
+     "text": "মা, এই ওষুধটা খান। আজ থেকে আপনি আমাদের ঘরে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, protesting softly",
+     "text": "আমি ঠিক আছি মা, তোমরা ব্যস্ত হয়ো না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, firm, emotional",
+     "text": "না মা, আজ থেকে আমার কথা শুনবে তুমি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "সুস্থ হয়েই ইমন ছুটল বাজারের দিকে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, to himself",
+     "text": "আজ মায়ের জন্য সবচেয়ে মোটা কম্বলটা কিনব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পকেটে টাকা কম ছিল, তবু সে থামল না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, firm",
+     "text": "নিজের জামাটা পরে কিনলেও চলবে, কম্বল আজই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, pleading, honest",
+     "text": "চাচা, কম্বলটা বাকিতে দেন, মাস শেষে শোধ দেব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "দোকানদার ইমনের মুখের দিকে তাকিয়ে রইলেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, sincere",
+     "text": "মা সারারাত কেঁপেছেন আমার জন্য চাচা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "দোকানদার সেরা কম্বলটাই তুলে দিলেন ইমনের হাতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বিকেলে ইমন কম্বলটা নিয়ে বাড়ি ফিরল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, smiling, tearful",
+     "text": "মা দেখুন, আপনার ছেলে কী এনেছে!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, shocked, emotional",
+     "text": "এত দামি কম্বল! টাকা পেলি কোথায় বাবা?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, smiling, crying",
+     "text": "টাকার হিসাব পরে মা, আগে গায়ে দাও।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, crying, holding blanket",
+     "text": "আমার জন্য এত খরচ করলি বাবা?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, kneeling, sobbing",
+     "text": "তুমি সারারাত কেঁপেছ মা, এটা তার কাছে কিছুই না।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, emotional, proud",
+     "text": "ছেলে বড় হয়েছে রাজিয়া, সত্যিই বড় হয়েছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "মা কম্বলটা বুকে জড়িয়ে কাঁদলেন অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সেই রাতে মা ঘুমালেন গরম কম্বলের নিচে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, sleepy, grateful",
+     "text": "কতদিন পর এত আরামে ঘুমাচ্ছি বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, whispering, tearful",
+     "text": "ঘুমাও মা, আমি পাশেই আছি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "ইমন মায়ের কপালে হাত রেখে বসে রইল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন সকালে খবরটা ছড়িয়ে গেল পাড়ায়।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, soft",
+     "text": "পাশের বাড়ির ছেলেটাও মায়ের জন্য কম্বল কিনেছে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, humble",
+     "text": "মায়েরা কাঁপে চুপচাপ, আমাদেরই দেখতে হয় জুঁই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "একটা কম্বল পুরো পাড়াকে মনে করিয়ে দিল মায়ের কথা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, cheerful, stronger",
+     "text": "আজ আমি নিজে রান্না করব, শরীরটা ভালো লাগছে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, laughing, loving",
+     "text": "না মা, আপনি বসুন। আজ আমরা রাঁধব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, smiling, emotional",
+     "text": "মা হাসলেই বাড়িটা গরম হয়ে যায়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "শীতের সকালেও বাড়িটা ছিল উষ্ণতায় ভরা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, whispering",
+     "text": "মা বলেছিল শীত লাগে না, আমি বিশ্বাস করেছিলাম।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, wise",
+     "text": "মায়ের মিথ্যাগুলোই সবচেয়ে বড় সত্যি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, praying, emotional",
+     "text": "আল্লাহ, সব মাকে তুমি উষ্ণতায় রেখো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "রাতের নীরবতায় মায়ের দোয়া ভেসে রইল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "একটাই কম্বল, মা নিজে কাঁপলেন সারারাত ছেলেকে ঢেকে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার মাও কি এমন করে কষ্ট লুকিয়ে রাখেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "এই শীতে মায়ের গায়ে কম্বল আছে তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, আজই মায়ের খোঁজ নেবেন তো?"
+    }
+   ]
+  }
+ ]
+}

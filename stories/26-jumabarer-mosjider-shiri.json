@@ -1,0 +1,619 @@
+{
+ "title": "জুমাবারে মসজিদের সিঁড়িতে",
+ "tag": "সবাই এড়িয়ে গেল, একজন থামল!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "বৃদ্ধ": {
+   "style": "very elderly Bangladeshi man, weak trembling voice, humble",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.88
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/33-dada.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 0,
+     "style": "very elderly man, weak, pleading softly",
+     "text": "বাবা, একটু পানি দিবা? সকাল থেকে কিছু খাইনি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, startled, stopping",
+     "text": "চাচা! আপনি এখানে বসে আছেন কখন থেকে?"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 0,
+     "style": "elderly man, trembling, ashamed",
+     "text": "জুমা শেষ হলো অনেকক্ষণ। সবাই চলে গেল বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "মসজিদের সিঁড়িতে বসা বৃদ্ধকে সবাই এড়িয়ে গিয়েছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/33-dada.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, concerned, kneeling down",
+     "text": "আপনার বাড়ি কোথায় চাচা? কেউ আসেনি নিতে?"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 1,
+     "style": "elderly man, weak, sad",
+     "text": "বাড়ি গবারপাড়া বাবা। ছেলে বিদেশে থাকে।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 1,
+     "style": "elderly man, tearful, whispering",
+     "text": "বউমা বলল, নামাজ পড়ে নিজে নিজে ফিরতে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "শীতের দুপুরে বৃদ্ধের হাত দুটো কাঁপছিল ঠান্ডায়।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/33-dada.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, firm, kind",
+     "text": "আগে কিছু খান চাচা। তারপর বাড়ি পৌঁছে দেব।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 1,
+     "style": "elderly man, protesting weakly",
+     "text": "না বাবা, আমার কাছে টাকা নাই।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, smiling",
+     "text": "টাকা লাগবে না চাচা। আজ জুমাবার, আমার মেহমান আপনি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "ইমন পাশের দোকান থেকে গরম ভাত আর ডাল আনল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/33-dada.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বৃদ্ধ কাঁপা হাতে ভাত মাখলেন, চোখে পানি।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 0,
+     "style": "elderly man, crying softly, grateful",
+     "text": "তিন দিন পর গরম ভাত খেলাম বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, shocked, tearful",
+     "text": "তিন দিন! বাড়িতে কেউ খেতে দেয় না?"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 0,
+     "style": "elderly man, ashamed, whispering",
+     "text": "বুড়ো মানুষ বোঝা বাবা, মুখ ফুটে বলতে পারি না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/33-dada.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "ইমন বৃদ্ধকে ধরে ধরে বাড়ির উঠানে পৌঁছল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, surprised, then soft",
+     "text": "চাচাকে নিয়ে এলে? বসতে দাও, চা বানাই।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, emotional, wise",
+     "text": "বুড়ো মানুষের সেবা মানে আল্লাহর সেবা বাবা।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 2,
+     "style": "elderly man, moved, tearful",
+     "text": "তোমাদের বাড়িতে মায়া আছে মা, অনেক মায়া।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/33-dada.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, gentle, asking",
+     "text": "চাচা, আপনার ছেলের নম্বরটা দেন তো।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 1,
+     "style": "elderly man, fearful, pleading",
+     "text": "না বাবা, ছেলেকে বলো না। ও কষ্ট পাবে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, firm, emotional",
+     "text": "কষ্ট পাওয়া দরকার চাচা। বাবা না খেয়ে থাকে, ছেলে জানবে না?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বৃদ্ধ চুপ করে রইলেন, চোখ দিয়ে পানি পড়ল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সন্ধ্যায় ইমন ফোন দিল প্রবাসী ছেলেকে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, serious, controlled anger",
+     "text": "ভাই, আপনার বাবা আজ মসজিদের সিঁড়িতে না খেয়ে ছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, firm",
+     "text": "টাকা পাঠান ঠিকই, কিন্তু বাবার খোঁজ রাখেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "ওপাশে অনেকক্ষণ কোনো শব্দ ছিল না, শুধু কান্না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/33-dada.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 0,
+     "style": "elderly man, amazed, tearful",
+     "text": "ছেলে ফোন দিয়েছিল বাবা, কাঁদতে কাঁদতে।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 0,
+     "style": "elderly man, emotional, grateful",
+     "text": "বলল, বাবা আমাকে মাফ করে দাও।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, soft, smiling through tears",
+     "text": "দেখলেন চাচা, একটা ফোনেই কত বদলে গেল।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "বৃদ্ধ সেদিন রাতে শান্তিতে ঘুমালেন অনেকদিন পর।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পরের জুমায় মসজিদে একটা বদল দেখা গেল।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, emotional",
+     "text": "আজ থেকে জুমার পর কেউ না খেয়ে ফিরবে না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, proud, emotional",
+     "text": "বাবা, মসজিদের পাশে একটা খাবারের বাক্স রাখি?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "গ্রামের মানুষ মিলে শুরু করল জুমাবারের খাবার বাক্স।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "হাটের দিনে দোকানিরা নিজেরাই খাবার পাঠাতে লাগল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, happy",
+     "text": "শুনলে? আজ পাঁচজন বৃদ্ধ খাবার পেয়েছেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, humble",
+     "text": "একজন থামলেই বদল শুরু হয় জুঁই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "ছোট্ট একটা থামা পুরো গ্রামকে বদলে দিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/33-dada.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, gentle",
+     "text": "নামাজ শুধু মসজিদে নয় বাবা, মানুষের পাশেও।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, grateful",
+     "text": "মা, সেদিন না থামলে নিজেকে মাফ করতে পারতাম না।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 2,
+     "style": "elderly man, smiling, blessing",
+     "text": "আল্লাহ তোমাকে উত্তম প্রতিদান দিক বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "বৃদ্ধের দোয়ায় ইমনের চোখ ভিজে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/33-dada.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "শীতের সকালে বৃদ্ধ এখন নিজেই হেঁটে মসজিদে আসেন।"
+    },
+    {
+     "speaker": "বৃদ্ধ",
+     "ci": 0,
+     "style": "elderly man, cheerful, stronger",
+     "text": "এখন আর ভয় লাগে না বাবা, সবাই খোঁজ নেয়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, smiling, emotional",
+     "text": "এটাই তো চেয়েছিলাম চাচা, কেউ যেন একা না থাকে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "সিঁড়ির সেই জায়গাটায় এখন ফুলের টব বসেছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, whispering, reflective",
+     "text": "সেদিন সবাই তাড়াহুড়োয় ছিল, আমিও ছিলাম।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, loving",
+     "text": "কিন্তু তুমি থেমেছিলে, সেটাই আসল কথা।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, praying, emotional",
+     "text": "আল্লাহ, আমাদের সবাইকে থামার তৌফিক দাও।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "রাতের নীরবতায় মায়ের দোয়া ছড়িয়ে পড়ল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "জুমা শেষে সিঁড়িতে বসা বৃদ্ধকে সবাই এড়িয়ে গেল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি হলে থামতেন তো, নাকি এড়িয়ে যেতেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আপনার এলাকার বৃদ্ধদের খোঁজ রাখেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, শেষ কবে কোনো বৃদ্ধের পাশে দাঁড়িয়েছেন।"
+    }
+   ]
+  }
+ ]
+}
