@@ -24,7 +24,12 @@ def tts(text, voice, speed, out):
             with urllib.request.urlopen(req, timeout=180) as r:
                 out.write_bytes(r.read()); return
         except Exception as e:
-            print("retry", model, e)
+            body = ""
+            try:
+                body = e.read().decode()[:300]
+            except Exception:
+                pass
+            print("retry", model, e, body)
     raise SystemExit(f"TTS failed: {text[:40]}")
 
 def dur(p):
