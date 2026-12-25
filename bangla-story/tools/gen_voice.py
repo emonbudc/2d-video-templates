@@ -14,22 +14,22 @@ CHAR_ID = {"03-ma": "shashuri", "02-nusrat": "nazma", "01-rafik": "selim", "04-b
 SPEAKER_ID = {"শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator", "শারমিন": "nazma", "হারুন": "selim", "মা": "shashuri", "বাবা": "baba", "ইমন": "selim", "জুঁই": "nazma", "দোকানদার": "baba", "আব্দুল জলিল": "baba"}
 
 def tts(text, voice, speed, out):
+    # s3-pro-free rejects custom prosody.speed (400 since 2026-12-25); omit prosody.
     body = json.dumps({"text": text, "reference_id": voice, "format": "mp3",
-                       "mp3_bitrate": 192, "normalize": True,
-                       "prosody": {"speed": speed, "volume": 0}}).encode()
-    for model in ["s3-pro-free", "s2.1-pro-free"]:
+                       "mp3_bitrate": 192, "normalize": True}).encode()
+    for model in ["s3-pro-free"]:
         req = urllib.request.Request("https://api.fish.audio/v1/tts", data=body, method="POST",
             headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "model": model})
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
                 out.write_bytes(r.read()); return
         except Exception as e:
-            body = ""
+            errbody = ""
             try:
-                body = e.read().decode()[:300]
+                errbody = e.read().decode()[:300]
             except Exception:
                 pass
-            print("retry", model, e, body)
+            print("retry", model, e, errbody)
     raise SystemExit(f"TTS failed: {text[:40]}")
 
 def dur(p):
