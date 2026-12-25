@@ -1,0 +1,614 @@
+{
+ "title": "প্রতিবেশীর হক",
+ "tag": "তিন দিন খাননি, কেউ জানত না!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "বৃদ্ধা খালা": {
+   "style": "very elderly Bangladeshi woman, weak trembling voice, humble",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.88
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বৃদ্ধা খালা",
+     "ci": 0,
+     "style": "very elderly woman, weak, pleading softly",
+     "text": "বাবা, একটু ভাত হবে? তিন দিন ধরে খাইনি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, startled, stopping",
+     "text": "খালা! তিন দিন! আপনার বাড়িতে কেউ নেই?"
+    },
+    {
+     "speaker": "বৃদ্ধা খালা",
+     "ci": 0,
+     "style": "elderly woman, trembling, ashamed",
+     "text": "ছেলে শহরে থাকে বাবা, খোঁজ নেয় না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "পাশের বাড়ির বৃদ্ধা তিন দিন না খেয়ে ছিলেন, কেউ জানত না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, shocked, tearful",
+     "text": "তিন দিন চুলা জ্বলেনি, আমরা টেরই পাইনি!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, guilty, firm",
+     "text": "আমাদের বাড়ির পাশেই, অথচ আমরা জানলাম না।"
+    },
+    {
+     "speaker": "বৃদ্ধা খালা",
+     "ci": 2,
+     "style": "elderly woman, weak, whispering",
+     "text": "লজ্জায় কারো কাছে চাইতে পারিনি বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "বৃদ্ধার হাত কাঁপছিল, চোখে ছিল লজ্জা আর ক্ষুধা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, caring, urgent",
+     "text": "খালা, বসুন। গরম ভাত আর ডাল দিচ্ছি এখনই।"
+    },
+    {
+     "speaker": "বৃদ্ধা খালা",
+     "ci": 1,
+     "style": "elderly woman, crying softly, grateful",
+     "text": "আল্লাহ তোমাদের ভালো করুক মা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, emotional, kneeling",
+     "text": "আগে খান খালা, কথা পরে হবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "বৃদ্ধা কাঁপা হাতে প্রথম লোকমা মুখে দিলেন, চোখে পানি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, emotional, firm",
+     "text": "প্রতিবেশী না খেয়ে থাকলে আমাদের নামাজ কবুল হয়?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, ashamed, tearful",
+     "text": "বাবা, আমি প্রতিদিন পাশ দিয়ে হেঁটে গেছি।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, gentle, teaching",
+     "text": "রাসূল বলেছেন, প্রতিবেশীর হক অনেক বড় বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "বাবার কথায় ইমনের মাথা নিচু হয়ে গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সেদিন থেকে ইমন একটা নিয়ম করল বাড়িতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, firm, decided",
+     "text": "রোজ রাতে খালার বাড়িতে খাবার যাবে, আমাদের থেকে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, smiling, tearful",
+     "text": "আমি নিজে রেঁধে পৌঁছে দেব, চিন্তা করো না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "এক বাটি ভাত থেকে শুরু হলো নতুন এক অভ্যাস।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "খবরটা ছড়িয়ে গেল পুরো পাড়ায় ধীরে ধীরে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, to neighbours, sincere",
+     "text": "আমরা সবাই মিলে পালা করে খোঁজ নিলে কেউ না খেয়ে থাকবে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পাড়ার মানুষ প্রথমে চুপ ছিল, তারপর একে একে এগিয়ে এলো।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, amazed, happy",
+     "text": "শুনলে? আজ তিন বাড়ি থেকে খাবার এসেছে খালার জন্য।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বৃদ্ধা খালা",
+     "ci": 0,
+     "style": "elderly woman, emotional, grateful",
+     "text": "এখন রোজ কেউ না কেউ আসে বাবা, একা লাগে না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, soft, smiling",
+     "text": "আপনি আমাদের খালা, একা থাকবেন কেন?"
+    },
+    {
+     "speaker": "বৃদ্ধা খালা",
+     "ci": 0,
+     "style": "elderly woman, tearful, blessing",
+     "text": "তোমাদের জন্য রোজ দোয়া করি বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "বৃদ্ধার মুখে অনেকদিন পর হাসি ফুটল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "এক রাতে ইমন ফোন দিল খালার ছেলেকে শহরে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, serious, controlled anger",
+     "text": "ভাই, আপনার মা তিন দিন না খেয়ে ছিলেন, জানেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, firm",
+     "text": "টাকা পাঠালেই হয় না, মায়ের খোঁজ রাখতে হয়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "ওপাশে অনেকক্ষণ চুপ, তারপর কান্নার শব্দ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরের সপ্তাহে শহর থেকে ছেলে ফিরে এলো গ্রামে।"
+    },
+    {
+     "speaker": "বৃদ্ধা খালা",
+     "ci": 0,
+     "style": "elderly woman, amazed, crying",
+     "text": "তুই এসেছিস বাবা? সত্যিই এসেছিস?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, smiling, tearful",
+     "text": "খালা, আজ আপনার ঈদ মনে হচ্ছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "মা ছেলেকে জড়িয়ে কাঁদলেন অনেকক্ষণ ধরে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জুমার দিনে মসজিদে ইমাম সাহেব একটা কথা বললেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, emotional",
+     "text": "যে প্রতিবেশীর খোঁজ রাখে, আল্লাহ তার খোঁজ রাখেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, humble, emotional",
+     "text": "বাবা, এক বাটি ভাত এত বড় শিক্ষা দিল।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "মসজিদ থেকে ফেরার পথে সবাই খালার বাড়ির দিকে তাকাল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "হাটের দিনে পাড়ার যুবকেরা একটা তালিকা বানাল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, proud, happy",
+     "text": "এখন পাড়ার সব বৃদ্ধের খোঁজ রাখা হয় পালা করে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, humble",
+     "text": "শুরুটা ছিল একটা প্রশ্ন থেকে, খালার ক্ষুধা থেকে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "ছোট্ট একটা খোঁজ পুরো পাড়াকে বদলে দিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, gentle",
+     "text": "নিজে খাওয়ার আগে পাশের বাড়ির খবর নিস বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, grateful",
+     "text": "মা, এই শিক্ষাটা সারাজীবন মনে রাখব।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, praying, emotional",
+     "text": "আল্লাহ, কোনো প্রতিবেশী যেন না খেয়ে না থাকে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "মায়ের দোয়ায় রান্নাঘরটা ভরে উঠল শান্তিতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, whispering",
+     "text": "তিন দিন, মাত্র দেয়ালের ওপাশে, অথচ জানতাম না।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, wise",
+     "text": "এখন তো জানো, আর কোনোদিন ভুলবে না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, firm, emotional",
+     "text": "প্রতিবেশীর হক মানে শুধু সালাম নয়, খোঁজ রাখা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "রাতের নীরবতায় কথাটা ইমনের বুকে গেঁথে রইল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "পাশের বাড়ির বৃদ্ধা তিন দিন না খেয়ে ছিলেন, কেউ জানত না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার পাশের বাড়ির বৃদ্ধ মানুষটার খোঁজ রাখেন তো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আজই একবার দরজায় টোকা দিয়ে খোঁজ নেবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, শেষ কবে প্রতিবেশীর খোঁজ নিয়েছেন।"
+    }
+   ]
+  }
+ ]
+}

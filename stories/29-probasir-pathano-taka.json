@@ -1,0 +1,604 @@
+{
+ "title": "প্রবাসীর পাঠানো টাকা",
+ "tag": "বাড়ি নয়, আগে মায়ের ওষুধ!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, firm, emotional, loud",
+     "text": "বাড়ি পরে হবে! আগে তোর মায়ের ওষুধ কিনব।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, startled",
+     "text": "বাবা, ইমন তো বাড়ি বানাতেই টাকা পাঠাল!"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, tearful, firm",
+     "text": "মা না থাকলে বাড়ি দিয়ে কী হবে বউমা?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "প্রবাসী ছেলের পাঠানো টাকায় বাবা প্রথমে কিনলেন মায়ের ওষুধ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "মা রাজিয়া অনেকদিন ধরে অসুস্থ, ওষুধ চলত ধার করে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, weak, protesting",
+     "text": "আমার ওষুধে এত টাকা খরচ করো না, ছেলের স্বপ্ন নষ্ট হবে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, emotional, gentle",
+     "text": "ছেলের স্বপ্ন তুমি বেঁচে থাকলেই পূরণ হবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বাবা মায়ের কপালে হাত রাখলেন, চোখে পানি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/21-pharmacy.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন সকালেই বাবা গেলেন ওষুধের দোকানে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, determined, to shopkeeper",
+     "text": "সবচেয়ে ভালো ওষুধটা দাও, দাম নিয়ে ভেবো না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "তিন মাসের ওষুধ একসঙ্গে কিনে ফিরলেন তিনি।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, whispering, grateful",
+     "text": "আল্লাহ, ছেলের টাকায় মায়ের প্রাণ বাঁচুক।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সন্ধ্যায় প্রবাস থেকে ইমন ফোন দিল বাড়িতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, excited, from abroad",
+     "text": "বাবা, বাড়ির কাজ শুরু করেছ তো? টাকা পৌঁছেছে?"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, hesitant, emotional",
+     "text": "বাবা, একটা কথা বলি, রাগ করিস না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "বাবার গলায় দ্বিধা শুনে ইমন চুপ হয়ে গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, confessing, tearful",
+     "text": "টাকাটা দিয়ে আগে তোর মায়ের ওষুধ কিনেছি বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stunned, silent then emotional",
+     "text": "বাবা... মায়ের অবস্থা এত খারাপ, আমাকে বলোনি কেন?"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, crying softly",
+     "text": "তুই দূরে থাকিস, চিন্তা বাড়াতে চাইনি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ফোনের দুই পাশেই তখন শুধু কান্না আর নীরবতা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, tearful, on phone",
+     "text": "মা এখন আগের চেয়ে ভালো, ওষুধে কাজ হচ্ছে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, broken, sobbing",
+     "text": "বাড়ি আমার স্বপ্ন ছিল, কিন্তু মা আমার প্রাণ জুঁই।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, soft, loving",
+     "text": "বাবা ঠিকই করেছেন, তুমি রাগ করো না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "ইমনের কান্না শুনে জুঁইও কেঁদে ফেলল ফোনে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "এক মাস পর মা নিজে হেঁটে উঠানে নামলেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, stronger, smiling",
+     "text": "আজ অনেকদিন পর রোদে বসতে পারছি।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, emotional, grateful",
+     "text": "দেখলে, টাকাটা ঠিক জায়গায় খরচ হয়েছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "শীতের রোদে মায়ের মুখে ফিরল পুরোনো হাসি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ইমন প্রবাসে আরও বেশি পরিশ্রম শুরু করল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, to himself",
+     "text": "আরও টাকা পাঠাব, বাড়িও হবে, মায়ের চিকিৎসাও হবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "রাতে কাজ শেষে সে মায়ের ছবির দিকে তাকিয়ে থাকত।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, whispering, tearful",
+     "text": "মা, তুমি থাকলেই বাড়িটা বাড়ি হবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ছয় মাস পর আবার টাকা এলো প্রবাস থেকে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, happy",
+     "text": "বাবা, ইমন আবার টাকা পাঠিয়েছে, আগের চেয়েও বেশি!"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, emotional, proud",
+     "text": "ছেলে বুঝেছে, আগে মা, তারপর বাড়ি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, crying, grateful",
+     "text": "আমার ছেলেটা সোনার টুকরো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "এবার বাড়ির ভিত গাঁথা শুরু হলো উঠানের পাশে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, supervising, emotional",
+     "text": "এই ঘরটা হবে তোর মায়ের, রোদ আসবে জানালা দিয়ে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling, tearful",
+     "text": "আমার জন্য আলাদা ঘর? এত ভাগ্য আমার?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "মিস্ত্রিরা কাজ করছিল, মা বসে দেখছিলেন হাসিমুখে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পাড়ার মানুষ বলাবলি করতে লাগল বাবার সিদ্ধান্ত নিয়ে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, proud, soft",
+     "text": "সবাই বলছে, বাবা না থাকলে মা বাঁচতেন না।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, humble, wise",
+     "text": "টাকা আবার আসে বউমা, মানুষ আসে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "কথাটা পুরো গ্রামে ছড়িয়ে গেল মুখে মুখে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "রাতে মা ফোনে ছেলের সঙ্গে কথা বললেন অনেকদিন পর।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, emotional, blessing",
+     "text": "বাবা, তোর টাকায় আমি আবার হাঁটতে পারছি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, crying, from abroad",
+     "text": "মা, তুমি বেঁচে থাকো, বাড়ি আমি আবার বানাব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "মা ছেলের জন্য দোয়া করলেন চোখের পানিতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, whispering",
+     "text": "বাড়ির নকশা বদলে গেছে, কিন্তু ভিতটা শক্ত হয়েছে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, loving",
+     "text": "ভিতটা হলো মায়ের দোয়া, সেটাই সবচেয়ে শক্ত।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, praying, emotional",
+     "text": "আল্লাহ, প্রবাসী সব ছেলেকে মায়ের সেবার তৌফিক দাও।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "ছাদের ওপর রাতের আকাশে তারা জ্বলছিল নীরবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "ছেলে টাকা পাঠাল বাড়ি বানাতে, বাবা আগে কিনলেন মায়ের ওষুধ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি হলে কী করতেন, বাড়ি আগে নাকি মায়ের ওষুধ?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "প্রবাসী ভাইয়েরা, মায়ের খোঁজ রাখেন তো রোজ?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, আপনার কাছে আগে কোনটা, বাড়ি নাকি মা?"
+    }
+   ]
+  }
+ ]
+}
