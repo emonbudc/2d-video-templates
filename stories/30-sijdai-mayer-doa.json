@@ -1,0 +1,609 @@
+{
+ "title": "সিজদায় মায়ের দোয়া",
+ "tag": "সিজদায় শুনল মায়ের কান্না!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, crying in prayer, whispering",
+     "text": "আল্লাহ, আমার ইমনকে তুমি হেদায়েত দাও, ওকে ক্ষমা করো।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, frozen in prostration, whispering",
+     "text": "মা আমার জন্যই কাঁদছেন? পাশের ঘরে বসে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "সিজদায় গিয়ে ইমন শুনল, মা তার জন্যই দোয়া করছেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, sobbing softly in prayer",
+     "text": "ও রাগ করে আছে আমার ওপর, তুমি ওর মন নরম করো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "সেদিন সন্ধ্যায় মায়ের সঙ্গে ইমনের ঝগড়া হয়েছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, angry, loud",
+     "text": "মা, তুমি সবসময় আমার কাজে বাধা দাও কেন?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, hurt, trembling",
+     "text": "বাবা, আমি তোর ভালোর জন্যই বলি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ইমন দরজা ধাক্কা দিয়ে নিজের ঘরে চলে গিয়েছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, worried, soft",
+     "text": "মা সারাদিন কিছু খাননি, তোমার রাগ দেখে কেঁদেছেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stubborn, avoiding",
+     "text": "আমার কথা কেউ বোঝে না এই বাড়িতে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, gentle, firm",
+     "text": "মায়ের মন বোঝা সবচেয়ে সহজ, তুমিই বুঝতে চাও না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জুঁইয়ের কথা ইমনের কানে গেল, মনে গেল না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "এশার নামাজে ইমন গেল, কিন্তু মন ছিল অন্য কোথাও।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, soft",
+     "text": "নামাজে দাঁড়িয়ে রাগ রাখিস না বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, distracted, sighing",
+     "text": "বাবা, মন বসছে না আজ কিছুতেই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "বাবা ছেলের কাঁধে হাত রেখে চুপ করে রইলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বাড়ি ফিরে ইমন নিজের ঘরে আবার নামাজে দাঁড়াল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, whispering in prayer, restless",
+     "text": "আল্লাহ, মনটা শান্ত করো, কিছুই ভালো লাগছে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "সিজদায় যেতেই পাশের ঘর থেকে ভেসে এলো কান্না।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, crying, praying",
+     "text": "আমার ছেলেটা যেন কোনোদিন বিপদে না পড়ে আল্লাহ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, sobbing in prayer",
+     "text": "ওর রিজিকে বরকত দাও, ওর জীবনে শান্তি দাও।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, crying in prostration",
+     "text": "আমি মাকে কষ্ট দিলাম, আর মা আমার জন্য কাঁদছেন!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "সিজদা থেকে উঠতে পারছিল না ইমন, চোখে পানি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, whispering, exhausted",
+     "text": "আমি মরে গেলেও আমার দোয়া যেন ওর সঙ্গে থাকে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "নামাজ শেষে ইমন ধীরে ধীরে মায়ের ঘরের দরজায় গেল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, kneeling",
+     "text": "মা, আমাকে ক্ষমা করো, আমি অনেক বড় ভুল করেছি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, startled, wiping tears",
+     "text": "বাবা, তুই কাঁদছিস কেন? কী হয়েছে তোর?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "মা নিজের কষ্ট ভুলে ছেলের চোখ মুছতে লাগলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sobbing, confessing",
+     "text": "সিজদায় শুনেছি মা, তুমি আমার জন্য দোয়া করছিলে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, soft, smiling through tears",
+     "text": "মা তো সন্তানের জন্যই দোয়া করে বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, holding mother's hand",
+     "text": "আমি তোমাকে কাঁদিয়েছি, তুমি আমার মঙ্গল চাইলে!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "মা ছেলেকে বুকে জড়িয়ে ধরলেন অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, tearful, relieved",
+     "text": "মা, এবার একটু খেয়ে নিন, সারাদিন না খেয়ে আছেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, weak, smiling",
+     "text": "ছেলে ফিরে এসেছে, এখন খিদে পেয়েছে মা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, emotional, serving food",
+     "text": "মা, আজ আমি নিজে তোমাকে খাইয়ে দেব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "মায়ের মুখে প্রথম লোকমা দিতে গিয়ে ইমন কেঁদে ফেলল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন ফজরে ইমন মাকে ডেকে তুলল নামাজের জন্য।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, soft, respectful",
+     "text": "মা, আজ থেকে ফজরে আমরা একসঙ্গে নামাজ পড়ব।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, amazed, grateful",
+     "text": "আল্লাহ আমার দোয়া এত তাড়াতাড়ি কবুল করলেন!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "শীতের ভোরে মা-ছেলে পাশাপাশি সিজদায় গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, proud, emotional",
+     "text": "মায়ের দোয়া সন্তানের সবচেয়ে বড় সম্পদ বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, humble, tearful",
+     "text": "বাবা, সেই রাতে সিজদা আমাকে বদলে দিয়েছে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, gentle",
+     "text": "যে মায়ের দোয়া পায়, সে কোনোদিন একা থাকে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "উঠানের রোদে বাবার কথাগুলো ইমনের মনে গেঁথে রইল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "সেদিন থেকে ইমনের রাগ কমে গেল অনেকটাই।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, happy",
+     "text": "তুমি এখন মায়ের সঙ্গে কত নরম করে কথা বলো!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, soft, reflective",
+     "text": "মায়ের কান্না শোনার পর আর রাগ থাকে না জুঁই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "পাড়ার মানুষও খেয়াল করল ইমনের বদলে যাওয়া।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, praying, peaceful",
+     "text": "আল্লাহ, সব সন্তানকে মায়ের দোয়ার মূল্য বুঝিয়ে দাও।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, whispering, emotional",
+     "text": "মা, তুমি প্রতিরাতে আমার জন্য দোয়া করো, তাই না?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, smiling, gentle",
+     "text": "মায়ের দোয়া কোনোদিন বন্ধ হয় না বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "রাতের নীরবতায় মায়ের দোয়া ঘরজুড়ে ছড়িয়ে রইল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "সিজদায় গিয়ে ছেলে শুনল, মা তার জন্যই কাঁদছেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার মাও কি রাতে আপনার জন্য দোয়া করেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আজই মাকে জড়িয়ে ধরে ক্ষমা চাইবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, মায়ের দোয়া আপনার জীবনে কী বদলেছে।"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "title": "বাবার পুরোনো চশমা",
+ "tag": "ভাঙা চশমাতেই কোরআন পড়েন!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, firm, emotional, loud",
+     "text": "নতুন চশমা লাগবে না! ভাঙাটা দিয়েই কোরআন পড়ব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, startled, holding new glasses",
+     "text": "বাবা, একটা কাচ ভাঙা, তুমি দেখতেই পাও না ঠিকমতো!"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, tearful, holding old glasses",
+     "text": "এই চশমা দিয়ে আমি তোর মায়ের মুখ প্রথম দেখেছি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "ভাঙা চশমাটা বাবা বুকের কাছে চেপে ধরলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, soft, remembering",
+     "text": "বিয়ের পর প্রথম বেতনে তোর বাবা এই চশমা কিনেছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, surprised, softening",
+     "text": "এত পুরোনো চশমা এখনো যত্নে রেখেছ বাবা?"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, gentle, nostalgic",
+     "text": "এটা শুধু চশমা নয় বাবা, আমার জীবনের সাক্ষী।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বাবার আঙুল কাঁপছিল পুরোনো ফ্রেমটা ছুঁয়ে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "অনেক বছর আগে হাট থেকে বাবা চশমাটা কিনেছিলেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, remembering, emotional",
+     "text": "তখন টাকা ছিল না, তবু পড়ার শখ ছিল খুব।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling, tearful",
+     "text": "সেই চশমা পরে তোর বাবা আমাকে চিঠি পড়ে শোনাত।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "স্মৃতির কথা বলতে গিয়ে মায়ের চোখ ভিজে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/05-classroom.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "এই চশমা পরেই বাবা ইমনকে অক্ষর শিখিয়েছিলেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, remembering, emotional",
+     "text": "মনে আছে বাবা, তুমি রাতে আমাকে পড়াতে এই চশমা পরে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, proud, soft",
+     "text": "তুই বড় হয়েছিস, চশমাটা বুড়ো হয়েছে আমার মতো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "বাবা হাসলেন, কিন্তু চোখের কোণে পানি জমল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "রাতে বাবা ভাঙা কাচ দিয়ে কোরআন পড়তে বসলেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, worried, whispering",
+     "text": "বাবা চোখ কুঁচকে পড়ছেন, চোখে ব্যথা হবে তো!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, guilty, whispering",
+     "text": "আমি জোর করলাম, বাবা আরও কষ্ট পেলেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বাবা আঙুল দিয়ে লাইন ধরে ধরে পড়ছিলেন ধীরে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, gentle",
+     "text": "বুড়ো মানুষের জিনিসে হাত দিস না বাবা, ওতে মায়া থাকে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, understanding",
+     "text": "মা, আমি শুধু বাবার চোখের কথা ভেবেছিলাম।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, soft, teaching",
+     "text": "চোখের সঙ্গে মনের কথাও ভাবতে হয় সন্তানকে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "মায়ের কথায় ইমন চুপ করে গেল অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন ইমন গেল চশমার দোকানে একা একা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, to shopkeeper",
+     "text": "ভাঙা ফ্রেমটা ঠিক করে দিন, নতুন কাচ লাগিয়ে দিন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "দোকানদার অবাক হয়ে পুরোনো ফ্রেমটার দিকে তাকাল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, firm",
+     "text": "ফ্রেম বদলাবেন না, এটা আমার বাবার স্মৃতি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সন্ধ্যায় ইমন চশমাটা বাবার হাতে তুলে দিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, nervous, soft",
+     "text": "বাবা, তোমার চশমাটাই ঠিক করে এনেছি, নতুনটা নয়।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, stunned, tearful",
+     "text": "আমার পুরোনো ফ্রেমটাই আছে? সত্যি বলছিস?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "বাবা কাঁপা হাতে চশমাটা চোখে পরলেন ধীরে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, amazed, crying",
+     "text": "সব পরিষ্কার দেখছি বাবা, তোর মুখটাও পরিষ্কার!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, crying, happy",
+     "text": "কতদিন পর তুমি আমার মুখটা ঠিকমতো দেখলে!"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, emotional, smiling",
+     "text": "তুমি আগের মতোই সুন্দর আছ রাজিয়া।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "মা লজ্জায় মুখ ঢাকলেন, চোখে আনন্দের পানি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সে রাতে বাবা কোরআন খুললেন ঠিক করা চশমা পরে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, peaceful, reading",
+     "text": "আলহামদুলিল্লাহ, এখন প্রতিটা অক্ষর পরিষ্কার দেখছি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, whispering",
+     "text": "বাবা, তোমার পড়া শুনলেই মন শান্ত হয়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "বাবার তেলাওয়াতে ঘরটা ভরে উঠল প্রশান্তিতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, proud, soft",
+     "text": "তুমি বাবার মনটা বুঝেছ, এটাই সবচেয়ে বড় উপহার।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, reflective, emotional",
+     "text": "নতুন জিনিসের চেয়ে স্মৃতির যত্ন বড়, আজ বুঝলাম।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, grateful, praying",
+     "text": "আল্লাহ, আমার ছেলেকে তুমি ভালো রেখো সবসময়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "উঠানের রোদে বাবার দোয়া ইমনের কানে বাজল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "শীতের সকালে বাবা চশমা পরে পত্রিকা পড়তে বসলেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, teasing, happy",
+     "text": "এখন তো সব খবর পড়ে আমাকে শোনাতে হবে!"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, laughing, emotional",
+     "text": "শোনাব, যেমন বিয়ের পর চিঠি পড়ে শোনাতাম।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "দুই বুড়ো-বুড়ির হাসিতে সকালটা উজ্জ্বল হয়ে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, whispering",
+     "text": "ভাঙা চশমাটা ফেলে দিলে বাবার স্মৃতিও ফেলে দিতাম।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, wise",
+     "text": "বাবা-মায়ের পুরোনো জিনিসে তাদের জীবন লুকিয়ে থাকে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, firm, emotional",
+     "text": "এখন থেকে ওদের প্রতিটা জিনিস যত্নে রাখব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "রাতের আকাশের নিচে কথাটা ইমনের মনে গেঁথে রইল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "চশমাটা ভাঙা, তবু বাবা ওটা দিয়েই কোরআন পড়তেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার বাবার পুরোনো জিনিস যত্নে রেখেছেন তো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "বাবা-মায়ের স্মৃতির জিনিস ফেলে দেওয়া উচিত, নাকি যত্নে রাখা?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, আপনার বাবার কোন জিনিসটা সবচেয়ে প্রিয়।"
+    }
+   ]
+  }
+ ]
+}
