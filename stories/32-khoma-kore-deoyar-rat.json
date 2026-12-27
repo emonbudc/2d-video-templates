@@ -1,0 +1,614 @@
+{
+ "title": "ক্ষমা করে দেওয়ার রাত",
+ "tag": "যে সব কেড়ে নিয়েছিল, তাকেই ক্ষমা!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, trembling in prayer, crying",
+     "text": "আল্লাহ, যে আমার সব কেড়ে নিয়েছে, তাকে আমি ক্ষমা করে দিলাম।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, shocked, whispering",
+     "text": "তুমি ওকে ক্ষমা করে দিলে? যে আমাদের পথে বসিয়েছিল?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "সেই রাতে ইমন এমন একটা কথা বলল, যা কেউ ভাবেনি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sobbing, firm",
+     "text": "হ্যাঁ জুঁই, আজ রাতে মন থেকে ক্ষমা করে দিলাম।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/10-paddy-field.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "দুই বছর আগে ইমনের বাবার জমিটা নিয়ে মামলা হয়েছিল।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, broken, trembling",
+     "text": "আমার সারা জীবনের জমি, এক কলমে অন্যের হয়ে গেল!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, angry, loud",
+     "text": "বাবা, আমি এর শেষ দেখে ছাড়ব, কথা দিলাম!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "সেদিন থেকে প্রতিশোধের আগুনে জ্বলছিল ইমন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, worried, soft",
+     "text": "বাবা, রাগ বুকে নিয়ে ঘুমাতে যাস না প্রতিরাতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stubborn, hurt",
+     "text": "মা, ওরা আমাদের সম্মান কেড়ে নিয়েছে, ভুলব কীভাবে?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, tearful",
+     "text": "ক্ষমা করলে মন হালকা হয় বাবা, আল্লাহও খুশি হন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "মায়ের কথা ইমনের কানে গেল, মনে গেল না তখনো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "বাজারে সেই মানুষটাকে দেখলেই ইমনের রক্ত গরম হতো।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, worried, holding his hand",
+     "text": "ওর দিকে তাকিয়ে আবার রাগ করছ কেন তুমি?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, angry, whispering",
+     "text": "ও হাসে, আর আমরা কাঁদি — এটা সহ্য হয় না জুঁই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "প্রতিদিনের এই রাগ ইমনকে ভেতরে ভেতরে খাচ্ছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "এক রাতে মসজিদে ইমাম সাহেব ক্ষমার কথা বললেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, soft, reflective",
+     "text": "শুনলি বাবা? ক্ষমাকারীকে আল্লাহ নিজে ক্ষমা করেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, distracted, sighing",
+     "text": "বাবা, মুখে বলা সহজ, মনে করা কঠিন খুব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "বাবা ছেলের কাঁধে হাত রেখে চুপ করে রইলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সে রাতে ঘুম আসছিল না ইমনের কিছুতেই।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, restless, whispering",
+     "text": "আল্লাহ, মনটা এত ভারী কেন আমার প্রতিরাতে?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, half asleep",
+     "text": "তুমি নিজেই নিজেকে শাস্তি দিচ্ছ প্রতিদিন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "জুঁইয়ের একটা কথায় ইমন থমকে গেল হঠাৎ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, crying in prayer",
+     "text": "আল্লাহ, আমি ক্লান্ত এই রাগ বয়ে বেড়াতে বেড়াতে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "সিজদায় গিয়ে ইমন কাঁদতে লাগল শিশুর মতো।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sobbing, surrendering",
+     "text": "যে আমার ক্ষতি করেছে, তাকে তুমি হেদায়েত দাও।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, whispering from door, tearful",
+     "text": "আলহামদুলিল্লাহ, আমার ছেলে আজ মুক্ত হলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পরদিন সকালে ইমনের মুখটা ছিল অন্যরকম শান্ত।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, amazed, soft",
+     "text": "বাবা, আজ তোর চোখে সেই আগুনটা নেই দেখছি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, calm, tearful",
+     "text": "বাবা, কাল রাতে আমি ওকে ক্ষমা করে দিয়েছি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "বাবা ছেলেকে বুকে জড়িয়ে ধরলেন অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "কয়েকদিন পর বাজারে আবার দেখা হলো সেই মানুষটার সঙ্গে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, calm, greeting",
+     "text": "আসসালামু আলাইকুম, কেমন আছেন আপনি?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "মানুষটা থতমত খেয়ে তাকিয়ে রইল অনেকক্ষণ।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, amazed, whispering",
+     "text": "তুমি সত্যিই বদলে গেছ, আজ বিশ্বাস হলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সন্ধ্যায় সেই মানুষটা এলো ইমনদের বাড়িতে হঠাৎ।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, startled, firm",
+     "text": "তুমি আমাদের বাড়িতে কেন এসেছ আজ?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মানুষটা মাথা নিচু করে দাঁড়িয়ে রইল দরজায়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, soft, offering seat",
+     "text": "বসুন, চা খেয়ে যান, রাগ করে লাভ নেই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tearful, serving tea",
+     "text": "যে ক্ষমা করে, আল্লাহ তার ঘরে বরকত দেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, emotional, soft",
+     "text": "মা, আজ বুঝলাম ক্ষমা মানে হেরে যাওয়া নয়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, reflective, calm",
+     "text": "ক্ষমা মানে নিজের মনকে মুক্ত করে দেওয়া।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "চায়ের কাপে ধোঁয়া উঠছিল, মনগুলো হালকা হচ্ছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/10-paddy-field.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "কিছুদিন পর খবর এলো, জমির মামলা মিটে গেছে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, crying, grateful",
+     "text": "আল্লাহ, তুমি ক্ষমার বদলে এত বড় উপহার দিলে!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, humble",
+     "text": "বাবা, আমি শুধু মনটা ছেড়ে দিয়েছিলাম আল্লাহর হাতে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ধানক্ষেতের বাতাসে বাবা-ছেলে দাঁড়িয়ে কাঁদল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, whispering",
+     "text": "দুই বছর রাগ বয়ে বেড়িয়েছি, লাভ হয়নি কিছুই।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, wise",
+     "text": "এক রাতের ক্ষমায় যা হলো, রাগে তা হয়নি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, smiling, gentle",
+     "text": "মায়ের কথা শুনলে আরও আগেই শান্তি পেতি বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "রাতের আকাশের নিচে সবাই হেসে উঠল একসঙ্গে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "যে মানুষটা তার সব কেড়ে নিয়েছিল, তাকেই সে ক্ষমা করে দিল এক রাতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার জীবনেও কি এমন কেউ আছে, যাকে ক্ষমা করা বাকি?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আজ রাতেই মন থেকে ক্ষমা করে দেবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, ক্ষমা করে আপনি কী শান্তি পেয়েছেন।"
+    }
+   ]
+  }
+ ]
+}

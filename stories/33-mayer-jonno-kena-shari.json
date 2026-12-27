@@ -1,0 +1,609 @@
+{
+ "title": "মায়ের জন্য কেনা শাড়ি",
+ "tag": "শাড়িটা মা পরলেন ছেলে ফেরার দিনে!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, firm, emotional, loud",
+     "text": "এই শাড়ি আমি ঈদে পরব না! ছেলে ফিরলে তবেই পরব।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, startled, holding parcel",
+     "text": "মা, ছেলে প্রবাস থেকে পাঠিয়েছে আপনার জন্যই তো!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, tearful, holding sari",
+     "text": "ওর হাতে পেয়ে পরব, না হলে এই শাড়ির মানে নেই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "শাড়িটা বুকে চেপে মা কাঁদতে লাগলেন নীরবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "তিন বছর আগে ইমন প্রবাসে গিয়েছিল কাজের জন্য।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, leaving",
+     "text": "মা, টাকা জমিয়ে তোমার জন্য সব কিনে আনব।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, sobbing, holding son",
+     "text": "টাকা লাগবে না বাবা, তুই সুস্থভাবে ফিরে আয়।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বাস ছাড়তেই মা রাস্তায় দাঁড়িয়ে কাঁদলেন অনেকক্ষণ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "প্রবাসে ইমন প্রথম বেতন পেয়েই মায়ের কথা ভাবল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, on phone",
+     "text": "জুঁই, মায়ের জন্য একটা ভালো শাড়ি পাঠাচ্ছি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, happy, soft",
+     "text": "মা দেখলে কত খুশি হবেন, তুমি জানো না!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পার্সেলটা পাঠিয়ে ইমন প্রতিদিন খোঁজ নিত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পার্সেল খুলে শাড়িটা দেখে মা চুপ করে গেলেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, soft, smiling",
+     "text": "রাজিয়া, ছেলে তোমার জন্য কত সুন্দর শাড়ি পাঠিয়েছে!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, whispering, tearful",
+     "text": "আমার ছেলেটা নিজে না খেয়ে এটা কিনেছে নিশ্চয়ই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "মা শাড়ির গায়ে হাত বুলিয়ে ছেলের গন্ধ খুঁজলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ঈদ এলো, সবাই নতুন কাপড় পরল, মা পরলেন পুরোনোটা।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, worried, soft",
+     "text": "মা, আজ অন্তত শাড়িটা পরুন, সবাই দেখতে চায়।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, firm, gentle",
+     "text": "ছেলে যেদিন ফিরবে, সেদিনই আমার ঈদ হবে মা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "উঠানের সবাই মায়ের কথায় চুপ করে গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "রাতে মা শাড়িটা বের করে একা একা দেখতেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, whispering, crying",
+     "text": "বাবা, তুই কবে ফিরবি? শাড়িটা অপেক্ষা করছে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, soft, comforting",
+     "text": "ছেলে আসবে রাজিয়া, আল্লাহ ভরসা রাখো তুমি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "শাড়িটা ভাঁজ করে মা বালিশের পাশে রাখলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/03-computer-dokan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ভিডিও কলে ইমন মাকে শাড়ি পরতে বলত বারবার।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, pleading",
+     "text": "মা, একবার শাড়িটা পরে দেখাও না আমাকে!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling through tears",
+     "text": "তুই এলে তোর সামনে পরব বাবা, কথা দিলাম।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পর্দার ওপারে ইমন চোখ মুছল লুকিয়ে লুকিয়ে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "দিন গেল, মাস গেল, শাড়িটা আলমারিতেই রইল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, reflective, soft",
+     "text": "মা প্রতিদিন শাড়িটা দেখেন, কিন্তু পরেন না।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, wise, gentle",
+     "text": "ওটা শাড়ি নয় মা, ওটা ছেলের ফেরার আশা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "বাবার কথায় জুঁইয়ের চোখ ভিজে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "শীতের এক সকালে হঠাৎ ফোন এলো প্রবাস থেকে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, excited, emotional",
+     "text": "মা, আমি দেশে ফিরছি! আগামী সপ্তাহেই আসছি!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, stunned, crying",
+     "text": "সত্যি বাবা? আমার ছেলে সত্যিই ফিরছে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "মা কাঁপা হাতে আলমারি থেকে শাড়িটা বের করলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ছেলে ফেরার আগের দিন মা সারাদিন রান্না করলেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, happy",
+     "text": "মা, আপনি আজ কত খুশি, মুখটা উজ্জ্বল লাগছে!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, excited, tearful",
+     "text": "কাল আমার ছেলে আসবে, কালই আমার ঈদ মা!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "রান্নাঘরে মায়ের হাসি অনেকদিন পর শোনা গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বাসস্ট্যান্ডে মা দাঁড়িয়ে ছিলেন নতুন শাড়িটা পরে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, proud, emotional",
+     "text": "রাজিয়া, আজ তোমাকে ঠিক নতুন বউয়ের মতো লাগছে!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, shy, tearful",
+     "text": "ছেলে দেখলে খুশি হবে, সেই জন্যই তো পরলাম।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, heartfelt",
+     "text": "দূরে বাসটা আসতেই মায়ের বুক ধড়ফড় করতে লাগল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sobbing, running",
+     "text": "মা! তুমি শাড়িটা পরেছ! আমার পাঠানো শাড়িটা!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, crying, hugging son",
+     "text": "বলেছিলাম বাবা, তুই ফিরলেই পরব এই শাড়ি!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মা-ছেলে বাসস্ট্যান্ডেই জড়িয়ে ধরে কাঁদল অনেকক্ষণ।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "style": "middle-aged woman, tearful, relieved",
+     "text": "তিন বছরের অপেক্ষা আজ শেষ হলো মা!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বাড়ি ফিরে উঠানে সবাই মাকে ঘিরে ধরল সেদিন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, emotional",
+     "text": "মা, শাড়িটা তোমাকে ঈদের চেয়েও বেশি মানিয়েছে আজ।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling, grateful",
+     "text": "ছেলে পাশে থাকলে প্রতিদিনই ঈদ হয় বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "উঠানের রোদে মায়ের শাড়িটা ঝলমল করছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "প্রবাসী ছেলে মায়ের জন্য শাড়ি কিনল — মা পরলেন ঈদে নয়, ছেলে ফেরার দিনে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার মাও কি আপনার ফেরার অপেক্ষায় দিন গোনেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "প্রবাসী ভাইয়েরা, মাকে আজই ফোন করে কথা বলবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, মায়ের জন্য আপনি শেষ কী কিনেছেন।"
+    }
+   ]
+  }
+ ]
+}
