@@ -1,0 +1,614 @@
+{
+ "title": "লোকে কী বলবে",
+ "tag": "এমএ পাস ছেলে রাস্তায় ডিম বেচে, বাবা লজ্জায় মুখ লুকালেন!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, shouting, ashamed, angry",
+     "text": "এমএ পাস করে রাস্তায় ডিম বেচবি? লোকে কী বলবে!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, trembling but firm, holding basket",
+     "text": "বাবা, লোকে খাওয়াবে না, কাজই খাওয়াবে আমাকে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "সেদিন ভোরে ইমন ভাই ঝুড়িটা নিয়ে হাটে বসে গেলেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, hurt, turning away",
+     "text": "আমার মানসম্মান সব শেষ করে দিলি তুই!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/19-office-room.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "তিন বছর ধরে ইমন ভাই চাকরির পেছনে ছুটেছেন শুধু।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tired, pleading in interview",
+     "text": "স্যার, একটা সুযোগ দিন, কাজ করে দেখিয়ে দেব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "প্রতিটা ইন্টারভিউ শেষে উত্তর একটাই — পরে জানাব।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, worried, soft",
+     "text": "আর কতদিন এভাবে ফিরে আসবে তুমি খালি হাতে?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, soft, worried",
+     "text": "বাবা, ঘরে চাল বাড়ন্ত, তুই কিছু ভেবেছিস?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, ashamed, quiet",
+     "text": "মা, চাকরির আশায় বসে থাকলে সংসার চলবে না।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, proud, firm",
+     "text": "আমার ছেলে অফিসে চাকরি করবে, বাজারে বসবে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "জলিল চাচার স্বপ্ন আর পেটের ক্ষুধা মুখোমুখি দাঁড়াল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "শীতের কুয়াশা ভোরে ইমন ভাই হাটে গেলেন চুপিচুপি।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, nervous, whispering to himself",
+     "text": "পাঁচশো টাকার ডিম, আজই শুরু আমার নতুন লড়াই।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, supportive, soft",
+     "text": "আমি খাতা রাখব, তুমি শুধু মন দিয়ে বেচো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "জুঁই ভাবীর কথায় ইমন ভাইয়ের বুকটা শক্ত হলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "প্রথম দিন পরিচিত লোক দেখে ইমন ভাই মুখ লুকালেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, ashamed, mumbling",
+     "text": "ডিম নিন, দেশি ডিম, একদম তাজা ডিম নিন..."
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "কেউ হাসল, কেউ বলল, এমএ পাসের এই হাল?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, hurt, holding back tears",
+     "text": "হাসুক সবাই, আজ আমি পালিয়ে যাব না এখান থেকে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/22-tea-stall.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "চায়ের দোকানে বসে লোকে ইমন ভাইকে নিয়েই হাসল।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, ashamed, quiet",
+     "text": "ছেলেটা আমার মুখটা কোথাও দেখানোর রাখল না।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, firm, gentle",
+     "text": "ছেলে চুরি করে না, কাজ করে, এতে লজ্জা কীসের?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "রাজিয়া চাচীর এক কথায় চায়ের দোকান চুপ হয়ে গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, happy, counting",
+     "text": "আজ তিনশো টাকা লাভ, খাতায় লিখে রাখলাম সব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, surprised, smiling",
+     "text": "সত্যি জুঁই? প্রথম সপ্তাহেই এতটা হলো আমাদের?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, smiling, tearful",
+     "text": "দেখলি বাবা, হালাল কাজে লজ্জা থাকে না কখনো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "রান্নাঘরে সেদিন অনেকদিন পর হাসির শব্দ শোনা গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ধীরে ধীরে চায়ের দোকানগুলো ইমন ভাইয়ের ক্রেতা হলো।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, confident, delivering",
+     "text": "ভাই, আজ থেকে রোজ ভোরে ডিম পৌঁছে দেব দোকানে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, amazed, soft",
+     "text": "পাঁচটা দোকান এখন তোমার কাছ থেকেই ডিম নেয়!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "ঝুড়ি থেকে শুরুটা তখন সরবরাহের ব্যবসায় বদলে গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "একদিন হাটে এক পাইকার কম দামে ডিম দিতে চাইল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, firm, refusing",
+     "text": "পচা ডিম আমি বেচব না, নামটাই আমার পুঁজি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, worried, whispering",
+     "text": "সবাই তো নিচ্ছে, তুমি না নিলে পিছিয়ে পড়বে না?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, calm, firm",
+     "text": "একদিনের লাভে সারা জীবনের বিশ্বাস বেচব না জুঁই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ছয় মাস পর উঠানে এলো ছোট্ট একটা ভ্যানগাড়ি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, happy, tearful",
+     "text": "বাবা, এই ভ্যানটা তোর নিজের টাকায় কেনা?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, smiling",
+     "text": "মা, তোমার দোয়া আর জুঁইয়ের খাতাই আমার পুঁজি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "জলিল চাচা দূর থেকে চুপচাপ সব দেখছিলেন সেদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "এক বছর পর বাজারে উঠল ইমন ভাইয়ের ছোট্ট দোকান।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, emotional, proud",
+     "text": "ঝুড়ি থেকে দোকান, তুমি সত্যিই করে দেখালে!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, grateful, soft",
+     "text": "লোকের হাসি শুনে থামলে আজ এখানে আসতাম না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "দোকানের সাইনবোর্ডে লেখা হলো মায়ের নামের দোকান।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/22-tea-stall.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সেই চায়ের দোকানেই একদিন জলিল চাচা বসলেন আবার।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, proud, emotional",
+     "text": "আমার ছেলে নিজের পায়ে দাঁড়িয়েছে, এটাই গর্ব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, holding father's hand",
+     "text": "বাবা, তুমি পাশে দাঁড়ালে লোকের কথা কিছুই না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বাবা-ছেলের চোখের পানিতে ধুয়ে গেল সব লজ্জা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, wise, smiling",
+     "text": "দেখলি বাবা, লোকে বলে, আবার লোকেই ভুলে যায়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, reflective, calm",
+     "text": "মা, সেদিন ঝুড়িটা না নিলে আজও বেকার থাকতাম।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "style": "middle-aged woman, soft, smiling",
+     "text": "এখন পাড়ার ছেলেরা তোমার কাছে পরামর্শ নিতে আসে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বসার ঘরে সেদিন শান্তির একটা বিকেল নেমে এলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "লোকে কী বলবে — এই ভয়েই কত স্বপ্ন মরে যায়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি কি লোকের কথার ভয়ে কাজ ছেড়ে বসে আছেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "ছোট কাজ দিয়ে শুরু করতে লজ্জা পাবেন, নাকি নামবেন?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, কোন কাজটা শুরু করতে চান আপনি।"
+    }
+   ]
+  }
+ ]
+}
