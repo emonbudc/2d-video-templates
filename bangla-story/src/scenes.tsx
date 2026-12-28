@@ -78,34 +78,87 @@ const Money: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => (
   </g>
 );
 
+
+// বিয়েবাড়ি world: pandal, marigold garlands, fairy lights (animated sway/twinkle)
+const WeddingBg: React.FC<{ f: number; variant: number }> = ({ f, variant }) => {
+  const base = variant === 7 ? '#d8c9a8' : variant === 6 ? '#e8dcc4' : variant === 5 ? '#f3e3c2' : '#f7e8d0';
+  const garland = (x0: number, y0: number, sag: number, seed: number) => (
+    <g key={seed}>
+      <path d={`M${x0} ${y0} Q ${x0 + 90} ${y0 + sag} ${x0 + 180} ${y0}`} stroke="#2C483B" strokeWidth={3} fill="none" />
+      {Array.from({ length: 9 }).map((_, i) => {
+        const px = x0 + 10 + i * 20, py = y0 + Math.sin((i / 8) * Math.PI) * sag * 0.72 + Math.sin(f / 14 + i + seed) * 2;
+        return <g key={i}><circle cx={px} cy={py} r={10} fill={i % 2 ? '#E8862E' : '#F2B705'} stroke={O} strokeWidth={2} /><circle cx={px} cy={py} r={4} fill="#C8451E" /></g>;
+      })}
+    </g>
+  );
+  return (
+    <g>
+      <rect x={0} y={140} width={540} height={540} fill={base} />
+      <rect x={0} y={560} width={540} height={120} fill={variant === 5 ? '#c9a86a' : '#b5543a'} opacity={0.55} />
+      {variant !== 6 && variant !== 7 && <><rect x={30} y={190} width={480} height={330} rx={18} fill="#a41623" opacity={0.16} />
+      <path d="M30 210 Q270 150 510 210 L510 250 Q270 195 30 250Z" fill="#a41623" opacity={0.85} /></>}
+      {variant === 6 && <><rect x={40} y={230} width={460} height={26} fill="#7a5a38" /><rect x={60} y={180} width={120} height={50} rx={8} fill="#2C483B" /><text x={120} y={213} textAnchor="middle" fontFamily="Hind" fontWeight={700} fontSize={24} fill="#fff">দোকান</text>
+      {[0,1,2,3].map(i=><rect key={i} x={230+i*70} y={270} width={52} height={70} rx={6} fill={['#C8451E','#E8B84A','#4a7a5c','#7d94a6'][i]} stroke={O} strokeWidth={3} />)}</>}
+      {variant === 7 && <><rect x={60} y={210} width={420} height={300} rx={14} fill="#ffffff" opacity={0.5} stroke={O} strokeWidth={3} />
+      <path d="M270 250 v90 M225 295 h90" stroke="#a41623" strokeWidth={20} strokeLinecap="round" /></>}
+      {garland(0, 205, 70, 1)}{garland(180, 190, 80, 2)}{garland(360, 205, 70, 3)}
+      {Array.from({ length: 12 }).map((_, i) => (
+        <circle key={i} cx={25 + i * 45} cy={300 + (i % 3) * 26} r={5} fill="#FFD11A" opacity={0.45 + 0.55 * Math.abs(Math.sin(f / 9 + i * 1.7))} />
+      ))}
+    </g>
+  );
+};
+const Envelope: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => (
+  <g transform={`translate(${x},${y + Math.sin(f / 12) * 3}) rotate(-6)`}>
+    <rect x={-78} y={-48} width={156} height={96} rx={10} fill="#2456a6" stroke={O} strokeWidth={4} />
+    <path d="M-78 -48 L0 18 L78 -48" fill="none" stroke="#fff" strokeWidth={5} />
+    <circle cx={0} cy={8} r={13} fill="#F2B705" stroke={O} strokeWidth={3} />
+  </g>
+);
+
 const SELIM = { skin: '#9A6238', ear: '#8A5530', shirt: '#7d94a6', pants: '#3f6b4f', hair: '#15110e' };
 
 const makeScene = (plan: ScenePlan): React.FC<SP> => ({ t0, dur }) => {
   const { f, t } = useT(t0);
   const chars = plan.chars.length ? plan.chars : ['nazma'];
-  const xs = chars.length === 1 ? [270] : chars.length === 2 ? [150, 390] : [105, 270, 435];
+  const xs = chars.length === 1 ? [270] : chars.length === 2 ? [150, 390] : chars.length === 3 ? [105, 270, 435] : chars.map((_, i) => 70 + i * (400 / Math.max(1, chars.length - 1)));
   const speaking = (id: string) => mouthOpen(id, t);
   return (
     <Stage dur={dur}>
-      {plan.bg === 0 ? <RoomLiving /> : plan.bg === 1 ? <RoomDay /> : <RoomNight f={f} />}
+      {plan.bg === 0 ? <RoomLiving /> : plan.bg === 1 ? <RoomDay /> : plan.bg === 2 ? <RoomNight f={f} /> : <WeddingBg f={f} variant={plan.bg} />}
       {plan.prop === 'jar' && <><Jar x={86} y={300} k={0.95} /><Jar x={452} y={300} k={0.8} /><Jar x={270} y={238} k={0.62} /></>}
       {plan.prop === 'phone' && <Phone x={452} y={292} f={f} />}
+      {plan.prop === 'envelope' && <Envelope x={452} y={300} f={f} />}
       {plan.prop === 'money' && <Money x={270} y={262} f={f} />}
       {chars.map((id, i) => {
         const x = xs[i], flip = i === chars.length - 1 && chars.length > 1;
-        const bob = breathe(f + i * 17, 1.4);
+        const bob = 0;
         if (id === 'selim')
-          return <Person key={id} x={x} y={434 + bob} s={0.82} pose="stand" flip={flip} {...SELIM}
+          return <Person key={id} x={x} y={434 + bob} s={chars.length > 3 ? 0.62 : 0.82} pose="stand" flip={flip} {...SELIM}
             blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
         if (id === 'baba')
-          return <Person key={id} x={x} y={434 + bob} s={0.82} pose="stand" flip={flip}
+          return <Person key={id} x={x} y={434 + bob} s={chars.length > 3 ? 0.62 : 0.82} pose="stand" flip={flip}
             skin="#96603a" ear="#7d4f2e" shirt="#e8e2d4" pants="#5c4a38" hair="#cfcfcf"
             long lungi="#8a7a68" glasses mustache="#cfcfcf"
             blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
         if (id === 'shashuri')
-          return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#e8e2d4" blouse="#8a7a68"
+          return <Woman key={id} x={x} y={428} s={chars.length > 3 ? 0.62 : 0.82} flip={flip} saree="#e8e2d4" blouse="#8a7a68"
             hair="#cfcfcf" skin="#96603a" glasses blink={blinkAt(f + i * 31)} mouth={speaking(id)} bob={bob} />;
-        return <Woman key={id} x={x} y={428} s={0.82} flip={flip} saree="#4a7a5c" blouse="#2C483B"
+        if (id === 'sakib')
+          return <Person key={id} x={x} y={434} s={chars.length > 3 ? 0.62 : 0.82} pose="stand" flip={flip} skin="#9A6238" ear="#8A5530" shirt="#2456a6" pants="#333a45" hair="#15110e" blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        if (id === 'mohajon' || id === 'chacha' || id === 'kazi')
+          return <Person key={id} x={x} y={434} s={chars.length > 3 ? 0.62 : 0.82} pose="stand" flip={flip} skin="#96603a" ear="#7d4f2e" shirt={id === 'mohajon' ? '#4a3a5c' : '#e8e2d4'} pants="#5c4a38" hair={id === 'mohajon' ? '#2b2118' : '#cfcfcf'} long lungi="#8a7a68" glasses={id !== 'mohajon'} mustache={id === 'mohajon' ? '#2b2118' : '#cfcfcf'} blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        if (id === 'kormochari')
+          return <Person key={id} x={x} y={434} s={chars.length > 3 ? 0.62 : 0.82} pose="stand" flip={flip} skin="#a06a3c" ear="#8A5530" shirt="#4a7a5c" pants="#3f4a3a" hair="#1b140f" blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        if (id === 'mim')
+          return <Woman key={id} x={x} y={428} s={chars.length > 3 ? 0.62 : 0.82} flip={flip} saree="#a41623" blouse="#7d0f1b" hair="#1b140f" blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        if (id === 'riya')
+          return <Woman key={id} x={x} y={428} s={chars.length > 3 ? 0.62 : 0.82} flip={flip} saree="#0f766e" blouse="#115e59" hair="#241610" blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        if (id === 'uposthapika')
+          return <Woman key={id} x={x} y={428} s={chars.length > 3 ? 0.62 : 0.82} flip={flip} saree="#7c2d5e" blouse="#5b2145" hair="#1b140f" smile blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        if (id === 'chachi' || id === 'chachi2' || id === 'sakibma')
+          return <Woman key={id} x={x} y={428} s={chars.length > 3 ? 0.62 : 0.82} flip={flip} saree={id === 'sakibma' ? '#e8e2d4' : id === 'chachi' ? '#6d4a8a' : '#b5543a'} blouse="#4a3560" hair={id === 'sakibma' ? '#cfcfcf' : '#2b2118'} glasses={id === 'sakibma'} blink={blinkAt(f + i * 31)} mouth={speaking(id)} />;
+        return <Woman key={id} x={x} y={428} s={chars.length > 3 ? 0.62 : 0.82} flip={flip} saree="#4a7a5c" blouse="#2C483B"
           hair="#1b140f" blink={blinkAt(f + i * 31)} mouth={speaking(id)} bob={bob} />;
       })}
       <rect x={60} y={648} width={420} height={30} rx={15} fill="#b5543a" opacity={0.3} />

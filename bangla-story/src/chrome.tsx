@@ -51,7 +51,7 @@ const Caption: React.FC<{ cap: Cap; len: number }> = ({ cap, len }) => {
   const out = interpolate(f, [len - 5, len], [1, 0], clamp);
   return (
     <div style={{ position: 'absolute', left: 0, right: 0, bottom: 96, display: 'flex', justifyContent: 'center', opacity: Math.min(1, sp) * out, transform: `translateY(${(1 - sp) * 14}px) scale(${0.92 + 0.08 * sp})` }}>
-      <div style={{ padding: '6px 20px', fontFamily: 'Hind', fontWeight: 700, fontSize: 30, lineHeight: 1.4, color: '#fff', textShadow: '0 2px 8px #000', textAlign: 'center', whiteSpace: 'nowrap' }}>
+      <div style={{ padding: '10px 22px', background: 'rgba(10,8,6,0.78)', borderRadius: 18, fontFamily: 'Hind', fontWeight: 700, fontSize: 30, lineHeight: 1.4, color: '#fff', textShadow: '0 2px 8px #000', textAlign: 'center', whiteSpace: 'nowrap' }}>
         {cap.who && <div style={{ fontSize: 14, fontWeight: 600, color: '#FFD11A', marginBottom: 2 }}>● {cap.who}</div>}
         {parse(cap.t)}
       </div>

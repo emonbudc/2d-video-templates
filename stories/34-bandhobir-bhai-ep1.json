@@ -1,0 +1,705 @@
+{
+ "title": "বান্ধবীর ভাই যখন বর | পর্ব ১",
+ "tag": "বর তো বান্ধবীর ভাই!",
+ "episode": "পর্ব ১",
+ "fps": 12,
+ "voices": {
+  "উপস্থাপিকা": {
+   "style": "female presenter",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 1.0
+  },
+  "মিম": {
+   "style": "young woman",
+   "fish_voice": "a776116d6eb04deba4cc5222cad3e6bd",
+   "fish_speed": 1.0
+  },
+  "রিয়া": {
+   "style": "young woman lively",
+   "fish_voice": "4546ef62b489481181bb182238209c2a",
+   "fish_speed": 1.0
+  },
+  "সাকিব": {
+   "style": "young man calm",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "মা": {
+   "style": "elderly mother",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.95
+  },
+  "বাবা": {
+   "style": "elderly father",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.95
+  },
+  "চাচি ১": {
+   "style": "middle-aged woman",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "চাচি ২": {
+   "style": "middle-aged woman",
+   "fish_voice": "26ffddd0172c407a9958bd4249e1e15b",
+   "fish_speed": 1.0
+  },
+  "বৃদ্ধ চাচা": {
+   "style": "elderly man",
+   "fish_voice": "87065d7b391f455e8514cdf6bd5a2029",
+   "fish_speed": 0.95
+  },
+  "মহাজন": {
+   "style": "stern man",
+   "fish_voice": "aa979ee9b71046499930a299103e83bc",
+   "fish_speed": 1.0
+  },
+  "কর্মচারী": {
+   "style": "young man",
+   "fish_voice": "e7c1eeb5267b45a2ac54780ad90f9243",
+   "fish_speed": 1.0
+  },
+  "সাকিবের মা": {
+   "style": "elderly mother",
+   "fish_voice": "c44f0ecc5bd0424d8a9b2a294d0e48e2",
+   "fish_speed": 0.95
+  },
+  "কাজি": {
+   "style": "elderly man formal",
+   "fish_voice": "147fe34378194dfa813911e8debff731",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 3,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "উপস্থাপিকা",
+     "ci": 0,
+     "text": "বিয়ের আসরে বরকে দেখে মিমের মুখ শুকিয়ে গেল।",
+     "style": "female presenter, warm storytelling, clear"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "তুমি? তুমি তো রিয়ার ভাই!",
+     "style": "young woman, emotional, emphatic, raised voice"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "হ্যাঁ। আজ আমিই বর।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "বান্ধবীর ভাই... এখন আমার বর?",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "উপস্থাপিকা",
+     "ci": 0,
+     "text": "এই বিয়েটা হওয়ার কথা ছিল না। সকালে সব ঠিক ছিল।",
+     "style": "female presenter, warm storytelling, clear"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 4,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "মিম, আজ তোকে পরীর মতো লাগছে। আমার ভাইয়া দেখলে...",
+     "style": "young woman, lively"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "তোর ভাইয়া দেখলে কী? সে তো আমাকে বোন ডাকে।",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "ডাকে বলেই বাঁচলি। নইলে কবে প্রপোজ করে বসত।",
+     "style": "young woman, lively"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "তোর ভাইয়ার দোকানের হিসাব মিলল? সেদিন বললি খাতায় গরমিল।",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "আর বলিস না। পঞ্চাশ হাজার টাকার হিসাব মিলছে না। ভাইয়া সারারাত জেগে খাতা দেখে, মা বকাবকি করে।",
+     "style": "young woman, lively"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "আজ আমার বিয়ে, আর তুই দোকানের হিসাব নিয়ে বসেছিস?",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "সরি সরি। আজ শুধু তুই আর তোর বর। বরটা কেমন রে?",
+     "style": "young woman, lively, questioning"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "ভালো। চাকরি করে, পরিবার ভালো। শুধু ওর বাবা যৌতুকের কথা তুলেছিল একবার, বাবা রাজি হয়নি।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "যৌতুক চায় যারা, তারা মানুষ না মিম।",
+     "style": "young woman, lively"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "বর নিজে বলেছে, বাবার কথায় সে নেই। বিশ্বাস করেছি।",
+     "style": "young woman, emotional"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 7,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "উপস্থাপিকা",
+     "ci": 0,
+     "text": "তিন মাস আগে মিমের বাবা হাসপাতালে ছিলেন।",
+     "style": "female presenter, warm storytelling, clear"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "রিয়া, অপারেশনের টাকা জোগাড় হলো না। মহাজন বলেছে আগের ঋণ শোধ না হলে আর দেবে না।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "ভাইয়াকে বলি?",
+     "style": "young woman, lively, questioning"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "না। তোর ভাইয়াকে বোন ডাকি, তার কাছে হাত পাতব না।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "উপস্থাপিকা",
+     "ci": -1,
+     "text": "পরদিন সকালে অচেনা নম্বর থেকে টাকা এলো।",
+     "style": "female presenter, warm storytelling, clear, presenter, mysterious, slow"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "text": "মিম, কে পাঠাল এই টাকা? নাম নেই, শুধু লেখা \"বাবার জন্য\"।",
+     "style": "elderly mother, worried, questioning"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "জানি না মা। যে পাঠিয়েছে, সে নাম চায়নি।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "উপস্থাপিকা",
+     "ci": 0,
+     "text": "সেই টাকার কথা মিম আজও জানে না। কিন্তু একজন জানে।",
+     "style": "female presenter, warm storytelling, clear"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 1,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "text": "তিনশো মানুষের রান্না হয়ে গেছে। গরুটা ধার করে কিনেছ, টাকা শোধ হবে কী করে?",
+     "style": "elderly mother, worried, questioning"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "মেয়ের বিয়ে বলে কথা। ঋণ শোধ হয়ে যাবে, মিম চাকরি পেলে আমাদের আর চিন্তা নেই।",
+     "style": "elderly father, emotional"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "text": "মেয়েটা তিনবার ইন্টারভিউ দিল, একবারও হলো না।",
+     "style": "elderly mother, worried"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "হবে। আমার মেয়ে হার মানার মেয়ে না। আজ ওর হাসিমুখ দেখলেই আমার সব ঋণ শোধ।",
+     "style": "elderly father, emotional"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 4,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "মনে আছে মিম, ক্লাস সিক্সে তুই আমার টিফিন খেয়ে ফেলেছিলি?",
+     "style": "young woman, lively, questioning"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "আর তুই ভাইয়াকে বলে দিয়েছিলি। সাকিব ভাইয়া পরদিন দুটো টিফিন এনেছিল, একটা তোর, একটা আমার।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "ভাইয়া তখন থেকেই তোকে বোনের মতো দেখে।",
+     "style": "young woman, lively"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "সেই বোন আজ অন্যের বউ হতে যাচ্ছে।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "অন্যের না মিম, নিজের মানুষের। দেখিস, সুখী হবি।",
+     "style": "young woman, lively"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 5,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "হ্যালো বেয়াই সাহেব, বর রওনা দিয়েছে তো? ...কী বললেন? আসবে না? যৌতুক আরও দুই লাখ?",
+     "style": "elderly father, emotional, questioning"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "আমি মেয়ের বাবা, ভিখারি না! তিনশো মানুষ খেতে বসেছে, এখন আমি মুখ দেখাব কী করে?",
+     "style": "elderly father, emotional, tearful, trembling"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "text": "ওগো চুপ করো, মিম শুনতে পাবে।",
+     "style": "elderly mother, worried"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "আমি শুনেছি মা, সব শুনেছি।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "মা রে, আমার জন্যই তোর এই সর্বনাশ।",
+     "style": "elderly father, emotional, tearful, trembling"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "বাবা কাঁদবে না। যে টাকার জন্য আসে না, তার ঘরে আমি যেতামও না। বিয়ে না হলে না হবে। মানুষের কথায় আমার জীবন থামবে না।",
+     "style": "young woman, emotional, tearful, trembling"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "text": "লোকে কী বলবে মিম?",
+     "style": "elderly mother, worried, questioning"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "লোকে আজ বলবে, কাল ভুলে যাবে। কিন্তু যৌতুক দিয়ে বিয়ে করলে সারাজীবন শুনতে হতো।",
+     "style": "young woman, emotional"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 5,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "চাচি ১",
+     "ci": 0,
+     "text": "বর পালাইছে? মেয়ের নিশ্চয়ই কোনো দোষ আছে।",
+     "style": "middle-aged woman, gossiping, questioning"
+    },
+    {
+     "speaker": "চাচি ২",
+     "ci": 0,
+     "text": "এত পড়াশোনা করাইলে এমনই হয়। চাকরি খোঁজে, বিয়ে ভাঙে।",
+     "style": "middle-aged woman, taunting"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "চাচি, দোষ বরের। যৌতুক চেয়ে পালিয়েছে। আমার বান্ধবীর নামে একটা কথা বলবেন না।",
+     "style": "young woman, lively"
+    },
+    {
+     "speaker": "চাচি ১",
+     "ci": 0,
+     "text": "তুমি তো বলবেই, তোমারই বান্ধবী।",
+     "style": "middle-aged woman, gossiping"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "রিয়া থাম। যার যা বলার বলুক। আমি কারো কথায় মাথা নিচু করব না।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "বৃদ্ধ চাচা",
+     "ci": 0,
+     "text": "মা, তুমি ঠিক করেছ। যৌতুকের বিয়ে বিয়ে না, সওদা। আল্লাহ তোমার জন্য ভালো কিছু রেখেছেন।",
+     "style": "elderly man, wise, gentle"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 5,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "মহাজন",
+     "ci": 0,
+     "text": "হ্যালো, বিয়ে তো ভাঙল শুনলাম। আমার টাকার কী হবে?",
+     "style": "stern moneylender, threatening, questioning"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "ভাই, একটু সময় দেন। মেয়ে চাকরি পেলেই...",
+     "style": "elderly father, emotional"
+    },
+    {
+     "speaker": "মহাজন",
+     "ci": 0,
+     "text": "সময় আমি অনেক দিয়েছি। সাত দিন। এর মধ্যে পঞ্চাশ হাজার না পেলে বাড়ির দলিল আমার।",
+     "style": "stern moneylender, threatening"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "বাবা, কার ফোন? ...মহাজন? পঞ্চাশ হাজার?",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "মা, তুই এসব নিয়ে ভাবিস না।",
+     "style": "elderly father, emotional"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "ভাবব বাবা। এই বাড়ি আমারও। সাত দিনে আমি কিছু একটা করবই।",
+     "style": "young woman, emotional"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 6,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "কর্মচারী",
+     "ci": 0,
+     "text": "ভাই, খাতার পঞ্চাশ হাজার এখনো মিলল না।",
+     "style": "young man, curious"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "মিলবে। হিসাব ভুল হয়, মানুষ ভুল হয় না।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "কর্মচারী",
+     "ci": 0,
+     "text": "নীল খামটা ড্রয়ারে রাখলেন, ওতে কী আছে ভাই?",
+     "style": "young man, curious, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "ওটা হিসাবের বাইরের হিসাব। সময় হলে জানবি।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "কর্মচারী",
+     "ci": 0,
+     "text": "আজ রিয়ার বান্ধবীর বিয়ে, যাবেন না?",
+     "style": "young man, curious, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "যাব। দোকান বন্ধ করে যাব। মিমকে বোন ডাকি, ওর বিয়েতে না গেলে হয়?",
+     "style": "young man, calm, firm, questioning"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "ভাইয়া সর্বনাশ! মিমের বর পালিয়েছে, যৌতুকের জন্য! বাবা কাঁদছে, চাচিরা কথা শোনাচ্ছে, মিম চুপ।",
+     "style": "young woman, lively, tearful, trembling"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "আমি আসছি। মিমকে বলিস মাথা নিচু না করতে।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "কর্মচারী",
+     "ci": 0,
+     "text": "ভাই, দোকান?",
+     "style": "young man, curious, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "দোকান কালও থাকবে। আজ মানুষের পাশে দাঁড়ানোর দিন।",
+     "style": "young man, calm, firm"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 3,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "উপস্থাপিকা",
+     "ci": 0,
+     "text": "বিশ মিনিট পর গেটে দাঁড়াল সাকিব। গায়ে কাজের শার্ট, পকেটে নীল খাম।",
+     "style": "female presenter, warm storytelling, clear"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "চাচা, একটা কথা বলি? আপনি রাজি থাকলে আমি মিমকে বিয়ে করব। আজই, এখনই।",
+     "style": "young man, calm, firm, questioning"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "ভাইয়া! তুমি তো ওকে বোনের মতো দেখতে!",
+     "style": "young woman, lively, emphatic, raised voice"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "দেখতাম। আজ থেকে দেখব না।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "বাবা",
+     "ci": 0,
+     "text": "বাবা, তুমি তো জানো আমাদের অবস্থা। ঋণের বোঝা, মেয়ের চাকরি হয়নি, আজ আবার এই অপমান...",
+     "style": "elderly father, emotional"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "জানি চাচা, জেনেই বলছি। তবে শর্ত একটাই, সিদ্ধান্তটা মিমের। জোর করে কিছু হবে না।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "text": "বাবা, তোমার মা রাজি হবে?",
+     "style": "elderly mother, worried, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "মাকে আমি বোঝাব চাচি। আমার মা মানুষ চেনে।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "কেন করছ এটা? দয়া?",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "দয়া হলে কাল করতাম। আজ করছি কারণ আজ তোমার পাশে দাঁড়ানোর সময়। কারণটা একদিন বলব, যেদিন তুমি নিজে জানতে চাইবে।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "আর যদি কোনোদিন জানতে না চাই?",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "তাহলে কোনোদিনই বলব না। তবু পাশে থাকব।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "আমার চাকরি নেই, বাবার ঋণ আছে, আজ বিয়ে ভেঙেছে। সব জেনেও?",
+     "style": "young woman, emotional, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "সব জেনেই। মানুষকে তার খারাপ দিনে চিনতে হয় মিম।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "...আমি রাজি।",
+     "style": "young woman, emotional, অনেকক্ষণ চুপ"
+    },
+    {
+     "speaker": "বৃদ্ধ চাচা",
+     "ci": 0,
+     "text": "আলহামদুলিল্লাহ। এই তো মানুষের মতো মানুষ।",
+     "style": "elderly man, wise, gentle"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 1,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "মা, একটা কথা বলি। রাগ করো না।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "সাকিবের মা",
+     "ci": 0,
+     "text": "তুই বিয়ে করছিস শুনলাম। মেয়েটা কে?",
+     "style": "elderly mother, firm then soft, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "রিয়ার বান্ধবী মিম। বর যৌতুকের জন্য পালিয়েছে।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "সাকিবের মা",
+     "ci": 0,
+     "text": "আর তুই সম্মান বাঁচাতে রাজি হলি?",
+     "style": "elderly mother, firm then soft, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "সম্মান না মা। মানুষটাকে চিনি। ও মাথা নিচু করার মেয়ে না, আর আমি ওকে মাথা নিচু করতে দেব না।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "সাকিবের মা",
+     "ci": 0,
+     "text": "...বউমাকে নিয়ে বাড়ি আয়। আমি দেখব আমার ছেলে কাকে বেছে নিল।",
+     "style": "elderly mother, firm then soft"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "ভাইয়া, মা রাজি?",
+     "style": "young woman, lively, questioning"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "মা রাজি। এখন শুধু মিমের মন রাজি হলেই হয়।",
+     "style": "young man, calm, firm"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/28-wedding-hall.svg",
+   "bgn": 3,
+   "chars": [],
+   "lines": [
+    {
+     "speaker": "কাজি",
+     "ci": 0,
+     "text": "কবুল?",
+     "style": "elderly man, formal, questioning"
+    },
+    {
+     "speaker": "মিম",
+     "ci": 0,
+     "text": "কবুল।",
+     "style": "young woman, emotional"
+    },
+    {
+     "speaker": "সাকিব",
+     "ci": 0,
+     "text": "কবুল।",
+     "style": "young man, calm, firm"
+    },
+    {
+     "speaker": "রিয়া",
+     "ci": 0,
+     "text": "ভাইয়ার পকেটে নীল খাম? ওটা তো সকালে দোকানের ড্রয়ারে ছিল। হিসাবের বাইরের হিসাব মানে কী?",
+     "style": "young woman, lively, questioning"
+    },
+    {
+     "speaker": "উপস্থাপিকা",
+     "ci": 0,
+     "text": "বিয়ে হয়ে গেল। কিন্তু সাকিব এক কথায় রাজি হলো কেন? নীল খামে কী আছে? দোকানের পঞ্চাশ হাজার গরমিলের সঙ্গে এর সম্পর্ক কী? আপনাদের কী মনে হয়, কমেন্টে লিখুন। পর্ব ২ কাল রাত ৯টায়।",
+     "style": "female presenter, warm storytelling, clear, questioning"
+    }
+   ]
+  }
+ ]
+}

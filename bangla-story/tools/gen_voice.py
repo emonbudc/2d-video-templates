@@ -11,7 +11,7 @@ work = root / "voice-parts"; work.mkdir(exist_ok=True)
 
 SPEED = 1.10  # owner default speed
 CHAR_ID = {"03-ma": "shashuri", "02-nusrat": "nazma", "01-rafik": "selim", "04-baba": "baba"}
-SPEAKER_ID = {"শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator", "শারমিন": "nazma", "হারুন": "selim", "মা": "shashuri", "বাবা": "baba", "ইমন": "selim", "জুঁই": "nazma", "দোকানদার": "baba", "আব্দুল জলিল": "baba"}
+SPEAKER_ID = {"উপস্থাপিকা": "uposthapika", "মিম": "mim", "রিয়া": "riya", "সাকিব": "sakib", "চাচি ১": "chachi", "চাচি ২": "chachi2", "বৃদ্ধ চাচা": "chacha", "মহাজন": "mohajon", "কর্মচারী": "kormochari", "সাকিবের মা": "sakibma", "কাজি": "kazi", "শাশুড়ি": "shashuri", "নাজমা": "nazma", "সেলিম": "selim", "বর্ণনাকারী": "narrator", "শারমিন": "nazma", "হারুন": "selim", "মা": "shashuri", "বাবা": "baba", "ইমন": "selim", "জুঁই": "nazma", "দোকানদার": "baba", "আব্দুল জলিল": "baba"}
 
 def tts(text, voice, speed, out):
     # s3-pro-free rejects custom prosody.speed (400 since 2026-12-25); omit prosody.
@@ -58,7 +58,7 @@ for si, scene in enumerate(story["scenes"]):
         if name in CHAR_ID and CHAR_ID[name] not in chars:
             chars.append(CHAR_ID[name])
     scene_text = " ".join(l["text"] for l in scene["lines"])
-    prop = ("jar" if any(k in scene_text for k in ["আচার", "বয়াম"]) else
+    prop = ("envelope" if "খাম" in scene_text else "jar" if any(k in scene_text for k in ["আচার", "বয়াম"]) else
             "phone" if any(k in scene_text for k in ["ফোন", "অনলাইন", "ছবি"]) else
             "money" if any(k in scene_text for k in ["টাকা", "লাভ", "বেতন", "ভাড়া", "মোহর", "পয়সা", "দেনা"]) else "none")
     for li, line in enumerate(scene["lines"]):
@@ -77,7 +77,7 @@ for si, scene in enumerate(story["scenes"]):
         pause = 0.55 if li == len(scene["lines"]) - 1 else 0.35
         parts.append(("silence", pause)); t += pause
     scenes.append({"s": round(s_start, 2), "e": round(t, 2), "chars": chars,
-                   "prop": prop, "bg": si % 3})
+                   "prop": prop, "bg": scene.get("bgn", si % 3)})
 
 total = round(t + 1.2, 2)
 # concat with silences
