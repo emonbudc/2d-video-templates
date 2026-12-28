@@ -1,0 +1,599 @@
+{
+ "title": "এয়ারপোর্টে শেষ দেখা",
+ "tag": "মা বললেন তাড়াতাড়ি ফিরিস, ছেলে জানত ফেরা হবে না!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, sobbing, holding son",
+     "text": "তাড়াতাড়ি ফিরিস বাবা! বেশি দিন থাকিস না ওখানে!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, tearful, whispering aside",
+     "text": "মা জানে না, ফেরা হবে না অনেক বছর..."
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "বিদায়ের সেই রাতে ছেলে মাকে সত্যিটা বলতে পারল না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, crying, promising",
+     "text": "আসব মা, খুব তাড়াতাড়ি ফিরে আসব আমি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/24-rainy-road.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "বৃষ্টির রাতে বাসটা ছেড়ে গেল শহরের দিকে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, crying, holding umbrella",
+     "text": "তুমি চলে গেলে, আমি একা কীভাবে থাকব বলো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, from window",
+     "text": "জুঁই, মা-বাবাকে দেখে রেখো আমার হয়ে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বৃষ্টির পানিতে মিশে গেল সবার চোখের পানি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/16-city-road.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "শহরের রাস্তা পেরিয়ে ইমন পৌঁছল বিমানবন্দরে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, nervous, whispering",
+     "text": "এই টিকিটটাই এখন আমার ভাগ্য বদলে দেবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "হাতে টিকিট, বুকে মায়ের মুখটা ভাসছিল বারবার।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, praying",
+     "text": "আল্লাহ, মাকে ভালো রেখো আমি না ফেরা পর্যন্ত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "বাড়িতে মা সারারাত ঘুমাতে পারলেন না সেদিন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, whispering, crying",
+     "text": "বাবা, তুই এখন আকাশে, আমি মাটিতে একা।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, soft, comforting",
+     "text": "ছেলে গেছে আমাদের ভালোর জন্যই রাজিয়া।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "মা ছেলের বালিশটা বুকে চেপে শুয়ে রইলেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/03-computer-dokan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "প্রবাসে প্রথম মাসেই ইমন ভিডিও কল করল বাড়িতে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, on phone",
+     "text": "মা, আমি ভালো আছি, তুমি চিন্তা করো না।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling through tears",
+     "text": "তোর মুখটা দেখলেই মনটা শান্ত হয় বাবা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পর্দার ওপারে দুজনেই লুকিয়ে চোখ মুছল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "প্রবাসের ছোট্ট ঘরে ইমন নিজে রান্না করত রোজ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tired, whispering",
+     "text": "মায়ের হাতের ভাতের গন্ধটা আজও নাকে লাগে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, on phone",
+     "text": "আজ মা তোমার পছন্দের তরকারি রেঁধেছেন জানো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ফোনের ওপারের খবরে ইমনের গলা ধরে এলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "বাড়িতে মা প্রতিদিন সন্ধ্যায় দরজায় দাঁড়িয়ে থাকতেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, gentle, sad",
+     "text": "রাজিয়া, রোজ দরজায় দাঁড়িয়ে কী দেখো তুমি?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, hopeful, tearful",
+     "text": "মনে হয় বাবা হঠাৎ এসে ডাক দেবে, মা!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "অপেক্ষাটাই হয়ে উঠল মায়ের প্রতিদিনের কাজ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/15-rail-station.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "দুই বছর গেল, ছুটি মিলল না ইমনের কিছুতেই।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, frustrated, emotional",
+     "text": "মা, এবারও আসতে পারলাম না, মাফ করে দিও।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, hiding pain, soft",
+     "text": "আসিস বাবা, যখন পারিস তখনই আসিস তুই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মা কষ্টটা লুকিয়ে হাসলেন ফোনের এপারে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "শীতের এক সকালে মা অসুস্থ হয়ে পড়লেন হঠাৎ।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, panicked, crying",
+     "text": "মা খুব অসুস্থ, তুমি যেভাবেই হোক এসো এবার!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stunned, shouting",
+     "text": "আমি আসছি জুঁই! মাকে বলো আমি আসছি!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense, emotional storytelling",
+     "text": "সেদিনই ইমন টিকিট কাটল সব ছেড়ে দিয়ে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/16-city-road.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ফেরার পথে প্রতিটা মুহূর্ত যেন বছর হয়ে গেল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, praying, trembling",
+     "text": "আল্লাহ, মাকে আর একবার দেখতে দাও আমাকে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "বিমানের জানালায় ইমন শুধু মায়ের মুখই দেখল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, whispering, crying",
+     "text": "মা, বলেছিলাম তাড়াতাড়ি ফিরব, দেরি হয়ে গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "ভোরে বাসস্ট্যান্ডে নেমে ইমন দৌড় দিল বাড়ির দিকে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, stunned, crying",
+     "text": "বাবা, তুই এসেছিস? তোর মা তোর নামই ডাকছে!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, sobbing, running",
+     "text": "বাবা, মা কোথায়? আমাকে মায়ের কাছে নাও!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বাবা-ছেলে ছুটল বাড়ির পথে প্রাণপণে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, weak, smiling",
+     "text": "বাবা, তুই এসেছিস? বলেছিলাম তাড়াতাড়ি ফিরিস।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, sobbing, holding mother",
+     "text": "মা, আমি এসেছি, আর কোথাও যাব না তোমাকে ছেড়ে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মা কাঁপা হাতে ছেলের মাথায় হাত বুলিয়ে দিলেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "style": "middle-aged woman, tearful, relieved",
+     "text": "মা, আপনার অপেক্ষা আজ শেষ হলো অবশেষে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "কয়েকদিন পর মা উঠানে বসে হাসলেন আবার।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, happy, gentle",
+     "text": "ছেলে পাশে থাকলে ওষুধ লাগে না বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, reflective, emotional",
+     "text": "টাকা অনেক পাঠিয়েছি মা, সময়টা পাঠাতে পারিনি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "উঠানের রোদে মায়ের মুখটা উজ্জ্বল হয়ে উঠল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "মা বলেছিলেন তাড়াতাড়ি ফিরিস — ছেলে ফিরল অনেক বছর পর, মায়ের অসুখের খবরে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "প্রবাসী ভাইয়েরা, মা-বাবা অপেক্ষা করছেন আপনার জন্য।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "দেরি হওয়ার আগেই আজ মাকে ফোন করবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, কতদিন ধরে মাকে দেখেন না আপনি।"
+    }
+   ]
+  }
+ ]
+}
