@@ -1,0 +1,594 @@
+{
+ "title": "মায়ের শালটা কোথায়",
+ "tag": "শাশুড়ির ৩০ বছরের শাল উধাও, দোষ পড়ল বউয়ের ঘাড়ে!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, shouting, hurt, accusing",
+     "text": "আমার শালটা তুমি বেচে দিলে, বউমা?"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, tearful, stunned",
+     "text": "মা, আমি বেচিনি! বিশ্বাস করুন আমাকে!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense, emotional storytelling",
+     "text": "শীতের ভোরে উঠানে ঝড় উঠল একটা শাল নিয়ে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, shocked, confused",
+     "text": "মা, কী বলছ তুমি? জুঁই কেন বেচবে শাল?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "শালটা রাজিয়া চাচীর মা দিয়েছিলেন বিয়ের সময়।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, nostalgic, tearful",
+     "text": "ত্রিশ বছর ধরে শালটা আমার গায়ে, মায়ের স্মৃতি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, soft, listening",
+     "text": "মা, শালটার পাড়টা তো ছিঁড়ে গেছে একদম।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, firm, emotional",
+     "text": "ছেঁড়া হলেও ওটা আমার মায়ের হাতের ছোঁয়া।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সেদিন রান্নাঘরে জুঁই ভাবী চুপচাপ টাকা গুনলেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, whispering, determined",
+     "text": "সংসারের টাকা থেকে অল্প অল্প জমিয়েছি আমি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "মায়ের শালটা সারিয়ে চমকে দেবেন, এই ছিল পরিকল্পনা।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, soft, smiling to herself",
+     "text": "নতুন পাড় লাগালে মা কত খুশি হবেন দেখে!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন জুঁই ভাবী শালটা নিয়ে বাজারে গেলেন একা।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, nervous, hurrying",
+     "text": "দর্জি ভাই যেন যত্ন করে সারিয়ে দেন শালটা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "পাড়ার এক মহিলা দূর থেকে সব দেখে ফেললেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "ominous storytelling",
+     "text": "সেই দেখাটাই পরে আগুন হয়ে ছড়িয়ে পড়ল পাড়ায়।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/22-tea-stall.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "চায়ের দোকানে কথা উঠল, বউ নাকি শাল বেচেছে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, ashamed, quiet",
+     "text": "লোকে বলছে বউমা শালটা বাজারে বেচে দিয়েছে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, hurt, defensive",
+     "text": "বাবা, জুঁই এমন কাজ কখনো করতে পারে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "কিন্তু সন্দেহের বীজ ততক্ষণে সবার মনে ঢুকে গেছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, pleading, confused",
+     "text": "জুঁই, শালটা কোথায়, সত্যি করে বলো আমাকে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, tearful, holding back",
+     "text": "আর দুটো দিন সময় দাও, সব বলব তোমাকে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, hurt, turning away",
+     "text": "দুই দিন কেন, বউমা? সত্যি বলতে ভয় কীসের?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad storytelling",
+     "text": "জুঁই ভাবীর চুপ থাকাটাই সবার কাছে দোষ হয়ে গেল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "রাতে জুঁই ভাবী একা কাঁদলেন, কাউকে কিছু বললেন না।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, crying, whispering",
+     "text": "চমকটা নষ্ট হলে মায়ের হাসিটাই হারিয়ে যাবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "দর্জির দোকানে শীতের কাজের চাপ, দেরি হচ্ছিল রোজ।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, praying, tearful",
+     "text": "আল্লাহ, মায়ের মনটা যেন ভেঙে না যায় আমার জন্য।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "পরদিন ভোরে রাজিয়া চাচী শীতে কাঁপছিলেন উঠানে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, caring, offering own shawl",
+     "text": "মা, আমার শালটা গায়ে দিন, ঠান্ডা লাগবে আপনার।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, hurt, refusing",
+     "text": "থাক বউমা, যার শাল নেই তার শীতই সঙ্গী।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "কথাটা জুঁই ভাবীর বুকে ছুরির মতো বিঁধল সেদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "রান্নাঘরে ইমন ভাই পেলেন একটা ছোট্ট খাতা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, surprised, reading",
+     "text": "এ কী! জুঁই মাসের পর মাস টাকা জমিয়েছে!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "খাতার শেষ পাতায় লেখা, মায়ের শাল সারানোর টাকা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, ashamed",
+     "text": "আমি ওকে সন্দেহ করলাম, আর ও মায়ের জন্য কাঁদছে!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ইমন ভাই ছুটে গেলেন বাজারের দর্জির দোকানে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, urgent, pleading",
+     "text": "ভাই, মায়ের শালটা আজই তৈরি করে দিন দয়া করে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "দর্জি বললেন, বউমা আগেই অর্ধেক টাকা দিয়ে গেছেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, grateful",
+     "text": "বাকিটা আমি দিলাম, শালটা যত্নে বাঁধুন ভাই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সন্ধ্যায় ইমন ভাই বাড়ি ফিরলেন একটা প্যাকেট হাতে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, surprised, curious",
+     "text": "কী এনেছিস বাবা, প্যাকেটে কী আছে ওটা?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, soft",
+     "text": "মা, তোমার হারানো জিনিসটাই ফিরে এসেছে আজ।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "style": "middle-aged woman, nervous, tearful",
+     "text": "মা, প্যাকেটটা খুলে দেখুন একবার নিজের হাতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "প্যাকেট খুলতেই বেরিয়ে এলো সেই পুরনো শালটা।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, astonished, tearful",
+     "text": "আমার শাল! নতুন পাড় লাগানো, এত সুন্দর!"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, crying, relieved",
+     "text": "মা, বেচিনি আমি, সারাতে দিয়েছিলাম চুপিচুপি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, apologetic, crying",
+     "text": "আমাকে ক্ষমা করো বউমা, আমি ভুল বুঝেছি তোমাকে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "রাজিয়া চাচী শালটা জুঁই ভাবীর গায়ে জড়িয়ে দিলেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, loving, firm",
+     "text": "আজ থেকে শালটা তোমার, তুমিই আমার মেয়ে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, emotional, smiling through tears",
+     "text": "মা, শালটা আপনার গায়েই মানায় সবচেয়ে বেশি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "শাশুড়ি আর বউয়ের চোখের পানিতে ধুয়ে গেল ভুল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "যাচাই না করে দোষ দিলে সম্পর্ক ভাঙে নীরবে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি কি কখনো ভুল বুঝে কাউকে কষ্ট দিয়েছেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "সত্যি জানার আগে দোষ দেওয়া কি ঠিক হয়েছে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, আপনার জীবনে এমন ঘটেছে কিনা।"
+    }
+   ]
+  }
+ ]
+}
