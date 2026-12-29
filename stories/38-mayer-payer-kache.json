@@ -1,0 +1,604 @@
+{
+ "title": "মায়ের পায়ের কাছে",
+ "tag": "প্রথম বেতনটা ছেলে রাখল মায়ের পায়ের কাছে!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sobbing, kneeling",
+     "text": "মা, প্রথম বেতনটা তোমার পায়ের কাছে রাখলাম!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, stunned, crying",
+     "text": "বাবা, এত টাকা আমার পায়ের কাছে কেন রে?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "সেদিন উঠানভরা মানুষের চোখে পানি এসেছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, firm",
+     "text": "এই টাকার আসল মালিক তুমিই মা, আমি না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "তিন বছর ইমন চাকরি খুঁজেছে, পায়নি কোথাও।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, worried, soft",
+     "text": "আজও ইন্টারভিউ থেকে খালি হাতে ফিরলে?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, ashamed, quiet",
+     "text": "জুঁই, নিজের মুখ দেখাতে লজ্জা লাগে এখন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ঘরের কোণে বসে ছেলেটা চুপ করে থাকত।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পাড়ার লোকে বলত, পড়াশোনা করে লাভ কী হলো?"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, hurt, defending son",
+     "text": "আমার ছেলে একদিন ঠিক দাঁড়াবে, দেখবেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, soft, hopeful",
+     "text": "আল্লাহর ওপর ভরসা রাখ বাবা, দিন আসবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "মায়ের দোয়াই ছিল ইমনের একমাত্র পুঁজি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "মা নিজের সোনার চুড়ি বেচে ছেলেকে শহরে পাঠালেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, shocked, crying",
+     "text": "মা, তোমার বিয়ের চুড়ি বেচে দিলে আমার জন্য?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling through tears",
+     "text": "চুড়ি দিয়ে কী হবে বাবা, তুই দাঁড়ালেই হলো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "খালি হাত দুটো লুকিয়ে মা হাসলেন সেদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/16-city-road.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "শহরের রাস্তায় ইমন ঘুরল এক অফিস থেকে আরেক অফিসে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tired, whispering",
+     "text": "মা, তোমার দোয়া থাকলে এবার হবেই ইনশাআল্লাহ।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "শেষ ইন্টারভিউয়ের দিন বুক কাঁপছিল তার।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, anxious, on phone",
+     "text": "খবর পেলে জানিও, মা জায়নামাজে বসে আছেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/19-office-room.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "একদিন অফিস থেকে ফোন এলো সুখবর নিয়ে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, stunned, shouting with joy",
+     "text": "জুঁই! চাকরিটা হয়ে গেছে! মাকে বলো তাড়াতাড়ি!"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, crying, grateful",
+     "text": "আলহামদুলিল্লাহ! আমার দোয়া কবুল হলো বাবা!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm, emotional",
+     "text": "ফোনের দুই পাশেই সেদিন কান্না আর হাসি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "প্রথম মাসের বেতন হাতে পেয়ে ইমন আগে মসজিদে গেল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, crying in prayer",
+     "text": "আল্লাহ, মায়ের দোয়ার বরকতেই আজ এই দিন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "সিজদায় মাথা রেখে ছেলেটা অনেকক্ষণ কাঁদল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tearful, resolved",
+     "text": "প্রথম টাকাটা মায়ের কাছেই যাবে সবার আগে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "বেতনের খামটা বুকে চেপে ইমন বাসে উঠল গ্রামের দিকে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, excited, on phone",
+     "text": "মা সকাল থেকে দরজায় দাঁড়িয়ে তোমার অপেক্ষায়!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, smiling",
+     "text": "আজ মাকে এমন সারপ্রাইজ দেব, জুঁই দেখো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বাসের জানালায় গ্রামের মাঠ দেখে চোখ ভিজল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বাড়ি পৌঁছে ইমন সোজা মায়ের পায়ের কাছে বসল।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, trembling, crying",
+     "text": "বাবা, পা ছাড়, মানুষ কী বলবে বল তো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, sobbing, holding feet",
+     "text": "মা, তোমার পায়ের কাছেই আমার জান্নাত।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "উঠানের সবাই তখন নীরবে চোখ মুছছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, crying, proud",
+     "text": "আমার ছেলে টাকা না, মায়ের দোয়া কামাই করেছে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, wise, tearful",
+     "text": "এই টাকা দিয়ে আগে তোর বাবার ঋণ শোধ কর।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, grateful, soft",
+     "text": "মা, তুমি যা বলবে, তাই হবে ইনশাআল্লাহ।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "মা খামটা বুকে চেপে দোয়া পড়লেন ছেলের জন্য।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "পরদিন বাজারে গিয়ে ইমন বাবার সব ঋণ শোধ করল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, soft",
+     "text": "যারা হাসত, তারাই আজ তোমার প্রশংসা করছে!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, humble, quiet",
+     "text": "মানুষের কথায় কী আসে যায় জুঁই, মা খুশি তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বাজারের লোকে বলল, মায়ের দোয়ার জোর এমনই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "কয়েক মাস পর ইমন মায়ের জন্য নতুন চুড়ি কিনল।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, stunned, crying",
+     "text": "বাবা, আবার সোনার চুড়ি? এত খরচ কেন রে?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, smiling",
+     "text": "যে হাত খালি হয়েছিল আমার জন্য, সেই হাত সাজাব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মা চুড়ি পরা হাত দুটো দেখে কেঁদে ফেললেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জুমার দিন মসজিদে ইমন সবার কাছে মায়ের জন্য দোয়া চাইল।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, soft, proud",
+     "text": "ছেলেটা বড় হয়েছে, মাকে ভোলেনি একদিনও।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling, gentle",
+     "text": "আমার ছেলের জন্য দোয়া করবেন সবাই, এইটুকুই চাই।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "মায়ের মুখের হাসিটাই ছিল ইমনের আসল বেতন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "প্রথম বেতনটা সে রাখল মায়ের পায়ের কাছে — কারণ জান্নাত ওখানেই।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার প্রথম বেতনটা কার হাতে তুলে দিয়েছিলেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "মা বেঁচে থাকতে তাঁর পায়ের কাছে বসবেন তো আজ?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, মায়ের দোয়া আপনার জীবনে কী বদলেছে।"
+    }
+   ]
+  }
+ ]
+}
