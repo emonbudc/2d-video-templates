@@ -1,0 +1,614 @@
+{
+ "title": "ধার শোধের প্রতিশ্রুতি",
+ "tag": "বছরের শেষ দিনে বাবার ধার শোধ না হলে মুখ দেখাবেন কী করে!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, shouting, hurt, accusing",
+     "text": "আজ বছরের শেষ দিন, আমার টাকাটা কই, ইমন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stunned, pleading",
+     "text": "বাবা, আজই শোধ করব, কথা দিলাম তোমাকে!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense, emotional storytelling",
+     "text": "কুয়াশা ভোরে উঠানে ঝড় উঠল একটা ধার নিয়ে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, worried, trying to calm",
+     "text": "থামো তোমরা, পাড়ার লোক শুনছে সব কথা!"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "এক বছর আগে ইমন ভাই ছোট্ট মুদি দোকান খুললেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, hopeful, earnest",
+     "text": "বাবা, বিশ হাজার টাকা ধার দাও, দোকানটা দাঁড় করাই।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, firm, trusting",
+     "text": "বছরের শেষ দিনে শোধ করবি, কথা দিলি তো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, sincere",
+     "text": "কথা দিলাম বাবা, এক টাকাও বাকি থাকবে না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "হাটে মাল কিনতে গিয়ে ইমন ভাই ঠকে গেলেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, shocked, dismayed",
+     "text": "পচা আলু দিয়ে গেল পাইকার, সব টাকা গেল!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad storytelling",
+     "text": "লোকসানে দোকানের তাক খালি হতে লাগল রোজ।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, worried, soft",
+     "text": "এভাবে চললে বাবার ধার শোধ হবে কী করে?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/22-tea-stall.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "চায়ের দোকানে কথা উঠল, ছেলে ধার মেরে দেবে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, ashamed, quiet",
+     "text": "লোকে বলছে আমার ছেলে নাকি টাকা মেরে দেবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "কথাটা জলিল চাচার বুকে কাঁটার মতো বিঁধল।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, firm, defending son",
+     "text": "আমার ছেলে এমন নয়, সময় হলেই দেখবে সবাই।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, ashamed, avoiding eyes",
+     "text": "বাবা, আর কটা দিন সময় দাও আমাকে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, hurt, stern",
+     "text": "কথার দাম না থাকলে মানুষের দাম থাকে না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "sad storytelling",
+     "text": "ইমন ভাই মাথা নিচু করে বেরিয়ে গেলেন ঘর থেকে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "style": "middle-aged woman, tearful, encouraging",
+     "text": "হাল ছেড়ো না, আমরা দুজনে মিলে পারব ইনশাআল্লাহ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "রান্নাঘরে জুঁই ভাবী চুপচাপ হিসাব মেলালেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, determined, whispering",
+     "text": "সংসারের খরচ কমিয়ে প্রতিদিন কিছু জমাব আমি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "মাছের বদলে ডাল, নতুন শাড়ির বদলে পুরনোটাই চলল।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, soft, smiling to herself",
+     "text": "বাবার মুখের হাসির চেয়ে বড় কিছু নেই আমার কাছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/14-grocery-shop.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ইমন ভাই ভোর থেকে রাত পর্যন্ত দোকান খোলা রাখলেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tired but hopeful",
+     "text": "আর মাত্র পাঁচ হাজার বাকি, আল্লাহ ভরসা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "শীতের হাটে কম্বল আর খেজুরের গুড় চলল খুব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, grateful, emotional",
+     "text": "ক্রেতার বিশ্বাসই আমার আসল পুঁজি, বুঝলাম আজ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "বছরের শেষ দিনের আগের রাতে হিসাব মিলল না।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, panicked, counting",
+     "text": "দুই হাজার কম পড়ছে, এখন কী হবে আমার?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "কুয়াশা রাস্তায় ইমন ভাই একা দাঁড়িয়ে কাঁদলেন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, calm, handing over savings",
+     "text": "এই নাও আমার জমানো টাকা, হিসাব মিলে যাবে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "বছরের শেষ সকাল, চারদিকে হাড়কাঁপানো শীত।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, shivering, worried",
+     "text": "এই শীতে পাশের বাড়ির বুড়িটা কাঁপছে কম্বল ছাড়া।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, quiet, thinking",
+     "text": "আল্লাহ যেন সবার শীতের কষ্ট দূর করেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ঠিক তখনই ইমন ভাই উঠানে এসে দাঁড়ালেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, holding money",
+     "text": "বাবা, তোমার বিশ হাজার টাকা, গুনে নাও আজ।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, astonished, tearful",
+     "text": "সত্যিই শোধ করলি? আমি তো আশা ছেড়েছিলাম!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, crying, relieved",
+     "text": "কথা দিয়েছিলাম বাবা, কথা রাখতেই হতো আমাকে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, proud, crying happily",
+     "text": "বলেছিলাম না, আমার ছেলে কথা রাখবেই একদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "জলিল চাচা খাতা খুলে একটা লাইন দেখালেন সবাইকে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, soft, smiling",
+     "text": "দেখ, লিখে রেখেছিলাম, ছেলের ধার আগেই মাফ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stunned, emotional",
+     "text": "তুমি মাফ করে দিয়েছিলে, তবু কিছু বলোনি আমাকে?"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, loving",
+     "text": "বললে তুই কথা রাখা শিখতি কী করে, বাবা?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/25-haat.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "সেদিনই জলিল চাচা হাট থেকে কম্বল কিনলেন কয়েকটা।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, joyful, generous",
+     "text": "এই টাকায় শীতে কাঁপা প্রতিবেশীরা উষ্ণ হবে আজ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, moved, grateful",
+     "text": "বাবা, তোমার ধার শোধ করে আমিই ধনী হলাম।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 2,
+     "style": "middle-aged woman, emotional, smiling",
+     "text": "এই কম্বলগুলোতে আমাদের সবার দোয়া মিশে আছে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "সন্ধ্যায় উঠানে বসল পুরো পরিবার একসাথে হাসিমুখে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, loving, content",
+     "text": "নতুন বছরটা শুরু হোক এমন শান্তিতেই সবার।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, proud, blessing",
+     "text": "কথা রাখা ছেলের ঘরে বরকত আসবেই ইনশাআল্লাহ।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "রাজিয়া চাচীর চোখের পানিতে ধুয়ে গেল সব দুশ্চিন্তা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "ধার শোধ শুধু টাকার হিসাব নয়, বিশ্বাসের হিসাব।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনি কি কারো কাছে ধার নিয়ে কথা রাখতে পেরেছেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "নতুন বছরে পুরনো প্রতিশ্রুতি পূরণ করবেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, আপনার জীবনে এমন ঘটেছে কিনা।"
+    }
+   ]
+  }
+ ]
+}
