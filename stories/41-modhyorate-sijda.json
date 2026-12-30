@@ -1,0 +1,614 @@
+{
+ "title": "মধ্যরাতে সিজদা",
+ "tag": "সবাই আতশবাজিতে, সে সিজদায় — নতুন বছর, নতুন নিয়ত!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, excited, calling",
+     "text": "ইমন! বারোটা বাজতে আর পাঁচ মিনিট, ছাদে এসো!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, quiet, firm",
+     "text": "জুঁই, এই বছরটা আমি সিজদায় শুরু করব।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "চারদিকে আতশবাজির শব্দ, ঘরে নীরবতা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, whispering, tearful",
+     "text": "গত বছরটা হারিয়েছি, এবার আর না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "গত বছর ইমন হারিয়েছিল চাকরি, হারিয়েছিল ধৈর্য।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, ashamed, quiet",
+     "text": "নামাজ ছেড়েছিলাম বলেই বুঝি সব এলোমেলো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বাজারের লোকে বলত, ছেলেটা বদলে গেছে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, hurt, soft",
+     "text": "বাবা, আল্লাহর দরজা কখনো বন্ধ হয় না।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "বছরের শেষ সন্ধ্যায় বাবা ছেলেকে ডাকলেন কাছে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, wise, gentle",
+     "text": "নতুন বছর মানে নতুন হিসাব, বাবা বুঝলি?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, broken, crying",
+     "text": "বাবা, আমি অনেক ভুল করেছি এই বছরে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 2,
+     "style": "elderly mother, soft, hopeful",
+     "text": "তওবা কর বাবা, আল্লাহ ক্ষমা করতে ভালোবাসেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "রান্নাঘরে মা চা বানাচ্ছিলেন চুপচাপ সেদিন।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, worried, soft",
+     "text": "মা, ইমন আজ সারাদিন চুপ করে আছে কেন?"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, smiling, wise",
+     "text": "ছেলেটা নিজের সঙ্গে যুদ্ধ করছে বউমা।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মায়ের চোখে ছিল দোয়ার আলো সেদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "এশার নামাজে ইমন গেল অনেকদিন পর মসজিদে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, crying in prayer",
+     "text": "আল্লাহ, ফিরিয়ে নাও আমাকে তোমার কাছে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "সিজদায় মাথা রেখে সে কাঁদল অনেকক্ষণ।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, proud, tearful",
+     "text": "আজ আমার ছেলেটাকে ফিরে পেলাম মনে হয়।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "রাত বাড়ল, পাড়ায় শুরু হলো আতশবাজির উৎসব।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, surprised, soft",
+     "text": "সবাই ছাদে, তুমি জায়নামাজ বিছাচ্ছ কেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, calm, smiling",
+     "text": "জুঁই, আমার উৎসবটা আজ অন্যরকম হবে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "জুঁই চুপ করে বসল স্বামীর পাশে এসে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "ঘড়িতে তখন রাত এগারোটা পঞ্চান্ন বাজে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, whispering, resolved",
+     "text": "পাঁচ মিনিট পর নতুন বছর, নতুন আমি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, gentle, on doorway",
+     "text": "বাবা, তোর জন্য দোয়া করছি আমি পাশের ঘরে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মায়ের দোয়া আর ছেলের নিয়ত মিলল সেদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "বারোটা বাজতেই আকাশ ভরে গেল রঙিন আলোয়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sobbing in sajdah",
+     "text": "আল্লাহ, এই বছরটা তোমার নামে শুরু করলাম!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "আতশবাজির শব্দের মাঝে সিজদায় কাঁদল ছেলে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, crying, grateful",
+     "text": "এমন নতুন বছর আমি আগে দেখিনি ইমন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, crying, proud",
+     "text": "বাবা, আজ তুই আমাকে সবচেয়ে বড় উপহার দিলি।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, tearful, smiling",
+     "text": "আমার ছেলের কপালে সিজদার দাগ, আলহামদুলিল্লাহ।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, humble, soft",
+     "text": "মা, দোয়া করো যেন ধরে রাখতে পারি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "ঘরভরা মানুষের চোখে সেদিন শান্তির পানি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "নতুন বছরের প্রথম ভোরে ইমন উঠল ফজরে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, fresh, hopeful",
+     "text": "জুঁই, ফজরের আজানটা আজ অন্যরকম লাগছে!"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, smiling, soft",
+     "text": "তুমি বদলেছ বলেই সকালটা বদলেছে ইমন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "শীতের কুয়াশায় মসজিদের পথ ধরল বাপ-ছেলে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/08-mosque.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "ফজরের জামাতে বাবার পাশে দাঁড়াল ইমন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, soft, proud",
+     "text": "পাশে তোকে পেয়ে বুকটা ভরে গেল বাবা।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, whispering",
+     "text": "বাবা, এবার আর ছাড়ব না ইনশাআল্লাহ।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "নামাজ শেষে দুজন হাঁটল কুয়াশা ভেদ করে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/06-bazar-rasta.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "কয়েক সপ্তাহে বদলে গেল ইমনের দিনগুলো।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, amazed, soft",
+     "text": "যারা হাসত, তারাই এখন তোমার খোঁজ নেয়!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, humble, quiet",
+     "text": "মানুষের কথায় কী, আল্লাহ খুশি তো জুঁই?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "হালাল কাজের খোঁজও মিলল ধীরে ধীরে তার।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "এক সন্ধ্যায় মা ছেলের মাথায় হাত রাখলেন।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, gentle, tearful",
+     "text": "বাবা, তোর সিজদাটাই ছিল বছরের সেরা শুরু।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, emotional, smiling",
+     "text": "মা, তোমার দোয়াই আমাকে ফিরিয়েছে ঘরে।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মায়ের হাসিতে ভরে উঠল ছোট্ট রান্নাঘরটা।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "নতুন বছর শুরু হলো আতশবাজিতে নয়, সিজদায়।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "আপনার নতুন বছরটা শুরু হবে কী দিয়ে?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "আজ রাতে দুই রাকাত নামাজ পড়বেন তো?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, নতুন বছরে আপনার নিয়ত কী।"
+    }
+   ]
+  }
+ ]
+}

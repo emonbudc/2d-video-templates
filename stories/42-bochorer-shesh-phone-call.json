@@ -1,0 +1,609 @@
+{
+ "title": "বছরের শেষ ফোনকল",
+ "tag": "বছরের শেষ রাতে বাবাকে ফোন — বাবা শুধু বললেন, ভালো থাকিস!",
+ "episode": "2D গল্প — মনের গল্পঘর",
+ "fps": 12,
+ "voices": {
+  "জুঁই": {
+   "style": "middle-aged Bangladeshi woman, gentle and emotional",
+   "fish_voice": "c921881a034144b98a7a1d2719ca8961",
+   "fish_speed": 1.0
+  },
+  "ইমন": {
+   "style": "young Bangladeshi man, emotional, voice often trembling",
+   "fish_voice": "a0679c9bd433422983f6cd6a99a2eec9",
+   "fish_speed": 1.0
+  },
+  "আব্দুল জলিল": {
+   "style": "elderly Bangladeshi father, aged deep voice, emotional",
+   "fish_voice": "527fa85118bc4329a1277b3bbcbbc1f6",
+   "fish_speed": 0.92
+  },
+  "মা": {
+   "style": "elderly Bangladeshi mother, aged soft voice, loving and wise",
+   "fish_voice": "3d6df8d2b70141b6ae5fcdf623814e81",
+   "fish_speed": 0.92
+  },
+  "বর্ণনাকারী": {
+   "style": "soft emotional storytelling, slow and heartfelt",
+   "fish_voice": "b2fb96c5cf3f48e78479ef7b09829a31",
+   "fish_speed": 0.95
+  }
+ },
+ "scenes": [
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, weak, on phone",
+     "text": "বাবা... ভালো থাকিস, এটুকুই বলার ছিল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, stunned, crying",
+     "text": "বাবা! শুধু এইটুকু? আর কিছু বলবেন না?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional storytelling",
+     "text": "বছরের শেষ রাতে প্রবাসী ছেলের বুক কাঁপল।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, whispering, tearful",
+     "text": "বাবা, আপনার গলাটা এমন শোনাচ্ছে কেন?"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/03-computer-dokan.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, sad storytelling",
+     "text": "তিন বছর প্রবাসে ইমন, বাড়ি ফেরা হয়নি।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, soft, on video call",
+     "text": "বাবা আজকাল কম কথা বলেন, চুপ থাকেন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, worried, on phone",
+     "text": "জুঁই, বাবার শরীরটা কি বেশি খারাপ?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ভিডিও কলে বাবার মুখটা শুকনো লাগছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "গ্রামের বাড়িতে বাবা বসে থাকতেন বারান্দায়।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, worried, soft",
+     "text": "ছেলেটার জন্য মন খারাপ করে বসে থাকেন।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, quiet, hurt",
+     "text": "টাকা পাঠায়, কিন্তু ছেলেটাকে তো পাই না।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow storytelling",
+     "text": "বাবার কথায় মায়ের চোখে পানি এলো।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/16-city-road.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "প্রবাসের শহরে ইমন কাজ করত দিনরাত।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, tired, whispering",
+     "text": "আরেকটু টাকা জমলেই বাড়ি যাব আমি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "কিন্তু বছর শেষে হিসাব মিলছিল না তার।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, anxious, on phone",
+     "text": "বাবা প্রতিদিন তোমার ছবিটার দিকে তাকান।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/13-kitchen.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "মা বাবার পছন্দের খাবার রাঁধতেন যত্নে।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, gentle, sad",
+     "text": "খান, ছেলে ফিরলে একসঙ্গে খাবেন আবার।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, weak, smiling",
+     "text": "ফিরবে তো? নাকি টাকাই ফিরবে শুধু?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "মা উত্তর দিতে পারলেন না সেদিন রাতে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/30-rooftop-night.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "বছরের শেষ রাতে ছাদে বসে ছিল ইমন।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, reflective, quiet",
+     "text": "সবাই উৎসবে, আমি শুধু বাড়ির কথা ভাবি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "ঠিক তখনই ফোনটা হাতে নিল সে বাবাকে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, nervous, hopeful",
+     "text": "বাবা, নতুন বছরের শুভেচ্ছা জানাই আজ।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/12-bedroom-night.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ফোন ধরলেন বাবা অনেকক্ষণ পর ধীরে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, trembling, soft",
+     "text": "বাবা, ভালো থাকিস... দোয়া রইল তোর জন্য।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, panicked, crying",
+     "text": "বাবা, আপনি কাঁদছেন? সত্যি করে বলুন!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "ওপাশে শুধু নিঃশ্বাসের শব্দ শোনা যাচ্ছিল।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, crying, on phone",
+     "text": "বাবা, তোর বাবা অসুস্থ, কাউকে বলতে দেননি!"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, shouting, sobbing",
+     "text": "মা! আমাকে জানাওনি কেন এতদিন ধরে?"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 2,
+     "style": "elderly father, weak, gentle",
+     "text": "তোর কাজের ক্ষতি হোক, চাইনি বাবা আমি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "ছেলের পৃথিবীটা যেন থেমে গেল সেদিন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/16-city-road.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/02-nusrat.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "সেই রাতেই টিকিট কাটল ইমন দেশে ফেরার।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, determined, tearful",
+     "text": "টাকা পরে হবে, বাবা আগে আমার কাছে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 1,
+     "style": "middle-aged woman, relieved, crying",
+     "text": "তাড়াতাড়ি এসো, বাবা তোমার নাম ডাকছেন।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "tense storytelling",
+     "text": "বছরের প্রথম ফ্লাইটেই রওনা দিল সে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/11-bus-stand.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ],
+    [
+     "characters/03-ma.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "storytelling",
+     "text": "দেশে নেমে বাস ধরল ইমন গ্রামের পথে।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, restless, whispering",
+     "text": "বাবা, আরেকটু অপেক্ষা করুন, আসছি আমি।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "জানালার বাইরে শীতের মাঠ, বুকের ভেতর ঝড়।"
+    },
+    {
+     "speaker": "মা",
+     "ci": 1,
+     "style": "elderly mother, hopeful, on phone",
+     "text": "বাবা, তোর বাবা দরজার দিকে তাকিয়ে আছেন।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/04-baba.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "emotional storytelling",
+     "text": "উঠানে পা রাখতেই বাবা তাকালেন ধীরে।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 0,
+     "style": "elderly father, stunned, sobbing",
+     "text": "বাবা! তুই সত্যিই এলি? নাকি স্বপ্ন দেখছি?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, sobbing, kneeling",
+     "text": "বাবা, ভালো থাকিস বললেন, আমি থাকতে পারলাম না!"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "slow, emotional",
+     "text": "বাবা ছেলেকে জড়িয়ে কাঁদলেন অনেকক্ষণ ধরে।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/02-bosar-ghor.svg",
+   "chars": [
+    [
+     "characters/03-ma.svg",
+     520,
+     340
+    ],
+    [
+     "characters/04-baba.svg",
+     770,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     640,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "মা",
+     "ci": 0,
+     "style": "elderly mother, smiling through tears",
+     "text": "তুই আসতেই তোর বাবার মুখে হাসি ফিরল।"
+    },
+    {
+     "speaker": "আব্দুল জলিল",
+     "ci": 1,
+     "style": "elderly father, relieved, soft",
+     "text": "এবার মরলেও শান্তি বাবা, তোকে দেখলাম।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 2,
+     "style": "young man, firm, tearful",
+     "text": "বাবা, এমন কথা আর বলবেন না কখনো।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "ঘরভরা মানুষের চোখে সেদিন শুধু পানি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/29-winter-morning.svg",
+   "chars": [
+    [
+     "characters/02-nusrat.svg",
+     520,
+     340
+    ],
+    [
+     "characters/01-rafik.svg",
+     770,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle storytelling",
+     "text": "কয়েকদিনে বাবা হাঁটতে শুরু করলেন উঠানে।"
+    },
+    {
+     "speaker": "জুঁই",
+     "ci": 0,
+     "style": "middle-aged woman, happy, soft",
+     "text": "বাবা আজ নিজে হেঁটে মসজিদে গেলেন জানো?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 1,
+     "style": "young man, grateful, smiling",
+     "text": "আলহামদুলিল্লাহ, ফিরে আসাটাই ছিল ওষুধ।"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "warm storytelling",
+     "text": "শীতের সকালে বাপ-ছেলে হাঁটল পাশাপাশি।"
+    }
+   ]
+  },
+  {
+   "bg": "backgrounds/01-gramer-uthan.svg",
+   "chars": [
+    [
+     "characters/01-rafik.svg",
+     520,
+     340
+    ]
+   ],
+   "lines": [
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "gentle, questioning storytelling",
+     "text": "বছরের শেষ ফোনকলটা বদলে দিল সবকিছু।"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, sincere, asking audience",
+     "text": "প্রবাসী ভাইয়েরা, বাবাকে শেষ কবে ফোন করেছেন?"
+    },
+    {
+     "speaker": "ইমন",
+     "ci": 0,
+     "style": "young man, emotional, asking",
+     "text": "দেরি হওয়ার আগেই বাড়ি ফিরবেন তো একবার?"
+    },
+    {
+     "speaker": "বর্ণনাকারী",
+     "ci": -1,
+     "style": "soft, closing storytelling",
+     "text": "কমেন্টে লিখুন, বাবার কোন কথাটা মনে পড়ে।"
+    }
+   ]
+  }
+ ]
+}
